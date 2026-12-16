@@ -102,6 +102,9 @@ await ExtractionChecks.RunAsync();
 DraftSessionChecks.Run();
 await ImageExtractionChecks.RunAsync();
 await ImageImportChecks.RunAsync();
+DraftToolsChecks.Run();
+await DraftUpdateChecks.RunAsync();
+await DraftConsoleChecks.RunAsync();
 Console.WriteLine("OK: zakres 12/20/41, zamrożenie promptu, izolacja historii i powtórzeń, uzupełnienia, błędy, payload API, ucięcia i pusta karta ocen. Żaden model nie został wywołany.");
 
 sealed class FakeHandler(Func<HttpRequestMessage, Task<HttpResponseMessage>> respond) : HttpMessageHandler
