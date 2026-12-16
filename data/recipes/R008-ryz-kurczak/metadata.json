@@ -1,0 +1,26 @@
+{
+  "id": "R008",
+  "displayTitle": "Smażony ryż z kurczakiem",
+  "tags": [
+    "obiad",
+    "kurczak",
+    "ryż"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/chicken-fried-rice/",
+    "author": "Jess Rice / Budget Bytes",
+    "title": "chicken-fried-rice",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [
+      "Czas 35 min zakłada wcześniej ugotowany i ostudzony ryż; nie obejmuje jego gotowania od zera."
+    ],
+    "demoSha256": "A90464593348C306D640F6D41E7A25CDB15B2F2F1D2694C31ABF2C55980EC865"
+  },
+  "yieldNote": null
+}

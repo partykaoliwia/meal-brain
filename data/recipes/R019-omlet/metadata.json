@@ -1,0 +1,24 @@
+{
+  "id": "R019",
+  "displayTitle": "Omlet podstawowy",
+  "tags": [
+    "śniadanie",
+    "jajka"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.bbcgoodfood.com/recipes/basic-omelette",
+    "author": "Miriam Nice / Good Food",
+    "title": "basic-omelette",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [
+      "Wariant podstawowy, bez opcjonalnych nadzień wymienionych jako propozycje na stronie."
+    ]
+  },
+  "yieldNote": null
+}

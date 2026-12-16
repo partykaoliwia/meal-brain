@@ -1,0 +1,24 @@
+{
+  "id": "R020",
+  "displayTitle": "Łosoś pieczony",
+  "tags": [
+    "obiad",
+    "ryba"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.bbcgoodfood.com/recipes/baked-salmon",
+    "author": "Lulu Grimes / Good Food",
+    "title": "baked-salmon",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [
+      "Nagłówek podaje 15 min obróbki; krok mówi o 10–15 min zależnie od grubości. Zachowano oba zapisy w ich kontekście."
+    ]
+  },
+  "yieldNote": null
+}

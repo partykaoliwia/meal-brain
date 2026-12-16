@@ -1,0 +1,86 @@
+{
+  "formatVersion": 1,
+  "createdOn": "2026-11-26",
+  "entries": [
+    {
+      "id": "R001",
+      "directory": "R001-batony-proteinowe"
+    },
+    {
+      "id": "R002",
+      "directory": "R002-makaron-losos-feta"
+    },
+    {
+      "id": "R003",
+      "directory": "R003-bajgle"
+    },
+    {
+      "id": "R004",
+      "directory": "R004-kaszka-skyr"
+    },
+    {
+      "id": "R005",
+      "directory": "R005-kluski-leniwe"
+    },
+    {
+      "id": "R006",
+      "directory": "R006-kurczak-czosnkowy"
+    },
+    {
+      "id": "R007",
+      "directory": "R007-quesadille-fasola"
+    },
+    {
+      "id": "R008",
+      "directory": "R008-ryz-kurczak"
+    },
+    {
+      "id": "R009",
+      "directory": "R009-makaron-pomidory-szpinak"
+    },
+    {
+      "id": "R010",
+      "directory": "R010-hummus"
+    },
+    {
+      "id": "R011",
+      "directory": "R011-zupa-soczewica"
+    },
+    {
+      "id": "R012",
+      "directory": "R012-placuszki"
+    },
+    {
+      "id": "R013",
+      "directory": "R013-owsianka-nocna"
+    },
+    {
+      "id": "R014",
+      "directory": "R014-chili-kurczak"
+    },
+    {
+      "id": "R015",
+      "directory": "R015-salatka-grecka"
+    },
+    {
+      "id": "R016",
+      "directory": "R016-szakszuka"
+    },
+    {
+      "id": "R017",
+      "directory": "R017-zupa-pomidorowa"
+    },
+    {
+      "id": "R018",
+      "directory": "R018-curry-ciecierzyca"
+    },
+    {
+      "id": "R019",
+      "directory": "R019-omlet"
+    },
+    {
+      "id": "R020",
+      "directory": "R020-losos-pieczony"
+    }
+  ]
+}

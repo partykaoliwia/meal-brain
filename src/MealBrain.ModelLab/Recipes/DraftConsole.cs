@@ -1,4 +1,5 @@
 using System.Text.Json;
+using MealBrain.Catalog;
 
 namespace MealBrain.ModelLab.Recipes;
 
@@ -33,7 +34,7 @@ public static class DraftConsole
         var interpreter = new DraftUpdateInterpreter(http, model, prompt, schema, Log);
 
         Console.WriteLine($"Rozmowa na szkicu ({DraftUpdateInterpreter.PromptVersion}), model {model}. Logi: {directory}");
-        Console.WriteLine("Komendy: /case ryz|ogorki|kanapki|sos, /show, /history, /exit. Inny tekst trafia do modelu.");
+        Console.WriteLine("Komendy: /case ryz|ogorki|kanapki|sos, /load <plik>, /show, /review N, /save, /history, /exit. Inny tekst trafia do modelu.");
         DraftSession? session = null;
         while (true)
         {
@@ -55,7 +56,22 @@ public static class DraftConsole
                 Print(session);
                 continue;
             }
+            if (line.StartsWith("/load "))
+            {
+                session = DraftFiles.TryOpen(line);
+                caseId = "import";
+                if (session is not null) Print(session);
+                continue;
+            }
             if (session is null) { Console.WriteLine("Najpierw wybierz przypadek: /case ogorki"); continue; }
+            if (line.StartsWith("/review")) { DraftFiles.Review(session, line); continue; }
+            if (line == "/save")
+            {
+                var tools = new DraftTools(session, revision => DraftFiles.Confirm(session, revision, input),
+                    () => line, new LocalRecipeStore(RecipeCatalog.FindDirectory()));
+                Console.WriteLine(tools.SaveRecipe());
+                continue;
+            }
             if (line == "/show") { Print(session); continue; }
             if (line == "/history") { PrintHistory(session); continue; }
 

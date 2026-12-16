@@ -1,6 +1,6 @@
 using System.Text.RegularExpressions;
 
-namespace MealBrain.ModelLab.Recipes;
+namespace MealBrain.Core;
 
 public sealed record DraftValidation(string Status, string[] Errors, string[] MissingFields, string[] ReviewIssues);
 

@@ -1,0 +1,25 @@
+{
+  "id": "R003",
+  "displayTitle": "Bajgle z serka wiejskiego",
+  "tags": [
+    "pieczywo",
+    "śniadanie"
+  ],
+  "source": {
+    "kind": "screenshot",
+    "url": null,
+    "author": "Screen udostępniony przez Patrycję",
+    "title": "S1-003",
+    "imagePath": "evals/s1-images-v1/images/IMG_5283.JPEG",
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "screenshot-transcription"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [
+      "Odczyt sprawdzony na obrazie; nie jest odpowiedzią żadnego testowanego ekstraktora.",
+      "Braki pozostawiono jawne. Czasu całkowitego nie wyliczono z czasu pojedynczego etapu."
+    ]
+  },
+  "yieldNote": "Źródło podaje 4 sztuki, a nie liczbę osób. servings pozostaje null."
+}

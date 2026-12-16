@@ -1,0 +1,25 @@
+{
+  "id": "R014",
+  "displayTitle": "Białe chili z kurczakiem z wolnowaru",
+  "tags": [
+    "obiad",
+    "kurczak",
+    "wolnowar"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/slow-cooker-white-chicken-chili/",
+    "author": "Beth Moncel / Budget Bytes",
+    "title": "slow-cooker-white-chicken-chili",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [
+      "Zapisano wariant HIGH: 4 godziny. Alternatywa LOW trwa 8 godzin i nie jest zakresem czasu tego wariantu."
+    ]
+  },
+  "yieldNote": null
+}

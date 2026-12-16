@@ -1,0 +1,22 @@
+{
+  "id": "R016",
+  "displayTitle": "Szakszuka",
+  "tags": [
+    "śniadanie",
+    "jajka"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.bbcgoodfood.com/recipes/shakshuka",
+    "author": "Lulu Grimes / Good Food",
+    "title": "shakshuka",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": []
+  },
+  "yieldNote": null
+}

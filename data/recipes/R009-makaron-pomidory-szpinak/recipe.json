@@ -1,0 +1,307 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Makaron z pomidorami i szpinakiem",
+    "servings": 4,
+    "times": {
+      "total": {
+        "minMinutes": 25,
+        "maxMinutes": 25
+      },
+      "preparation": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "cooking": {
+        "minMinutes": 20,
+        "maxMinutes": 20
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "penne",
+        "amount": {
+          "kind": "exact",
+          "value": 230,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "penne: 230 g.",
+        "id": "i1"
+      },
+      {
+        "name": "cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cebula: 1 szt..",
+        "id": "i2"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 2 ząbek.",
+        "id": "i3"
+      },
+      {
+        "name": "oliwa",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwa: 1 łyżka.",
+        "id": "i4"
+      },
+      {
+        "name": "pomidory krojone z sokiem",
+        "amount": {
+          "kind": "exact",
+          "value": 400,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pomidory krojone z sokiem: 400 g.",
+        "id": "i5"
+      },
+      {
+        "name": "oregano",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oregano: 0.5 łyżeczka.",
+        "id": "i6"
+      },
+      {
+        "name": "bazylia suszona",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "bazylia suszona: 0.5 łyżeczka.",
+        "id": "i7"
+      },
+      {
+        "name": "płatki chilli",
+        "amount": {
+          "kind": "exact",
+          "value": 0.125,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "płatki chilli: 0.125 łyżeczka.",
+        "id": "i8"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: 0.5 łyżeczka.",
+        "id": "i9"
+      },
+      {
+        "name": "pieprz",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz: 0.5 łyżeczka.",
+        "id": "i10"
+      },
+      {
+        "name": "koncentrat pomidorowy",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "koncentrat pomidorowy: 2 łyżka.",
+        "id": "i11"
+      },
+      {
+        "name": "woda do sosu",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "woda do sosu: 0.5 cup.",
+        "id": "i12"
+      },
+      {
+        "name": "serek kremowy",
+        "amount": {
+          "kind": "exact",
+          "value": 60,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "serek kremowy: 60 g.",
+        "id": "i13"
+      },
+      {
+        "name": "parmezan tarty",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "parmezan tarty: 0.25 cup.",
+        "id": "i14"
+      },
+      {
+        "name": "szpinak świeży",
+        "amount": {
+          "kind": "exact",
+          "value": 120,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "szpinak świeży: 120 g.",
+        "id": "i15"
+      },
+      {
+        "name": "woda do gotowania makaronu",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "woda do gotowania makaronu: bez podanej ilości.",
+        "id": "i16"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Ugotuj penne w wodzie 7–10 min i odcedź; równolegle podsmaż cebulę i czosnek na oliwie 3–5 min.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i16"
+        ],
+        "sourceText": "Ugotuj penne w"
+      },
+      {
+        "id": "s2",
+        "text": "Dodaj pomidory, przyprawy, koncentrat i wodę do sosu. Na małym ogniu rozpuść oba sery.",
+        "ingredientIds": [
+          "i5",
+          "i6",
+          "i7",
+          "i8",
+          "i9",
+          "i10",
+          "i11",
+          "i12",
+          "i13",
+          "i14"
+        ],
+        "sourceText": "Dodaj pomidory, przyprawy,"
+      },
+      {
+        "id": "s3",
+        "text": "Dodaj szpinak na 2–3 min, a następnie wymieszaj sos z makaronem.",
+        "ingredientIds": [
+          "i1",
+          "i15"
+        ],
+        "sourceText": "Dodaj szpinak na"
+      }
+    ],
+    "conflicts": []
+  }
+}

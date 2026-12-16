@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Sałatka grecka",
+    "servings": 4,
+    "times": {
+      "total": null,
+      "preparation": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      },
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "pomidory",
+        "amount": {
+          "kind": "exact",
+          "value": 4,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "duże"
+        ],
+        "sourceText": "pomidory: 4 szt..",
+        "id": "i1"
+      },
+      {
+        "name": "ogórek",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "ogórek: 1 szt..",
+        "id": "i2"
+      },
+      {
+        "name": "czerwona cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czerwona cebula: 0.5 szt..",
+        "id": "i3"
+      },
+      {
+        "name": "oliwki Kalamata",
+        "amount": {
+          "kind": "exact",
+          "value": 16,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwki Kalamata: 16 szt..",
+        "id": "i4"
+      },
+      {
+        "name": "oregano",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oregano: 1 łyżeczka.",
+        "id": "i5"
+      },
+      {
+        "name": "feta",
+        "amount": {
+          "kind": "exact",
+          "value": 85,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "feta: 85 g.",
+        "id": "i6"
+      },
+      {
+        "name": "oliwa",
+        "amount": {
+          "kind": "exact",
+          "value": 4,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwa: 4 łyżka.",
+        "id": "i7"
+      },
+      {
+        "name": "przyprawy do doprawienia",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "przyprawy do doprawienia: bez podanej ilości.",
+        "id": "i8"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Pokrój pomidory, ogórek i cebulę; połącz z oliwkami, oregano, fetą i oliwą.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7"
+        ],
+        "sourceText": "Pokrój pomidory, ogórek"
+      },
+      {
+        "id": "s2",
+        "text": "Dopraw sałatkę według uznania.",
+        "ingredientIds": [
+          "i8"
+        ],
+        "sourceText": "Dopraw sałatkę według"
+      }
+    ],
+    "conflicts": []
+  }
+}

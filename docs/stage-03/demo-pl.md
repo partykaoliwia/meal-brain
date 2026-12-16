@@ -5,7 +5,7 @@ tylko wywołuje narzędzia (wzorzec z lab 04: Microsoft.Extensions.AI + UseFunct
 Narzędzia wykonuje aplikacja przez `DraftSession`, a błędy walidacji wracają do modelu jako wynik narzędzia.
 
 Narzędzia: `get_draft`, `set_ingredient_amount`, `add_ingredient`, `remove_ingredient`, `set_servings`, `set_time`, `save_recipe`.
-`save_recipe` nie zapisuje nic samo: aplikacja pyta w konsoli „Czy zapisać rewizję N? [t/N]”.
+`save_recipe` nie zapisuje nic samo: aplikacja pyta w konsoli „Czy zapisać rewizję N wraz ze źródłem w lokalnym katalogu? [t/N]”.
 
 ## Uruchomienie
 
@@ -30,8 +30,8 @@ Pierwsza odpowiedź trwa dłużej (ładowanie modelu).
 4. `Dodaj sól, 1 łyżeczka` — `add_ingredient`. Potem `Usuń sól` — `remove_ingredient`.
 5. `Ustaw czas całkowity na 10 minut` — `set_time`.
 6. `Zapisz przepis` zanim są porcje — błąd `save_recipe` (stan NeedsClarification), model tłumaczy czego brakuje.
-7. `Ma być 2 porcje` — `set_servings`. Znów `Zapisz przepis` — aplikacja pyta `Czy zapisać rewizję N? [t/N]`,
-   odpowiedz `t` — powstaje `runs/.../saved-recipe.json`.
+7. `Ma być 2 porcje` — `set_servings`. Znów `Zapisz przepis` — aplikacja pyta `Czy zapisać rewizję N wraz ze źródłem w lokalnym katalogu? [t/N]`,
+   odpowiedz `t` — przepis zapisze się w `data/recipes/local/`. Odśwież katalog w przeglądarce i wybierz **Zatwierdzone**.
 8. `/history` — pełna historia zmian z wypowiedziami użytkowniczki.
 
 ## Co powiedzieć

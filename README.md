@@ -1,16 +1,27 @@
 # MealBrAIn
 
-**MealBrAIn** to inteligentny asystent kulinarny oparty na agentach AI (realizowany na platformie .NET), który pomaga organizować codzienne gotowanie, redukować marnowanie żywności i planować zakupy.
+Budujemy w .NET asystenta, który pomoże zebrać przepisy i zaplanować posiłki na tydzień.
 
-Projekt łączy nowoczesne mechanizmy AI z realnymi potrzebami domowymi:
-- **Importuje przepisy** z dowolnych źródeł (zdjęcia, linki internetowe, opisy tekstowe).
-- **Planuje posiłki** w oparciu o Twój kalendarz (np. dopasowując *meal prep* do zajętych dni i wolnych weekendów).
-- **Wyszukuje inspiracje** w lokalnej bazie wiedzy (RAG) dopasowane do tego, co masz pod ręką i na co masz ochotę.
-- **Generuje sprytną listę zakupów** – zsumowaną, z ujednoliconymi jednostkami i pogrupowaną działami sklepu.
+## Wersja integracyjna
 
-Projekt jest rozwijany stopniowo wraz z kolejnymi etapami zajęć i realizacji.
+Zacznij od gałęzi `codex/integration-skeleton` i .NET SDK 10. W katalogu repozytorium uruchom
+
+```powershell
+dotnet run --project src/MealBrain.Web
+```
+
+Otwórz [katalog demonstracyjny](http://localhost:5187/?collection=demo). Wybierz **Cały katalog**, żeby zobaczyć 20 przykładów oraz własne zapisy. Wyszukiwanie używa reguł C# i działa bez modelu.
+
+Konsola obsługuje import tekstu i zdjęć, rozmowę na szkicu i wywoływanie narzędzi. Dopiero po potwierdzeniu konkretnej wersji w konsoli przepis trafia do lokalnego katalogu. Zespół może rozwijać planowanie na danych demonstracyjnych niezależnie od jakości odczytu zdjęć.
+
+**Kolejny etap** to wybór przepisu na dany dzień i zapis planu. Kalendarz ICS przez MCP, wyszukiwanie RAG, import z linków i lista zakupów są w planach.
 
 ## Dokumentacja
+
+- [Jak pobrać wspólną wersję, pokazać zapis i rozwijać moduły](docs/integracja.md)
+- [Interfejs w przeglądarce](docs/web-start.txt)
+- [Katalog w konsoli](docs/catalog-start.txt)
+- [Rozmowa z użyciem narzędzi](docs/stage-03/demo-pl.md)
 
 - [S1 — porównanie schematów i modeli PCSS](docs/stage-02/reports/2026-11-19-s1-progress-v3/wyniki.txt)
 - [S1 — pełny raport z oceną odczytów (pobierz HTML i otwórz lokalnie)](docs/reports/s1-pelne-porownanie/pelne-porownanie-modeli.html)

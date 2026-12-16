@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Łosoś pieczony",
+    "servings": 4,
+    "times": {
+      "total": null,
+      "preparation": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "cooking": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "filet łososia bez skóry",
+        "amount": {
+          "kind": "exact",
+          "value": 4,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "filet łososia bez skóry: 4 szt..",
+        "id": "i1"
+      },
+      {
+        "name": "oliwa",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "wybrany wariant zamiast masła"
+        ],
+        "sourceText": "oliwa: 1 łyżka.",
+        "id": "i2"
+      },
+      {
+        "name": "przyprawy do doprawienia",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "przyprawy do doprawienia: bez podanej ilości.",
+        "id": "i3"
+      },
+      {
+        "name": "zioła siekane",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": true,
+        "qualifiers": [],
+        "sourceText": "zioła siekane: bez podanej ilości.",
+        "id": "i4"
+      },
+      {
+        "name": "cytryna",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": true,
+        "qualifiers": [
+          "plasterki"
+        ],
+        "sourceText": "cytryna: bez podanej ilości.",
+        "id": "i5"
+      },
+      {
+        "name": "brokuł ugotowany na parze",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": true,
+        "qualifiers": [],
+        "sourceText": "brokuł ugotowany na parze: bez podanej ilości.",
+        "id": "i6"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Nagrzej piekarnik do 180°C lub 160°C z termoobiegiem. Posmaruj łososia oliwą i dopraw.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3"
+        ],
+        "sourceText": "Nagrzej piekarnik do"
+      },
+      {
+        "id": "s2",
+        "text": "Piecz 10–15 min, aż mięso będzie nieprzezroczyste i da się rozdzielać widelcem.",
+        "ingredientIds": [
+          "i1"
+        ],
+        "sourceText": "Piecz 10–15 min,"
+      },
+      {
+        "id": "s3",
+        "text": "Opcjonalnie podaj z ziołami, cytryną i brokułem.",
+        "ingredientIds": [
+          "i4",
+          "i5",
+          "i6"
+        ],
+        "sourceText": "Opcjonalnie podaj z"
+      }
+    ],
+    "conflicts": []
+  }
+}

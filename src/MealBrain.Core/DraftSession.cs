@@ -1,4 +1,6 @@
-namespace MealBrain.ModelLab.Recipes;
+using System.Text.Json;
+
+namespace MealBrain.Core;
 
 // Stan szkicu przepisu po imporcie (S1/S3) utrzymywany przez aplikację, nie przez model.
 // Model może zaproponować zmianę, ale tylko ta klasa ją stosuje, waliduje i nadaje zgodę.
@@ -21,18 +23,22 @@ public sealed class DraftSession
     private readonly List<ResolvedConflict> resolvedConflicts = [];
     private readonly HashSet<string> acknowledgedReviewIssues = new(StringComparer.Ordinal);
 
-    public DraftSession(RecipeExtractionDocument document, string originalText)
+    public DraftSession(RecipeExtractionDocument document, string originalText, string sourceKind = "text")
     {
         Document = document;
         OriginalText = originalText;
+        SourceKind = sourceKind is "text" or "image" or "ocr" ? sourceKind : throw new ArgumentException(nameof(sourceKind));
     }
 
     // Oryginalne źródło nie zmienia się po imporcie. Wypowiedzi użytkowniczki trafiają do historii, nie tutaj.
     public string OriginalText { get; }
+    public string SourceKind { get; }
     public RecipeExtractionDocument Document { get; private set; }
     public RecipeDraft? Recipe => Document.Recipe;
     public int Revision { get; private set; } = 1;
     public int? ApprovedRevision { get; private set; }
+    // Records contain mutable arrays. An out-of-band edit also invalidates the consent.
+    private string? approvedJson;
     public IReadOnlyList<DraftChange> History => history;
     public IReadOnlyList<ResolvedConflict> ResolvedConflicts => resolvedConflicts;
 
@@ -49,7 +55,8 @@ public sealed class DraftSession
             if (validation.Status == "invalid_output") return DraftState.InvalidOutput;
             if (validation.Status == "not_recipe") return DraftState.NotRecipe;
             if (validation.MissingFields.Length > 0 || OpenReviewIssues.Length > 0) return DraftState.NeedsClarification;
-            return ApprovedRevision == Revision ? DraftState.Approved : DraftState.ReadyForReview;
+            return ApprovedRevision == Revision && approvedJson == JsonSerializer.Serialize(Document, RecipeJson.Options)
+                ? DraftState.Approved : DraftState.ReadyForReview;
         }
     }
 
@@ -220,6 +227,7 @@ public sealed class DraftSession
         if (state == DraftState.Approved) return DraftUpdateResult.Rejected($"Rewizja {Revision} jest już zatwierdzona.");
         if (state != DraftState.ReadyForReview)
             return DraftUpdateResult.Rejected($"Nie można zatwierdzić w stanie {state}. Najpierw uzupełnij braki i przejrzyj uwagi.");
+        approvedJson = JsonSerializer.Serialize(Document, RecipeJson.Options);
         ApprovedRevision = Revision;
         history.Add(new(Revision, "approve", $"revision {Revision}", null, null, userText));
         return DraftUpdateResult.Ok($"Zatwierdzono rewizję {Revision}.");

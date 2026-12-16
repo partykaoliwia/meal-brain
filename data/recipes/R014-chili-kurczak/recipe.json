@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Białe chili z kurczakiem z wolnowaru",
+    "servings": 6,
+    "times": {
+      "total": {
+        "minMinutes": 255,
+        "maxMinutes": 255
+      },
+      "preparation": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      },
+      "cooking": {
+        "minMinutes": 240,
+        "maxMinutes": 240
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cebula: 1 szt..",
+        "id": "i1"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 2 ząbek.",
+        "id": "i2"
+      },
+      {
+        "name": "jalapeño",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": true,
+        "qualifiers": [],
+        "sourceText": "jalapeño: 1 szt..",
+        "id": "i3"
+      },
+      {
+        "name": "pierś kurczaka",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "bez kości i skóry; około 3/4 lb"
+        ],
+        "sourceText": "pierś kurczaka: 1 szt..",
+        "id": "i4"
+      },
+      {
+        "name": "fasola cannellini",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "puszka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "po 15 oz; odcedzić i opłukać"
+        ],
+        "sourceText": "fasola cannellini: 2 puszka.",
+        "id": "i5"
+      },
+      {
+        "name": "fasola pinto",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "puszka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "15 oz; odcedzić i opłukać"
+        ],
+        "sourceText": "fasola pinto: 1 puszka.",
+        "id": "i6"
+      },
+      {
+        "name": "kumin",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "kumin: 1 łyżka.",
+        "id": "i7"
+      },
+      {
+        "name": "oregano",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oregano: 1 łyżeczka.",
+        "id": "i8"
+      },
+      {
+        "name": "pieprz cayenne",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz cayenne: 0.25 łyżeczka.",
+        "id": "i9"
+      },
+      {
+        "name": "pieprz czarny",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz czarny: 0.25 łyżeczka.",
+        "id": "i10"
+      },
+      {
+        "name": "salsa verde",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "słoik",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "16 oz"
+        ],
+        "sourceText": "salsa verde: 1 słoik.",
+        "id": "i11"
+      },
+      {
+        "name": "bulion drobiowy",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "bulion drobiowy: 2 cup.",
+        "id": "i12"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Umieść pokrojoną cebulę, czosnek, opcjonalne jalapeño, kurczaka i odcedzoną fasolę w wolnowarze.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6"
+        ],
+        "sourceText": "Umieść pokrojoną cebulę,"
+      },
+      {
+        "id": "s2",
+        "text": "Dodaj przyprawy, salsę i bulion; przykryj i gotuj 4 godziny na wysokiej mocy.",
+        "ingredientIds": [
+          "i7",
+          "i8",
+          "i9",
+          "i10",
+          "i11",
+          "i12"
+        ],
+        "sourceText": "Dodaj przyprawy, salsę"
+      },
+      {
+        "id": "s3",
+        "text": "Rozdziel ugotowanego kurczaka na włókna, wymieszaj i rozgnieć część fasoli.",
+        "ingredientIds": [
+          "i4",
+          "i5",
+          "i6"
+        ],
+        "sourceText": "Rozdziel ugotowanego kurczaka"
+      }
+    ],
+    "conflicts": []
+  }
+}

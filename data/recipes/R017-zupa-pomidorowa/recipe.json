@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Zupa pomidorowa ze świeżych pomidorów",
+    "servings": 4,
+    "times": {
+      "total": {
+        "minMinutes": 105,
+        "maxMinutes": 105
+      },
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "pomidory",
+        "amount": {
+          "kind": "range",
+          "value": null,
+          "min": 1,
+          "max": 1.25,
+          "unit": "kg",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "Pomidory: 1–1,25 kg.",
+        "id": "i1"
+      },
+      {
+        "name": "cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cebula: 1 szt..",
+        "id": "i2"
+      },
+      {
+        "name": "marchew",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "marchew: 1 szt..",
+        "id": "i3"
+      },
+      {
+        "name": "seler naciowy",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łodyga",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "seler naciowy: 1 łodyga.",
+        "id": "i4"
+      },
+      {
+        "name": "oliwa",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwa: 2 łyżka.",
+        "id": "i5"
+      },
+      {
+        "name": "koncentrat pomidorowy",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "około"
+        ],
+        "sourceText": "koncentrat pomidorowy: 2 łyżeczka.",
+        "id": "i6"
+      },
+      {
+        "name": "cukier",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "duża szczypta"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cukier: duża szczypta.",
+        "id": "i7"
+      },
+      {
+        "name": "liść laurowy",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "liść laurowy: 2 szt..",
+        "id": "i8"
+      },
+      {
+        "name": "bulion warzywny",
+        "amount": {
+          "kind": "exact",
+          "value": 1.2,
+          "min": null,
+          "max": null,
+          "unit": "l",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "bulion warzywny: 1.2 l.",
+        "id": "i9"
+      },
+      {
+        "name": "pieprz",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz: bez podanej ilości.",
+        "id": "i10"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: bez podanej ilości.",
+        "id": "i11"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Pokrój warzywa; cebulę, marchew i seler duś na oliwie około 10 min.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "sourceText": "Pokrój warzywa; cebulę,"
+      },
+      {
+        "id": "s2",
+        "text": "Dodaj koncentrat, pomidory, cukier, pieprz i liście; duś 10 min. Wlej bulion i gotuj 25 min.",
+        "ingredientIds": [
+          "i1",
+          "i6",
+          "i7",
+          "i8",
+          "i9",
+          "i10"
+        ],
+        "sourceText": "Dodaj koncentrat, pomidory,"
+      },
+      {
+        "id": "s3",
+        "text": "Usuń liście. Bezpiecznie zblenduj przestudzoną zupę, podgrzej i dopraw.",
+        "ingredientIds": [
+          "i8",
+          "i10",
+          "i11"
+        ],
+        "sourceText": "Usuń liście. Bezpiecznie"
+      }
+    ],
+    "conflicts": []
+  }
+}

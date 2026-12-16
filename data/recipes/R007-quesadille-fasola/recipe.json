@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Quesadille z czarną fasolą",
+    "servings": 10,
+    "times": {
+      "total": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      },
+      "preparation": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "cooking": {
+        "minMinutes": 10,
+        "maxMinutes": 10
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "czarna fasola",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "puszka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "puszka 15 oz; odcedzić"
+        ],
+        "sourceText": "czarna fasola: 1 puszka.",
+        "id": "i1"
+      },
+      {
+        "name": "kukurydza mrożona",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "kukurydza mrożona: 1 cup.",
+        "id": "i2"
+      },
+      {
+        "name": "czerwona cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czerwona cebula: 0.5 cup.",
+        "id": "i3"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 1 ząbek.",
+        "id": "i4"
+      },
+      {
+        "name": "świeża kolendra",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "pęczek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "świeża kolendra: 0.25 pęczek.",
+        "id": "i5"
+      },
+      {
+        "name": "cheddar tarty",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cheddar tarty: 2 cup.",
+        "id": "i6"
+      },
+      {
+        "name": "przyprawa taco",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "porcja",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "porcja według receptury przyprawy lub opakowanie; masa niepodana"
+        ],
+        "sourceText": "przyprawa taco: 1 porcja.",
+        "id": "i7"
+      },
+      {
+        "name": "tortille pszenne",
+        "amount": {
+          "kind": "exact",
+          "value": 10,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "tortille pszenne: 10 szt..",
+        "id": "i8"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Połącz odcedzoną fasolę, kukurydzę, posiekaną cebulę, czosnek, kolendrę, cheddar i przyprawę.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7"
+        ],
+        "sourceText": "Połącz odcedzoną fasolę,"
+      },
+      {
+        "id": "s2",
+        "text": "Rozdziel nadzienie między tortille i złóż je na pół.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ],
+        "sourceText": "Rozdziel nadzienie między"
+      },
+      {
+        "id": "s3",
+        "text": "Opiekaj na patelni z obu stron, aż tortilla się zrumieni, a ser stopi.",
+        "ingredientIds": [
+          "i8",
+          "i6"
+        ],
+        "sourceText": "Opiekaj na patelni"
+      }
+    ],
+    "conflicts": []
+  }
+}

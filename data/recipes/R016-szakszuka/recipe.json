@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Szakszuka",
+    "servings": 2,
+    "times": {
+      "total": null,
+      "preparation": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "cooking": {
+        "minMinutes": 20,
+        "maxMinutes": 20
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "oliwa",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwa: 1 łyżka.",
+        "id": "i1"
+      },
+      {
+        "name": "czerwona cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czerwona cebula: 2 szt..",
+        "id": "i2"
+      },
+      {
+        "name": "czerwone chilli",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czerwone chilli: 1 szt..",
+        "id": "i3"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 1 ząbek.",
+        "id": "i4"
+      },
+      {
+        "name": "kolendra świeża",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "mały pęczek"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "kolendra świeża: mały pęczek.",
+        "id": "i5"
+      },
+      {
+        "name": "pomidorki koktajlowe w puszce",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "puszka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "masa puszki niepodana"
+        ],
+        "sourceText": "pomidorki koktajlowe w puszce: 2 puszka.",
+        "id": "i6"
+      },
+      {
+        "name": "cukier",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cukier: 1 łyżeczka.",
+        "id": "i7"
+      },
+      {
+        "name": "jajka",
+        "amount": {
+          "kind": "exact",
+          "value": 4,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "jajka: 4 szt..",
+        "id": "i8"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Smaż cebulę, chilli, czosnek i łodyżki kolendry na oliwie 5 min.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "sourceText": "Smaż cebulę, chilli,"
+      },
+      {
+        "id": "s2",
+        "text": "Dodaj pomidory i cukier; redukuj sos 8–10 min.",
+        "ingredientIds": [
+          "i6",
+          "i7"
+        ],
+        "sourceText": "Dodaj pomidory i"
+      },
+      {
+        "id": "s3",
+        "text": "Zrób cztery wgłębienia, wbij jajka i gotuj pod przykryciem 6–8 min; dodaj listki kolendry.",
+        "ingredientIds": [
+          "i5",
+          "i8"
+        ],
+        "sourceText": "Zrób cztery wgłębienia,"
+      }
+    ],
+    "conflicts": []
+  }
+}

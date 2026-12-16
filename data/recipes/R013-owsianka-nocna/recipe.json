@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Owsianka nocna z chia",
+    "servings": 1,
+    "times": {
+      "total": {
+        "minMinutes": 485,
+        "maxMinutes": 485
+      },
+      "preparation": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "cooking": null,
+      "resting": {
+        "minMinutes": 480,
+        "maxMinutes": 480
+      }
+    },
+    "ingredients": [
+      {
+        "name": "płatki owsiane",
+        "amount": {
+          "kind": "exact",
+          "value": 50,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "płatki owsiane: 50 g.",
+        "id": "i1"
+      },
+      {
+        "name": "mleko",
+        "amount": {
+          "kind": "exact",
+          "value": 118,
+          "min": null,
+          "max": null,
+          "unit": "ml",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "mleko: 118 ml.",
+        "id": "i2"
+      },
+      {
+        "name": "cukier brązowy",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cukier brązowy: 0.5 łyżka.",
+        "id": "i3"
+      },
+      {
+        "name": "cynamon",
+        "amount": {
+          "kind": "exact",
+          "value": 0.125,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cynamon: 0.125 łyżeczka.",
+        "id": "i4"
+      },
+      {
+        "name": "nasiona chia",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "nasiona chia: 0.5 łyżka.",
+        "id": "i5"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "szczypta"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: szczypta.",
+        "id": "i6"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Wymieszaj wszystkie składniki w pojemniku i zamknij.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6"
+        ],
+        "sourceText": "Wymieszaj wszystkie składniki"
+      },
+      {
+        "id": "s2",
+        "text": "Wstaw do lodówki na noc, około 8 godzin.",
+        "ingredientIds": [],
+        "sourceText": "Wstaw do lodówki"
+      }
+    ],
+    "conflicts": []
+  }
+}

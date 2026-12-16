@@ -10,6 +10,8 @@
     <None Include="../../docs/contracts/recipe-draft-v1.strict.schema.json" Link="recipe-draft-v1.strict.schema.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../../docs/contracts/recipe-draft-v1.pcss.schema.json" Link="recipe-draft-v1.pcss.schema.json" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Recipes/image-extraction-prompt-v1.txt" Link="image-extraction-prompt-v1.txt" TargetPath="image-extraction-prompt-v1.txt" CopyToOutputDirectory="PreserveNewest" />
+    <ProjectReference Include="../MealBrain.Core/MealBrain.Core.csproj" />
+    <ProjectReference Include="../MealBrain.Catalog/MealBrain.Catalog.csproj" />
     <PackageReference Include="Microsoft.Extensions.AI" Version="10.11.0" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.11.0" />
     <PackageReference Include="OllamaSharp" Version="5.5.0" />
@@ -29,5 +31,8 @@
     <None Include="../../evals/s3-extraction-check-v2/inputs.json" Link="s3-extraction-check-v2.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../../docs/stage-02/reports/2026-11-04-s3-extraction-check-v2/evidence/extract-*.draft.json" Link="drafts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../../docs/stage-02/reports/2026-11-04-s3-extraction-check-v2/evidence/extract-*.source.txt" Link="drafts/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Using Include="MealBrain.Core" />
   </ItemGroup>
 </Project>

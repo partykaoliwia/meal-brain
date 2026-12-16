@@ -1,4 +1,5 @@
 using MealBrain.ModelLab.Recipes;
+using MealBrain.Catalog;
 
 // Sprawdzenia narzędzi Etapu 3 bez modelu: błędy wracają jako tekst, szkic nie ulega zniszczeniu.
 static class DraftToolsChecks
@@ -12,7 +13,9 @@ static class DraftToolsChecks
         var prefix = Path.Combine(AppContext.BaseDirectory, "extraction-check-v2", "extract-002");
         var session = new DraftSession(RecipeJson.Parse(File.ReadAllText(prefix + ".draft.json")), File.ReadAllText(prefix + ".source.txt"));
         var consent = false;
-        var tools = new DraftTools(session, _ => consent, () => "test");
+        var root = Path.Combine(Path.GetTempPath(), "mealbrain-store-" + Guid.NewGuid().ToString("N"));
+        var store = new LocalRecipeStore(root);
+        var tools = new DraftTools(session, _ => consent, () => "test", store);
 
         Check(tools.GetDraft().Contains("[BRAK ILOŚCI]"), "get_draft nie pokazuje braku ilości.");
         var rev = session.Revision;
@@ -33,7 +36,32 @@ static class DraftToolsChecks
         Check(tools.SetTime("total", 10).StartsWith("OK"), "Nie ustawiono czasu.");
         Check(session.State == DraftState.ReadyForReview, $"Oczekiwano ReadyForReview, jest {session.State}.");
         Check(tools.SaveRecipe().StartsWith("ODMOWA") && session.ApprovedRevision is null, "Zapis bez zgody.");
+        var race = new DraftTools(session, _ => session.SetServings(3, "zmiana").Applied, () => "test", store);
+        Check(race.SaveRecipe().StartsWith("BŁĄD") && !Directory.Exists(root), "Zapisano inną wersję niż pokazana.");
         consent = true;
-        Check(tools.SaveRecipe().StartsWith("OK") && session.State == DraftState.Approved && tools.SavedJson is not null, "Zapis ze zgodą nie zadziałał.");
+        var savedRevision = session.Revision;
+        Check(tools.SaveRecipe().StartsWith("OK") && session.State == DraftState.Approved, "Zapis ze zgodą nie zadziałał.");
+        var id = store.Save(session, savedRevision);
+        var file = Directory.GetFiles(Path.Combine(root, "local")).Single();
+        Check(Path.GetFileNameWithoutExtension(file) == id, "Ponowna próba zdublowała zapis.");
+        var before = File.ReadAllText(file);
+        tools.SetServings(4);
+        try { store.Save(session, savedRevision); throw new Exception("Stara zgoda obejmuje nową wersję."); }
+        catch (InvalidOperationException) { }
+        Check(File.ReadAllText(file) == before && tools.SaveRecipe().StartsWith("OK"), "Utracono zatwierdzoną wersję.");
+        Check(Directory.GetFiles(Path.Combine(root, "local")).Length == 2, "Brak nowej wersji.");
+        var draft = DraftFiles.Load(prefix + ".draft.json");
+        Check(draft.OriginalText == session.OriginalText, "Utracono źródło S3.");
+        var image = Path.Combine(root, "draft.json");
+        File.WriteAllText(image, System.Text.Json.JsonSerializer.Serialize(session.Document, RecipeJson.Options));
+        File.WriteAllText(Path.Combine(root, "transcription.json"), """{"text":"tekst OCR"}""");
+        Check(DraftFiles.Load(image) is { SourceKind: "ocr", OriginalText: "tekst OCR" }, "Utracono transkrypcję S1.");
+        File.Delete(Path.Combine(root, "transcription.json"));
+        File.WriteAllText(Path.Combine(root, "source.json"), "{\"image_sha256\":\"" + new string('A', 64) + "\"}");
+        var direct = DraftFiles.Load(image);
+        Check(direct.SourceKind == "image" && direct.OpenReviewIssues.Length > 0 &&
+            !direct.Approve(direct.Revision, "test").Applied, "Obraz wymaga sprawdzenia cytatów.");
+        Directory.Delete(root, true);
+        Console.WriteLine("OK: narzędzia, import S1 i S3, odmowa, zmiana wersji i ponowienie zapisu.");
     }
 }

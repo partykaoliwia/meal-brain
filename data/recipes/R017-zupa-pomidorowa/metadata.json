@@ -1,0 +1,22 @@
+{
+  "id": "R017",
+  "displayTitle": "Zupa pomidorowa ze świeżych pomidorów",
+  "tags": [
+    "zupa",
+    "pomidory"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.bbcgoodfood.com/recipes/tomato-soup",
+    "author": "Jeni Wright / Good Food",
+    "title": "tomato-soup",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": []
+  },
+  "yieldNote": "4 porcje obiadowe albo 6 małych porcji przystawkowych."
+}

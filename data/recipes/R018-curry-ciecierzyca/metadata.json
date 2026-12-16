@@ -1,0 +1,25 @@
+{
+  "id": "R018",
+  "displayTitle": "Curry z ciecierzycy i szpinaku",
+  "tags": [
+    "obiad",
+    "curry",
+    "ciecierzyca"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.bbcgoodfood.com/recipes/kadala-curry",
+    "author": "Good Food team; Jon Gregg / Good Food",
+    "title": "kadala-curry",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [
+      "Wybrano opcjonalny ryż zamiast wariantu z dhalem; jego ilości nie podano."
+    ]
+  },
+  "yieldNote": null
+}

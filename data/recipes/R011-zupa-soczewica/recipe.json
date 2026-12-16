@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Zupa z soczewicy, warzyw i mleka kokosowego",
+    "servings": 4,
+    "times": {
+      "total": {
+        "minMinutes": 55,
+        "maxMinutes": 55
+      },
+      "preparation": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      },
+      "cooking": {
+        "minMinutes": 40,
+        "maxMinutes": 40
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "pieczarki",
+        "amount": {
+          "kind": "exact",
+          "value": 16,
+          "min": null,
+          "max": null,
+          "unit": "oz",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieczarki: 16 oz.",
+        "id": "i1"
+      },
+      {
+        "name": "olej",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "olej: 2 łyżka.",
+        "id": "i2"
+      },
+      {
+        "name": "marchew",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "marchew: 3 szt..",
+        "id": "i3"
+      },
+      {
+        "name": "seler naciowy",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "łodyga",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "seler naciowy: 3 łodyga.",
+        "id": "i4"
+      },
+      {
+        "name": "cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "żółta"
+        ],
+        "sourceText": "cebula: 1 szt..",
+        "id": "i5"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 2 ząbek.",
+        "id": "i6"
+      },
+      {
+        "name": "tymianek",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "suszony"
+        ],
+        "sourceText": "tymianek: 0.5 łyżeczka.",
+        "id": "i7"
+      },
+      {
+        "name": "szałwia",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "szałwia: 0.5 łyżeczka.",
+        "id": "i8"
+      },
+      {
+        "name": "rozmaryn",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "suszony"
+        ],
+        "sourceText": "rozmaryn: 0.5 łyżeczka.",
+        "id": "i9"
+      },
+      {
+        "name": "soczewica brązowa",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "soczewica brązowa: 1 cup.",
+        "id": "i10"
+      },
+      {
+        "name": "bulion warzywny",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "bulion warzywny: 3 cup.",
+        "id": "i11"
+      },
+      {
+        "name": "mleko kokosowe",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "puszka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "13,5 oz; pełnotłuste"
+        ],
+        "sourceText": "mleko kokosowe: 1 puszka.",
+        "id": "i12"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: 0.5 łyżeczka.",
+        "id": "i13"
+      },
+      {
+        "name": "pieprz",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz: 0.25 łyżeczka.",
+        "id": "i14"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Podsmaż pokrojone pieczarki na oleju ze szczyptą soli i pieprzu, aż odparuje płyn.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i13",
+          "i14"
+        ],
+        "sourceText": "Podsmaż pokrojone pieczarki"
+      },
+      {
+        "id": "s2",
+        "text": "Dodaj pokrojone warzywa, czosnek i zioła. Smaż do zmięknięcia cebuli.",
+        "ingredientIds": [
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8",
+          "i9"
+        ],
+        "sourceText": "Dodaj pokrojone warzywa,"
+      },
+      {
+        "id": "s3",
+        "text": "Dodaj soczewicę i bulion. Gotuj pod przykryciem około 20 min do miękkości. Wlej mleko kokosowe, gotuj 5 min i dopraw.",
+        "ingredientIds": [
+          "i10",
+          "i11",
+          "i12",
+          "i13",
+          "i14"
+        ],
+        "sourceText": "Dodaj soczewicę i"
+      }
+    ],
+    "conflicts": []
+  }
+}

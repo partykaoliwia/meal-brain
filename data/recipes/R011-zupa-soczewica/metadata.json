@@ -1,0 +1,23 @@
+{
+  "id": "R011",
+  "displayTitle": "Zupa z soczewicy, warzyw i mleka kokosowego",
+  "tags": [
+    "zupa",
+    "soczewica"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/creamy-lentil-vegetable-soup/",
+    "author": "Beth Moncel / Budget Bytes",
+    "title": "creamy-lentil-vegetable-soup",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [],
+    "demoSha256": "2915660ABC9928C54052C86D42871CC3090EA263503A9216FBA8067B1DD0B502"
+  },
+  "yieldNote": "4 porcje po 1,5 cup. Miary objętości pozostają w jednostkach źródła."
+}

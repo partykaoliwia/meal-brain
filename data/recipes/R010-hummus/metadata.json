@@ -1,0 +1,22 @@
+{
+  "id": "R010",
+  "displayTitle": "Hummus klasyczny",
+  "tags": [
+    "pasta do pieczywa",
+    "ciecierzyca"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/homemade-hummus/",
+    "author": "Beth Moncel / Budget Bytes",
+    "title": "homemade-hummus",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": []
+  },
+  "yieldNote": "Porcja źródłowa: około 1/4 cup hummusu."
+}

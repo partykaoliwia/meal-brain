@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MealBrain.Catalog/MealBrain.Catalog.csproj" />
+    <Project Path="src/MealBrain.Catalog.Cli/MealBrain.Catalog.Cli.csproj" />
+    <Project Path="src/MealBrain.Core/MealBrain.Core.csproj" />
+    <Project Path="src/MealBrain.ModelLab/MealBrain.ModelLab.csproj" />
+    <Project Path="src/MealBrain.Web/MealBrain.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MealBrain.Catalog.Checks/MealBrain.Catalog.Checks.csproj" />
+    <Project Path="tests/MealBrain.ModelLab.Checks/MealBrain.ModelLab.Checks.csproj" />
+  </Folder>
+</Solution>

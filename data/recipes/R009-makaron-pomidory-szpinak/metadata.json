@@ -1,0 +1,24 @@
+{
+  "id": "R009",
+  "displayTitle": "Makaron z pomidorami i szpinakiem",
+  "tags": [
+    "obiad",
+    "makaron"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/creamy-tomato-spinach-pasta/",
+    "author": "Beth Moncel / Budget Bytes",
+    "title": "creamy-tomato-spinach-pasta",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [
+      "Dla parmezanu zachowano 1/4 cup: strona podaje niespójne przeliczenia 25 i 30 g. Nie wybierano arbitralnie gramatury."
+    ]
+  },
+  "yieldNote": null
+}

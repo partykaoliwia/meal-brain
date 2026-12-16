@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Hummus klasyczny",
+    "servings": 6,
+    "times": {
+      "total": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "preparation": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "ciecierzyca",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "puszka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "puszka 15 oz; odcedzić"
+        ],
+        "sourceText": "ciecierzyca: 1 puszka.",
+        "id": "i1"
+      },
+      {
+        "name": "oliwa",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwa: 2 łyżka.",
+        "id": "i2"
+      },
+      {
+        "name": "sok z cytryny",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sok z cytryny: 0.25 cup.",
+        "id": "i3"
+      },
+      {
+        "name": "tahini",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "tahini: 0.25 cup.",
+        "id": "i4"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 1 ząbek.",
+        "id": "i5"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: 0.5 łyżeczka.",
+        "id": "i6"
+      },
+      {
+        "name": "kumin",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "kumin: 0.25 łyżeczka.",
+        "id": "i7"
+      },
+      {
+        "name": "woda",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": true,
+        "qualifiers": [
+          "w razie potrzeby do rozrzedzenia"
+        ],
+        "sourceText": "woda: bez podanej ilości.",
+        "id": "i8"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Zblenduj odcedzoną ciecierzycę, oliwę, sok, tahini, czosnek, sól i kumin.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7"
+        ],
+        "sourceText": "Zblenduj odcedzoną ciecierzycę,"
+      },
+      {
+        "id": "s2",
+        "text": "Jeśli pasta jest zbyt sucha, dodawaj wodę do uzyskania odpowiedniej konsystencji.",
+        "ingredientIds": [
+          "i8"
+        ],
+        "sourceText": "Jeśli pasta jest"
+      }
+    ],
+    "conflicts": []
+  }
+}

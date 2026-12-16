@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Curry z ciecierzycy i szpinaku",
+    "servings": 4,
+    "times": {
+      "total": null,
+      "preparation": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      },
+      "cooking": {
+        "minMinutes": 25,
+        "maxMinutes": 25
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "olej",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "olej: 2 łyżka.",
+        "id": "i1"
+      },
+      {
+        "name": "cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cebula: 1 szt..",
+        "id": "i2"
+      },
+      {
+        "name": "chilli",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "chilli: 1 łyżeczka.",
+        "id": "i3"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 9,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 9 ząbek.",
+        "id": "i4"
+      },
+      {
+        "name": "imbir",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "kawałek wielkości kciuka"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "imbir: kawałek wielkości kciuka.",
+        "id": "i5"
+      },
+      {
+        "name": "kolendra mielona",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "kolendra mielona: 1 łyżka.",
+        "id": "i6"
+      },
+      {
+        "name": "kumin",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "kumin: 2 łyżka.",
+        "id": "i7"
+      },
+      {
+        "name": "garam masala",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "garam masala: 1 łyżka.",
+        "id": "i8"
+      },
+      {
+        "name": "koncentrat pomidorowy",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "koncentrat pomidorowy: 2 łyżka.",
+        "id": "i9"
+      },
+      {
+        "name": "ciecierzyca",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "puszka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "po 400 g; odcedzić, nie jest to masa po odsączeniu"
+        ],
+        "sourceText": "ciecierzyca: 2 puszka.",
+        "id": "i10"
+      },
+      {
+        "name": "pomidory krojone",
+        "amount": {
+          "kind": "exact",
+          "value": 400,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pomidory krojone: 400 g.",
+        "id": "i11"
+      },
+      {
+        "name": "krem kokosowy creamed coconut",
+        "amount": {
+          "kind": "exact",
+          "value": 100,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "nie mleko kokosowe"
+        ],
+        "sourceText": "krem kokosowy creamed coconut: 100 g.",
+        "id": "i12"
+      },
+      {
+        "name": "kolendra świeża",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "pół małego opakowania"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "kolendra świeża: pół małego opakowania.",
+        "id": "i13"
+      },
+      {
+        "name": "szpinak",
+        "amount": {
+          "kind": "exact",
+          "value": 100,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "szpinak: 100 g.",
+        "id": "i14"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "wymieniona w kroku"
+        ],
+        "sourceText": "sól: 0.5 łyżeczka.",
+        "id": "i15"
+      },
+      {
+        "name": "woda",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "do pasty i rozrzedzenia"
+        ],
+        "sourceText": "woda: bez podanej ilości.",
+        "id": "i16"
+      },
+      {
+        "name": "ryż ugotowany",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": true,
+        "qualifiers": [
+          "do podania; alternatywa dla dhalu"
+        ],
+        "sourceText": "ryż ugotowany: bez podanej ilości.",
+        "id": "i17"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Smaż cebulę i chilli na części oleju około 8 min. Zblenduj z czosnkiem, imbirem, resztą oleju, przyprawami, koncentratem i solą.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8",
+          "i9",
+          "i15",
+          "i16"
+        ],
+        "sourceText": "Smaż cebulę i"
+      },
+      {
+        "id": "s2",
+        "text": "Podsmaż pastę 2 min, dodaj odcedzoną ciecierzycę i pomidory; gotuj 5 min.",
+        "ingredientIds": [
+          "i10",
+          "i11"
+        ],
+        "sourceText": "Podsmaż pastę 2"
+      },
+      {
+        "id": "s3",
+        "text": "Dodaj krem kokosowy i trochę wody na 5 min, potem świeżą kolendrę i szpinak do zwiędnięcia. Ryż jest opcją podania.",
+        "ingredientIds": [
+          "i12",
+          "i13",
+          "i14",
+          "i16",
+          "i17"
+        ],
+        "sourceText": "Dodaj krem kokosowy"
+      }
+    ],
+    "conflicts": []
+  }
+}

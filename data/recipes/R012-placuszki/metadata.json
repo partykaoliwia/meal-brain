@@ -1,0 +1,22 @@
+{
+  "id": "R012",
+  "displayTitle": "Puszyste placuszki",
+  "tags": [
+    "śniadanie",
+    "placuszki"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/homemade-pancakes/",
+    "author": "Beth Moncel / Budget Bytes",
+    "title": "homemade-pancakes",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": []
+  },
+  "yieldNote": "Uzysk: około 8 placuszków, 4 porcje po 2 sztuki."
+}

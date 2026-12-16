@@ -4,3 +4,4 @@
 /evals/s1-import-v2/*.local*.json
 /evals/s1-progress-v3/*.local*.json
 **/__pycache__/
+/data/recipes/local/

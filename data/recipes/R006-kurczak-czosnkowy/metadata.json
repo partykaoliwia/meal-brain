@@ -1,0 +1,23 @@
+{
+  "id": "R006",
+  "displayTitle": "Kurczak w kremowym sosie czosnkowym",
+  "tags": [
+    "obiad",
+    "kurczak"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/creamy-garlic-chicken/",
+    "author": "Marsha McDougal / Budget Bytes",
+    "title": "creamy-garlic-chicken",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": [],
+    "demoSha256": "1563F1D760903558BB343F4BB0082C2903E620947591D814F8F514BF2F05FDFD"
+  },
+  "yieldNote": null
+}

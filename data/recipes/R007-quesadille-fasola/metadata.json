@@ -1,0 +1,23 @@
+{
+  "id": "R007",
+  "displayTitle": "Quesadille z czarną fasolą",
+  "tags": [
+    "obiad",
+    "tortilla",
+    "fasola"
+  ],
+  "source": {
+    "kind": "web",
+    "url": "https://www.budgetbytes.com/hearty-black-bean-quesadillas/",
+    "author": "Beth Moncel / Budget Bytes",
+    "title": "hearty-black-bean-quesadillas",
+    "imagePath": null,
+    "accessedOn": "2026-11-26",
+    "sourceTextBasis": "curated-polish-note"
+  },
+  "review": {
+    "status": "pending-user-review",
+    "notes": []
+  },
+  "yieldNote": "Uzysk: 10 quesadilli; porcja źródłowa oznacza jedną sztukę."
+}

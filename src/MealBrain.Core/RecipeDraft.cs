@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace MealBrain.ModelLab.Recipes;
+namespace MealBrain.Core;
 
 public sealed record RecipeExtractionDocument
 {

@@ -1,0 +1,52 @@
+MealBrAIn — interfejs w przeglądarce
+
+1. Otwórz terminal w katalogu meal-brain.
+2. Uruchom:
+   dotnet run --project .\src\MealBrain.Web
+3. Otwórz http://localhost:5187
+4. Zatrzymanie: Ctrl+C w terminalu.
+
+Wymagany jest zainstalowany .NET SDK 10. Nie trzeba uruchamiać Ollamy,
+podawać klucza PCSS ani instalować pakietów npm.
+Samo otwarcie index.html z dysku nie uruchomi wyszukiwarki — potrzebny
+jest lokalny serwer z punktu 2. Działa tylko na tym komputerze.
+
+Co można sprawdzić:
+- Wpisz „z kurczakiem mniej niż godzinę”: 2 wyniki, 35 i 40 minut.
+- Wybierz „Do 30 minut”: hummus, quesadille i makaron ze szpinakiem.
+- Filtruj po składniku, wykluczeniu i kategorii; sortuj wyniki.
+- Otwórz przepis: składniki do odhaczania, kroki, czas i źródło.
+- Przy batonach R001 zobaczysz brak jednostki oleju oraz brak instrukcji.
+- Kliknij serce i przejdź do „Ulubione”. Zapis dotyczy tej przeglądarki.
+- Pobierz oryginalną strukturę JSON albo wydrukuj widok przepisu.
+
+Skąd są dane:
+Konsola i przeglądarka używają tego samego katalogu data/recipes.
+Po ręcznej edycji JSON kliknij ikonę odświeżenia kolekcji na stronie.
+Przeglądarka nie zmienia plików przepisów. Odhaczenie składników trwa
+do odświeżenia strony; ulubione są zapisywane lokalnie w przeglądarce.
+Wybierz Demo, aby wyświetlić trzy przykłady sprawdzone ze źródłami.
+Zatwierdzone pokazuje zapisy po Twojej zgodzie w konsoli. Kliknij odśwież
+po dodaniu przepisu. Wszystkie 20 przykładów pozostaje do Twojej oceny.
+
+Czy wyszukuje agent:
+Jeszcze nie. Serwer używa istniejącego kodu C# z MealBrain.Catalog.
+Obsługuje proste składniki i warunki czasu, np. „bez szpinaku”, „do 30 min”.
+Filtr „bez” sprawdza nazwy zapisanych składników. Czas oznacza czas
+całkowity; rekordy z nieznanym czasem są pomijane przy limicie minut.
+Nie ma tu jeszcze planowania tygodnia, importu zdjęć ani integracji modeli.
+Interfejs i lokalne API są punktem wyjścia do podłączenia narzędzi agenta.
+
+Pliki:
+- src/MealBrain.Web/wwwroot: HTML, CSS i JavaScript, ciemny motyw.
+- src/MealBrain.Web/Program.cs: lokalny serwer oraz endpointy API.
+- src/MealBrain.Web/CatalogView.cs: dane do widoków i wspólne filtrowanie.
+- tools/check_recipe_web.mjs: testy lokalnego API.
+
+Sprawdzenie:
+  dotnet build .\src\MealBrain.Web
+  dotnet run --project .\tests\MealBrain.Catalog.Checks
+  node .\tools\check_recipe_web.mjs
+Ostatnie polecenie wykonaj w drugim terminalu, przy działającym serwerze.
+
+Wspólna gałąź i demonstracja zapisu są opisane w docs/integracja.md.

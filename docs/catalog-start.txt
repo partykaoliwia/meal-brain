@@ -1,0 +1,39 @@
+MealBrAIn — katalog startowy i dalsza praca
+Gałąź codex/integration-skeleton
+
+URUCHOMIENIE (PowerShell z katalogu repozytorium)
+
+  dotnet run --project .\src\MealBrain.Catalog.Cli
+
+Potrzebny .NET 10. Konsola nie wymaga Ollamy, PCSS, klucza API ani
+połączenia z internetem podczas używania. Brak nowych pakietów NuGet.
+
+W konsoli:
+  lista
+  demo
+  zatwierdzone
+  pokaż R006
+  znajdź coś z kurczakiem mniej niż godzinę
+  szukaj z ryżem bez kurczaka do 40 minut
+  szukaj z pomidorami do 30 minut
+  json R006
+  źródło R006
+  sprawdź
+  koniec
+
+Pojedyncze polecenie bez trybu rozmowy:
+  dotnet run --project .\src\MealBrain.Catalog.Cli -- lista
+  dotnet run --project .\src\MealBrain.Catalog.Cli -- pokaz R001
+  dotnet run --project .\src\MealBrain.Catalog.Cli -- szukaj "z kurczakiem mniej niż godzinę"
+
+Wyszukiwanie używa prostych reguł oraz niewielkiego słownika odmian nazw
+składników. Pokazuje rozpoznane warunki. To nie jest jeszcze swobodna
+rozmowa ani RAG. Warunki typu „około 30 minut” wymagają doprecyzowania.
+„Mniej niż godzinę” znaczy <60; „do godziny” znaczy <=60 minut.
+Sprawdzana jest górna granica podanego czasu CAŁKOWITEGO. Brak total
+wyklucza pozycję z filtrem czasu. Czasów etapów nie sumujemy automatycznie.
+Filtr „bez” dotyczy nazw zapisanych składników, nie pełnej analizy alergennej.
+
+Kolekcja startowa jest w data/recipes. Zatwierdzone zapisy konsoli trafiają
+do data/recipes/local i są pomijane przez Git. Uruchom konsolę katalogu
+ponownie po dodaniu przepisu. Szczegóły w docs/integracja.md.

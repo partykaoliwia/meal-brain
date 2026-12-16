@@ -1,5 +1,6 @@
 using Microsoft.Extensions.AI;
 using OllamaSharp;
+using MealBrain.Catalog;
 
 namespace MealBrain.ModelLab.Recipes;
 
@@ -51,31 +52,36 @@ public static class DraftToolConsole
         DraftTools? tools = null;
         var history = new List<ChatMessage>();
         var lastUser = "";
-        var outDir = Path.GetFullPath(Path.Combine("runs", $"{DateTime.UtcNow:yyyyMMdd-HHmmss}-tools"));
+        var store = new LocalRecipeStore(RecipeCatalog.FindDirectory());
 
-        Console.WriteLine($"Rozmowa z narzędziami, model {model}. Komendy: /case ryz|ogorki|kanapki|sos, /show, /history, /exit.");
+        Console.WriteLine($"Rozmowa z narzędziami, model {model}. Komendy: /case ryz|ogorki|kanapki|sos, /load <plik>, /show, /review N, /save, /history, /exit.");
         while (true)
         {
             Console.Write("> ");
             var line = Console.ReadLine()?.Trim();
             if (line is null || line == "/exit") break;
             if (line.Length == 0) continue;
-            if (line.StartsWith("/case"))
+            if (line.StartsWith("/case") || line.StartsWith("/load "))
             {
-                var name = line[5..].Trim();
-                if (!Cases.TryGetValue(name, out var file)) { Console.WriteLine("Dostępne: " + string.Join(", ", Cases.Keys)); continue; }
-                var prefix = Path.Combine(AppContext.BaseDirectory, "drafts", $"extract-{file:000}");
-                var source = await File.ReadAllTextAsync(prefix + ".source.txt");
-                session = new DraftSession(RecipeJson.Parse(await File.ReadAllTextAsync(prefix + ".draft.json")), source);
-                tools = new DraftTools(session, ConfirmSave, () => lastUser);
+                if (line.StartsWith("/case"))
+                {
+                    if (!Cases.TryGetValue(line[5..].Trim(), out var file)) { Console.WriteLine("Dostępne: " + string.Join(", ", Cases.Keys)); continue; }
+                    line = "/load " + Path.Combine(AppContext.BaseDirectory, "drafts", $"extract-{file:000}.draft.json");
+                }
+                var draft = DraftFiles.TryOpen(line);
+                if (draft is null) { session = null; tools = null; continue; }
+                session = draft;
+                tools = new DraftTools(draft, revision => DraftFiles.Confirm(draft, revision, Console.In), () => lastUser, store);
                 options.Tools = tools.Create();
                 history = [new(ChatRole.System, prompt)];
-                Console.WriteLine($"Źródło:\n{source.Trim()}\n");
+                Console.WriteLine($"Źródło:\n{draft.OriginalText.Trim()}\n");
                 DraftConsole.Print(session);
                 continue;
             }
             if (session is null || tools is null) { Console.WriteLine("Najpierw: /case ogorki"); continue; }
             if (line == "/show") { DraftConsole.Print(session); continue; }
+            if (line == "/save") { Console.WriteLine(tools.SaveRecipe()); continue; }
+            if (line.StartsWith("/review")) { DraftFiles.Review(session, line); continue; }
             if (line == "/history")
             {
                 foreach (var h in session.History) Console.WriteLine($"  r{h.Revision} {h.Operation} {h.Target}: {h.OldValue ?? "-"} → {h.NewValue ?? "-"}");
@@ -94,23 +100,12 @@ public static class DraftToolConsole
             }
             catch (Exception ex) when (ex is HttpRequestException or TaskCanceledException or InvalidOperationException)
             {
-                Console.WriteLine($"Błąd modelu: {ex.Message}. Szkic bez zmian.");
+                Console.WriteLine($"Błąd modelu: {ex.Message}. Sprawdź wykonane operacje przez /show i /history.");
+                foreach (var t in tools.Trace.Skip(traceStart)) Console.WriteLine("  [tool] " + t);
                 history.RemoveAt(history.Count - 1);
-            }
-            if (tools.SavedJson is not null)
-            {
-                Directory.CreateDirectory(outDir);
-                var path = Path.Combine(outDir, "saved-recipe.json");
-                await File.WriteAllTextAsync(path, tools.SavedJson);
-                Console.WriteLine($"Zapisano plik: {path}");
             }
         }
         return 0;
     }
 
-    private static bool ConfirmSave(int revision)
-    {
-        Console.Write($"  Czy zapisać rewizję {revision}? [t/N] ");
-        return string.Equals(Console.ReadLine()?.Trim(), "t", StringComparison.OrdinalIgnoreCase);
-    }
 }

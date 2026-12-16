@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Smażony ryż z kurczakiem",
+    "servings": 4,
+    "times": {
+      "total": {
+        "minMinutes": 35,
+        "maxMinutes": 35
+      },
+      "preparation": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      },
+      "cooking": {
+        "minMinutes": 20,
+        "maxMinutes": 20
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "ząbek",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek: 2 ząbek.",
+        "id": "i1"
+      },
+      {
+        "name": "imbir tarty",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "świeży"
+        ],
+        "sourceText": "imbir tarty: 1 łyżeczka.",
+        "id": "i2"
+      },
+      {
+        "name": "dymka",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "dymka: 3 szt..",
+        "id": "i3"
+      },
+      {
+        "name": "marchew",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "marchew: 1 szt..",
+        "id": "i4"
+      },
+      {
+        "name": "czerwona papryka",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czerwona papryka: 1 szt..",
+        "id": "i5"
+      },
+      {
+        "name": "groszek mrożony",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "groszek mrożony: 1 cup.",
+        "id": "i6"
+      },
+      {
+        "name": "pierś kurczaka",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "duża"
+        ],
+        "sourceText": "pierś kurczaka: 1 szt..",
+        "id": "i7"
+      },
+      {
+        "name": "jajka",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "duże"
+        ],
+        "sourceText": "jajka: 2 szt..",
+        "id": "i8"
+      },
+      {
+        "name": "olej",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "2 łyżki do jajek, 1 do kurczaka"
+        ],
+        "sourceText": "olej: 3 łyżka.",
+        "id": "i9"
+      },
+      {
+        "name": "olej sezamowy",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "z prażonego sezamu"
+        ],
+        "sourceText": "olej sezamowy: 2 łyżka.",
+        "id": "i10"
+      },
+      {
+        "name": "sos sojowy",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sos sojowy: 3 łyżka.",
+        "id": "i11"
+      },
+      {
+        "name": "ryż ugotowany i ostudzony",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "ryż ugotowany i ostudzony: 3 cup.",
+        "id": "i12"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Pokrój warzywa i kurczaka. Jajka usmaż na 2 łyżkach oleju i odłóż.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i7",
+          "i8",
+          "i9"
+        ],
+        "sourceText": "Pokrój warzywa i"
+      },
+      {
+        "id": "s2",
+        "text": "Podsmaż marchew 2 min, następnie paprykę i białą część dymki 1 min. Dodaj groszek, podgrzej i odłóż.",
+        "ingredientIds": [
+          "i3",
+          "i4",
+          "i5",
+          "i6"
+        ],
+        "sourceText": "Podsmaż marchew 2"
+      },
+      {
+        "id": "s3",
+        "text": "Dodaj pozostały olej i smaż kurczaka, aż będzie gotowy. W połowie smażenia dodaj czosnek i imbir.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i7",
+          "i9"
+        ],
+        "sourceText": "Dodaj pozostały olej"
+      },
+      {
+        "id": "s4",
+        "text": "Wmieszaj ryż, podgrzej 2 min, dodaj sos sojowy, olej sezamowy, jajka, warzywa i ziele dymki.",
+        "ingredientIds": [
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i8",
+          "i10",
+          "i11",
+          "i12"
+        ],
+        "sourceText": "Wmieszaj ryż, podgrzej"
+      }
+    ],
+    "conflicts": []
+  }
+}

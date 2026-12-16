@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c1013">
+  <meta name="description" content="Twoja lokalna kolekcja przepisów. Znajdź coś dobrego po składnikach i czasie przygotowania.">
+  <title>MealBrAIn — Twoje przepisy</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css?v=2">
+  <script src="/app.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Przejdź do przepisów</a>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="MealBrAIn — strona główna"><span class="brand-mark" data-icon="bowl"></span><span>MealBr<span class="brand-ai">AI</span>n</span></a>
+      <div class="nav-caption">TWOJA KOLEKCJA</div>
+      <nav aria-label="Nawigacja kolekcji">
+        <button id="nav-all" class="nav-item active" type="button" aria-current="page"><span data-icon="grid"></span><span>Wszystkie przepisy</span><span class="nav-count" id="total-nav">—</span></button>
+        <button id="nav-favorites" class="nav-item" type="button"><span data-icon="heart"></span><span>Ulubione</span><span class="nav-count" id="favorite-count">0</span></button>
+      </nav>
+      <div class="sidebar-footer"><button id="about-button" class="text-button" type="button"><span data-icon="info"></span>O kolekcji</button><p>Twoje przepisy.<br>W jednym miejscu.</p></div>
+    </aside>
+
+    <main id="content" class="main-content">
+      <header class="page-header">
+        <div><p class="eyebrow">MEALBRAIN / PRZEPISY</p><h1 id="page-title">Na co masz dziś ochotę?</h1><p class="page-subtitle" id="page-subtitle">Wybierz składniki. Znajdź coś dla siebie.</p></div>
+        <button id="refresh-button" class="icon-button" type="button" aria-label="Odśwież kolekcję" title="Odśwież kolekcję"><span data-icon="refresh"></span></button>
+      </header>
+
+      <section class="search-section" aria-label="Wyszukiwanie i filtry">
+        <form id="search-form">
+          <div class="search-bar"><span data-icon="search"></span><label for="query" class="sr-only">Szukaj przepisu</label><input id="query" name="q" type="search" placeholder="Szukaj przepisu, np. kurczak poniżej godziny" autocomplete="off" maxlength="300"><button class="primary-button" type="submit">Znajdź</button></div>
+          <div class="filter-row">
+            <label class="field"><span>Ze składnikiem</span><input id="ingredient" type="text" placeholder="np. kurczak, ryż" maxlength="150"></label>
+            <label class="field"><span>Bez składnika</span><input id="without" type="text" placeholder="np. szpinak" maxlength="150"></label>
+            <label class="field time-field"><span>Czas całkowity</span><select id="max-time"><option value="">Dowolny czas</option value="15">Do 15 minut</option><option value="30">Do 30 minut</option><option value="45">Do 45 minut</option><option value="60">Do godziny</option><option value="120">Do 2 godzin</option></select></label>
+            <button type="button" id="reset-button" class="reset-button" hidden>Wyczyść filtry</button>
+          </div>
+        </form>
+        <div class="category-row" id="categories" role="group" aria-label="Kategoria przepisu"></div>
+        <p id="search-hint" class="filter-hint" hidden>Filtr czasu pomija przepisy bez podanego czasu całkowitego.</p>
+        <div id="search-error" class="error-message" role="alert" hidden></div>
+      </section>
+
+      <section class="collection-section" aria-labelledby="collection-heading">
+        <div class="collection-toolbar"><div><h2 id="collection-heading">Twoje przepisy <span id="result-count" class="result-count">—</span></h2><p id="collection-note">Kolekcja startowa i Twoje lokalne zapisy.</p></div><div class="collection-controls">
+          <label class="sort-field"><span class="sr-only">Zbiór przepisów</span><select id="collection"><option value="">Cały katalog</option><option value="demo">Demo</option><option value="approved">Zatwierdzone</option></select></label>
+          <label class="sort-field"><span class="sr-only">Kolejność przepisów</span><select id="sort"><option value="time">Od najszybszych</option><option value="name">Alfabetycznie</option><option value="catalog">Kolejność katalogu</option></select></label></div></div>
+        <p id="live-status" class="sr-only" role="status" aria-live="polite"></p>
+        <div id="recipe-grid" class="recipe-grid" aria-busy="true"></div>
+        <div id="empty-state" class="empty-state" hidden><span class="empty-icon" id="empty-icon" data-icon="search"></span><h3 id="empty-title">Brak wyników</h3><p id="empty-description"></p><button id="empty-reset" class="secondary-button" type="button">Wyczyść filtry</button></div>
+      </section>
+      <footer class="page-footer"><span>MealBrAIn</span><span>Małe pomysły na dobre jedzenie.</span></footer>
+    </main>
+  </div>
+
+  <dialog id="recipe-dialog" aria-labelledby="recipe-title">
+    <div class="dialog-topbar"><span class="dialog-caption">TWÓJ PRZEPIS</span><button id="close-recipe" class="icon-button" type="button" aria-label="Zamknij przepis"><span data-icon="close"></span></button></div>
+    <div id="recipe-detail"></div>
+  </dialog>
+
+  <dialog id="about-dialog" aria-labelledby="about-title">
+    <div class="dialog-topbar"><span class="dialog-caption">MEALBRAIN</span><button id="close-about" class="icon-button" type="button" aria-label="Zamknij informacje"><span data-icon="close"></span></button></div>
+    <div class="about-content"><span class="about-mark" data-icon="bowl"></span><h2 id="about-title">Przepisy w jednym miejscu.</h2><p id="about-stats">Kolekcja przepisów ze screenów i internetu.</p><p>Wybierz Demo, aby wyświetlić przykłady sprawdzone ze źródłem. W zakładce Zatwierdzone znajdziesz przepisy zapisane przez Ciebie w konsoli. Jeśli oryginał nie zawiera ilości, porcji lub instrukcji, pokazujemy ten brak zamiast dopisywać dane.</p><p>Czas przy filtrach oznacza czas całkowity. Przepis z nieznanym czasem nie pojawi się w wynikach z limitem minut.</p><p>Ulubione zapisują się w tej przeglądarce. Nie zmieniają plików przepisów.</p><p class="about-footnote">Wyszukiwanie obsługuje proste nazwy składników i warunki czasu. Filtr „bez” sprawdza zapisane nazwy produktów.</p></div>
+  </dialog>
+</body>
+</html>

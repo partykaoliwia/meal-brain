@@ -29,4 +29,7 @@
     <None Include="../../docs/contracts/recipe-draft-v1.example.json" Link="recipe-draft-v1.example.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../../docs/stage-02/test-cases.md" Link="test-cases.md" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
+  <ItemGroup>
+    <Using Include="MealBrain.Core" />
+  </ItemGroup>
 </Project>

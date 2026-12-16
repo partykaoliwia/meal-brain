@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Kurczak w kremowym sosie czosnkowym",
+    "servings": 4,
+    "times": {
+      "total": {
+        "minMinutes": 40,
+        "maxMinutes": 40
+      },
+      "preparation": {
+        "minMinutes": 10,
+        "maxMinutes": 10
+      },
+      "cooking": {
+        "minMinutes": 30,
+        "maxMinutes": 30
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "pierś kurczaka",
+        "amount": {
+          "kind": "exact",
+          "value": 600,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "2 filety; łączna masa około 600 g podana na stronie"
+        ],
+        "sourceText": "pierś kurczaka: 600 g.",
+        "id": "i1"
+      },
+      {
+        "name": "zioła włoskie",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "zioła włoskie: 0.5 łyżeczka.",
+        "id": "i2"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: 0.5 łyżeczka.",
+        "id": "i3"
+      },
+      {
+        "name": "pieprz",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz: 0.25 łyżeczka.",
+        "id": "i4"
+      },
+      {
+        "name": "mąka pszenna",
+        "amount": {
+          "kind": "exact",
+          "value": 30,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "mąka pszenna: 30 g.",
+        "id": "i5"
+      },
+      {
+        "name": "oliwa",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwa: 2 łyżka.",
+        "id": "i6"
+      },
+      {
+        "name": "masło",
+        "amount": {
+          "kind": "exact",
+          "value": 30,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "podzielić na dwie części"
+        ],
+        "sourceText": "masło: 30 g.",
+        "id": "i7"
+      },
+      {
+        "name": "czosnek",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "główka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "około 8–9 ząbków"
+        ],
+        "sourceText": "czosnek: 1 główka.",
+        "id": "i8"
+      },
+      {
+        "name": "bulion drobiowy",
+        "amount": {
+          "kind": "exact",
+          "value": 250,
+          "min": null,
+          "max": null,
+          "unit": "ml",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "bulion drobiowy: 250 ml.",
+        "id": "i9"
+      },
+      {
+        "name": "śmietanka",
+        "amount": {
+          "kind": "exact",
+          "value": 180,
+          "min": null,
+          "max": null,
+          "unit": "ml",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "śmietanka: 180 ml.",
+        "id": "i10"
+      },
+      {
+        "name": "czosnek w proszku",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek w proszku: 0.5 łyżeczka.",
+        "id": "i11"
+      },
+      {
+        "name": "sól do sosu",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "do smaku"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól do sosu: do smaku.",
+        "id": "i12"
+      },
+      {
+        "name": "pieprz do sosu",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "do smaku"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz do sosu: do smaku.",
+        "id": "i13"
+      },
+      {
+        "name": "natka pietruszki",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": true,
+        "qualifiers": [],
+        "sourceText": "natka pietruszki: bez podanej ilości.",
+        "id": "i14"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Przekrój filety na cieńsze kotlety, przypraw i oprósz mąką.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "sourceText": "Przekrój filety na"
+      },
+      {
+        "id": "s2",
+        "text": "Usmaż na oliwie i połowie masła do pełnego ugotowania, około 4 min z każdej strony. Odłóż.",
+        "ingredientIds": [
+          "i1",
+          "i6",
+          "i7"
+        ],
+        "sourceText": "Usmaż na oliwie"
+      },
+      {
+        "id": "s3",
+        "text": "Na pozostałym maśle podsmaż obrane, zgniecione ząbki czosnku przez 3 min. Dodaj bulion, śmietankę i czosnek w proszku. Gotuj sos przez 8–10 min, aż zgęstnieje.",
+        "ingredientIds": [
+          "i7",
+          "i8",
+          "i9",
+          "i10",
+          "i11"
+        ],
+        "sourceText": "Na pozostałym maśle"
+      },
+      {
+        "id": "s4",
+        "text": "Dopraw sos, włóż kurczaka i podgrzej. Natka jest opcjonalna.",
+        "ingredientIds": [
+          "i1",
+          "i12",
+          "i13",
+          "i14"
+        ],
+        "sourceText": "Dopraw sos, włóż"
+      }
+    ],
+    "conflicts": []
+  }
+}

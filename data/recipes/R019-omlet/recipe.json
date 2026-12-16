@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Omlet podstawowy",
+    "servings": 1,
+    "times": {
+      "total": null,
+      "preparation": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "cooking": {
+        "minMinutes": 5,
+        "maxMinutes": 5
+      },
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "name": "jajka",
+        "amount": {
+          "kind": "exact",
+          "value": 3,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "jajka: 3 szt..",
+        "id": "i1"
+      },
+      {
+        "name": "olej słonecznikowy",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "olej słonecznikowy: 1 łyżeczka.",
+        "id": "i2"
+      },
+      {
+        "name": "masło",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "masło: 1 łyżeczka.",
+        "id": "i3"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: bez podanej ilości.",
+        "id": "i4"
+      },
+      {
+        "name": "pieprz",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pieprz: bez podanej ilości.",
+        "id": "i5"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Roztrzep jajka z solą i pieprzem. Rozgrzej olej i masło na patelni.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "sourceText": "Roztrzep jajka z"
+      },
+      {
+        "id": "s2",
+        "text": "Wlej jajka; przechylaj patelnię i przesuwaj ściętą część, aby płynna masa dotarła do dna.",
+        "ingredientIds": [
+          "i1"
+        ],
+        "sourceText": "Wlej jajka; przechylaj"
+      },
+      {
+        "id": "s3",
+        "text": "Gdy omlet się zetnie, złóż go i podaj.",
+        "ingredientIds": [
+          "i1"
+        ],
+        "sourceText": "Gdy omlet się"
+      }
+    ],
+    "conflicts": []
+  }
+}

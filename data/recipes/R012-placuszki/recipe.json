@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Puszyste placuszki",
+    "servings": 4,
+    "times": {
+      "total": {
+        "minMinutes": 45,
+        "maxMinutes": 45
+      },
+      "preparation": {
+        "minMinutes": 10,
+        "maxMinutes": 10
+      },
+      "cooking": {
+        "minMinutes": 20,
+        "maxMinutes": 20
+      },
+      "resting": {
+        "minMinutes": 15,
+        "maxMinutes": 15
+      }
+    },
+    "ingredients": [
+      {
+        "name": "mąka pszenna",
+        "amount": {
+          "kind": "exact",
+          "value": 150,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "mąka pszenna: 150 g.",
+        "id": "i1"
+      },
+      {
+        "name": "proszek do pieczenia",
+        "amount": {
+          "kind": "exact",
+          "value": 1.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "proszek do pieczenia: 1.5 łyżeczka.",
+        "id": "i2"
+      },
+      {
+        "name": "sól",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sól: 0.5 łyżeczka.",
+        "id": "i3"
+      },
+      {
+        "name": "mleko",
+        "amount": {
+          "kind": "exact",
+          "value": 0.75,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "mleko: 0.75 cup.",
+        "id": "i4"
+      },
+      {
+        "name": "masło roztopione",
+        "amount": {
+          "kind": "exact",
+          "value": 2,
+          "min": null,
+          "max": null,
+          "unit": "łyżka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "masło roztopione: 2 łyżka.",
+        "id": "i5"
+      },
+      {
+        "name": "jajko",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szt.",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "jajko: 1 szt..",
+        "id": "i6"
+      },
+      {
+        "name": "cukier",
+        "amount": {
+          "kind": "exact",
+          "value": 25,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cukier: 25 g.",
+        "id": "i7"
+      },
+      {
+        "name": "ekstrakt waniliowy",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "ekstrakt waniliowy: 0.5 łyżeczka.",
+        "id": "i8"
+      },
+      {
+        "name": "olej",
+        "amount": {
+          "kind": "exact",
+          "value": 4,
+          "min": null,
+          "max": null,
+          "unit": "łyżeczka",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "olej: 4 łyżeczka.",
+        "id": "i9"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Osobno połącz składniki suche oraz mleko z jajkiem, masłem, cukrem i wanilią; krótko wymieszaj obie części.",
+        "ingredientIds": [
+          "i1",
+          "i2",
+          "i3",
+          "i4",
+          "i5",
+          "i6",
+          "i7",
+          "i8"
+        ],
+        "sourceText": "Osobno połącz składniki"
+      },
+      {
+        "id": "s2",
+        "text": "Odstaw ciasto na 15 min.",
+        "ingredientIds": [],
+        "sourceText": "Odstaw ciasto na"
+      },
+      {
+        "id": "s3",
+        "text": "Na oleju smaż porcje po 1/4 cup: pierwszą stronę 1–2 min, drugą około 30 sekund.",
+        "ingredientIds": [
+          "i9"
+        ],
+        "sourceText": "Na oleju smaż"
+      }
+    ],
+    "conflicts": []
+  }
+}

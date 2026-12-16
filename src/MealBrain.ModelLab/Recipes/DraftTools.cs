@@ -1,14 +1,15 @@
 using System.ComponentModel;
 using System.Text.Json;
+using MealBrain.Catalog;
 using Microsoft.Extensions.AI;
 
 namespace MealBrain.ModelLab.Recipes;
 
 // Etap 3: narzędzia wystawione modelowi (tool calling, wzorzec z lab 04). Model wybiera narzędzie,
 // ale wykonuje je aplikacja przez DraftSession, a błędy walidacji wracają do modelu jako wynik narzędzia.
-public sealed class DraftTools(DraftSession session, Func<int, bool> confirmSave, Func<string> lastUserText)
+public sealed class DraftTools(DraftSession session, Func<int, bool> confirmSave, Func<string> lastUserText,
+    IApprovedRecipeStore store)
 {
-    public string? SavedJson { get; private set; }
     public List<string> Trace { get; } = [];
 
     public IList<AITool> Create() =>
@@ -110,13 +111,27 @@ public sealed class DraftTools(DraftSession session, Func<int, bool> confirmSave
     {
         // Zgoda jest po stronie aplikacji: sama prośba modelu niczego nie zapisuje.
         var state = session.State;
-        if (state != DraftState.ReadyForReview)
+        if (state is not (DraftState.ReadyForReview or DraftState.Approved))
             return Done("save_recipe", $"BŁĄD: nie można zapisać w stanie {state}. " + string.Join(" ", session.Validation.MissingFields.Concat(session.OpenReviewIssues)));
-        if (!confirmSave(session.Revision))
+        var revision = session.Revision;
+        var shown = JsonSerializer.Serialize(session.Document, RecipeJson.Options);
+        if (!confirmSave(revision))
             return Done("save_recipe", "ODMOWA: użytkowniczka nie wyraziła zgody. Przepis nie został zapisany.");
-        var r = session.Approve(session.Revision, lastUserText());
-        if (!r.Applied) return Done("save_recipe", "BŁĄD: " + r.Message);
-        SavedJson = JsonSerializer.Serialize(session.Document, RecipeJson.Options);
-        return Done("save_recipe", $"OK: przepis zapisany (rewizja {session.Revision}).");
+        if (revision != session.Revision || shown != JsonSerializer.Serialize(session.Document, RecipeJson.Options))
+            return Done("save_recipe", "BŁĄD: szkic zmienił się podczas zatwierdzania.");
+        if (state == DraftState.ReadyForReview)
+        {
+            var result = session.Approve(revision, "Potwierdzenie zapisu w konsoli");
+            if (!result.Applied) return Done("save_recipe", "BŁĄD: " + result.Message);
+        }
+        try
+        {
+            var id = store.Save(session, revision);
+            return Done("save_recipe", $"OK: zapisano w katalogu {id} (rewizja {revision}).");
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidOperationException or InvalidDataException or JsonException)
+        {
+            return Done("save_recipe", "BŁĄD: nie udało się zapisać przepisu w katalogu. Sprawdź pliki i ponów /save.");
+        }
     }
 }
