@@ -1,0 +1,58 @@
+{
+  "dataset": "s1-instagram-v1",
+  "repetitions": 1,
+  "results": [
+    {
+      "configuration": "qwen4b-direct",
+      "cases": 6,
+      "technicalCompleted": 6,
+      "domainValid": 5,
+      "classificationMatches": 5,
+      "medianApiMs": 27681.0,
+      "fullQualityPassed": null,
+      "manualReviewRequired": true
+    },
+    {
+      "configuration": "qwen8b-direct",
+      "cases": 6,
+      "technicalCompleted": 6,
+      "domainValid": 6,
+      "classificationMatches": 6,
+      "medianApiMs": 40728.0,
+      "fullQualityPassed": null,
+      "manualReviewRequired": true
+    },
+    {
+      "configuration": "qwen8b-ocr",
+      "cases": 6,
+      "technicalCompleted": 6,
+      "domainValid": 6,
+      "classificationMatches": 6,
+      "medianApiMs": 36095.0,
+      "fullQualityPassed": null,
+      "manualReviewRequired": true
+    },
+    {
+      "configuration": "qwen8b-ocr-same",
+      "cases": 6,
+      "technicalCompleted": 6,
+      "domainValid": 6,
+      "classificationMatches": 5,
+      "medianApiMs": 45729.0,
+      "fullQualityPassed": null,
+      "manualReviewRequired": true
+    },
+    {
+      "configuration": "gemma12b-direct-nothink",
+      "cases": 6,
+      "technicalCompleted": 6,
+      "domainValid": 6,
+      "classificationMatches": 6,
+      "medianApiMs": 23518.0,
+      "fullQualityPassed": null,
+      "manualReviewRequired": true
+    }
+  ],
+  "pcssLiveTested": false,
+  "notes": "Validation and classification are diagnostics, not full recipe quality grades. See wyniki.txt."
+}

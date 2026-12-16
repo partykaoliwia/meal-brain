@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:8b-instruct",
+  "created_at": "2026-11-05T18:43:18.107665Z",
+  "message": {
+    "role": "assistant",
+    "content": "pirirosebell the easiest homemade protein bars \uD83C\uDF6A\uD83D\uDE18\n\n\u2B50\n\nrecipe:\n1 cup almond flour\n3/4 cup protein powder (I used @macr0mike cookie\ndough flav!)\npinch of salt\n1/2 cup smooth peanut butter\n1/4 cup maple syrup\n1/4 melted coconut oil\nvanilla essence\nmini choc chips (measure with heart!)"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 11810958900,
+  "load_duration": 7570042600,
+  "prompt_eval_count": 1395,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 2249231000,
+  "eval_count": 84,
+  "eval_duration": 1879762000
+}

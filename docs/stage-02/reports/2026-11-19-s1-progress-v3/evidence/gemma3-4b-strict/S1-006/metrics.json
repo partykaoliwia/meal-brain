@@ -1,0 +1,93 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 11,
+  "actualIngredients": 9,
+  "matchedIngredients": [
+    {
+      "expectedId": "i2",
+      "actualId": "i2",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i3",
+      "actualId": "i3",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": false
+    },
+    {
+      "expectedId": "i7",
+      "actualId": "i5",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i8",
+      "actualId": "i6",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i9",
+      "actualId": "i7",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i1",
+      "actualId": "i1",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i4",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i11",
+      "actualId": "i9",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [
+    "i4: m\u0105ka",
+    "i5: woda",
+    "i10: skyr"
+  ],
+  "unmatchedActual": [
+    "i8: \u0142y\u017Cka skyru"
+  ],
+  "fields": {
+    "title": false,
+    "servings": false,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": true,
+    "times.resting": true,
+    "stepCount": false,
+    "conflictCount": true
+  },
+  "quotesInReference": 8,
+  "quotesChecked": 11,
+  "manualReviewRequired": true,
+  "passed": null
+}

@@ -1,0 +1,15 @@
+{
+  "provider": "pcss",
+  "endpoint": "https://llm.hpc.psnc.pl/",
+  "visionModel": "gemma-4-26B-A4B-it",
+  "textModel": "gemma-4-26B-A4B-it",
+  "pipeline": "direct",
+  "options": {
+    "temperature": 0,
+    "numCtx": 16384,
+    "numPredict": 4096
+  },
+  "responseFormat": "json_schema",
+  "apiKeyEnvironmentVariable": "PCSS_API_KEY",
+  "schemaVariant": "pcss"
+}

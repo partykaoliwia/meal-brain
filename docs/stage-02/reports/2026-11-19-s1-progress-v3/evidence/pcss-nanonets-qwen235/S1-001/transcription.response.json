@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-9a7cb52de817091b",
+  "created": 1795104709,
+  "model": "Nanonets-OCR-s",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "pirirosebell the easiest homemade protein bars \uD83C\uDF6A \uD83D\uDE0B\n\nrecipe:\n1 cup almond flour\n3/4 cup protein powder (I used @macr0mike cookie dough flav!)\npinch of salt\n1/2 cup smooth peanut butter\n1/4 cup maple syrup\n1/4 melted coconut oil\nvanilla essence\nmini choc chips (measure with heart!)",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 1421,
+    "total_tokens": 1502
+  }
+}

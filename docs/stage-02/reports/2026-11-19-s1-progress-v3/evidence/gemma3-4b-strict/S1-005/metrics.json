@@ -1,0 +1,23 @@
+{
+  "classificationMatches": false,
+  "expectedIngredients": 0,
+  "actualIngredients": 9,
+  "matchedIngredients": [],
+  "unmatchedExpected": [],
+  "unmatchedActual": [
+    "i1: ry\u017C",
+    "i2: czerwona fasola",
+    "i3:  cebula",
+    "i4: czosnek",
+    "i5: oliwa z oliwek",
+    "i6: sok z cytryny",
+    "i7: \u015Bwie\u017Cy koperek",
+    "i8: s\u00F3l",
+    "i9: pieprz"
+  ],
+  "fields": {},
+  "quotesInReference": 0,
+  "quotesChecked": 15,
+  "manualReviewRequired": true,
+  "passed": null
+}

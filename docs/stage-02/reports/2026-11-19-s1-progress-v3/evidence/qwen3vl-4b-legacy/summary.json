@@ -1,0 +1,89 @@
+[
+  {
+    "caseId": "S1-001",
+    "validationStatus": "invalid_output",
+    "elapsedMs": 16680,
+    "metrics": null,
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-002",
+    "validationStatus": "invalid_output",
+    "elapsedMs": 16642,
+    "metrics": null,
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-003",
+    "validationStatus": "invalid_output",
+    "elapsedMs": 27771,
+    "metrics": null,
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-004",
+    "validationStatus": "not_recipe",
+    "elapsedMs": 7622,
+    "metrics": {
+      "classificationMatches": false,
+      "expectedIngredients": 8,
+      "actualIngredients": 0,
+      "matchedIngredients": [],
+      "unmatchedExpected": [
+        "i1: kaszka manna",
+        "i2: mleko",
+        "i3: woda",
+        "i4: skyr",
+        "i5: s\u0142odzid\u0142o",
+        "i6: maliny",
+        "i7: bia\u0142a czekolada",
+        "i8: skyr"
+      ],
+      "unmatchedActual": [],
+      "fields": {},
+      "quotesInReference": 0,
+      "quotesChecked": 0,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-005",
+    "validationStatus": "not_recipe",
+    "elapsedMs": 8104,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 0,
+      "actualIngredients": 0,
+      "matchedIngredients": [],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {},
+      "quotesInReference": 0,
+      "quotesChecked": 0,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-006",
+    "validationStatus": "invalid_output",
+    "elapsedMs": 18048,
+    "metrics": null,
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  }
+]

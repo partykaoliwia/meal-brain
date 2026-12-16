@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-bc26d1fb7a77d79d",
+  "created": 1795104757,
+  "model": "Nanonets-OCR-s",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "tw\u00F3j poziom \u017Celaza,",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "refusal": null,
+          "reasoning": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 4151,
+    "total_tokens": 4161,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "Czerwona fasola z ry\u017Cem",
+    "servings": null,
+    "times": {
+      "total": null,
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "Czerwona fasola",
+        "amount": {
+          "kind": "exact",
+          "value": 400,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "400 g czerwonej fasoli"
+      },
+      {
+        "id": "i2",
+        "name": "Ry\u017C",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "szklanki",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "1 szklanki ry\u017Cu"
+      },
+      {
+        "id": "i3",
+        "name": "Cebula",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "1 cebula"
+      },
+      {
+        "id": "i4",
+        "name": "Pomidor",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "1 pomidor"
+      },
+      {
+        "id": "i5",
+        "name": "Oliwa z oliwek",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "do smaku"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "do smaku"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Ugotuj ry\u017C zgodnie z instrukcj\u0105 na opakowaniu.",
+        "ingredientIds": [
+          "i2"
+        ],
+        "sourceText": "Ugotuj ry\u017C zgodnie z instrukcj\u0105 na opakowaniu."
+      },
+      {
+        "id": "s2",
+        "text": "Posiekaj cebul\u0119 i pomidor.",
+        "ingredientIds": [
+          "i3",
+          "i4"
+        ],
+        "sourceText": "Posiekaj cebul\u0119 i pomidor."
+      },
+      {
+        "id": "s3",
+        "text": "Podsma\u017C cebul\u0119 na oliwie z oliwek.",
+        "ingredientIds": [
+          "i3"
+        ],
+        "sourceText": "Podsma\u017C cebul\u0119 na oliwie z oliwek."
+      },
+      {
+        "id": "s4",
+        "text": "Dodaj pomidora i ugotowan\u0105 czerwon\u0105 fasol\u0119.",
+        "ingredientIds": [
+          "i4",
+          "i1"
+        ],
+        "sourceText": "Dodaj pomidora i ugotowan\u0105 czerwon\u0105 fasol\u0119."
+      },
+      {
+        "id": "s5",
+        "text": "Dopraw do smaku.",
+        "ingredientIds": [
+          "i5"
+        ],
+        "sourceText": "Dopraw do smaku."
+      }
+    ],
+    "conflicts": []
+  }
+}

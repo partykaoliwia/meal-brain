@@ -1,0 +1,4 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+PILOT-001: needs_clarification; czas 28859 ms

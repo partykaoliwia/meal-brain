@@ -1,0 +1,36 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: needs_clarification; czas 11108 ms
+Klasyfikacja: zgodna; dopasowane składniki 8/8; zgodne ilości 7/8.
+Różne ilości (id wzorca → id odpowiedzi): i6 → i6
+Cytaty znalezione w ręcznej transkrypcji: 7/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-002: needs_clarification; czas 14438 ms
+Klasyfikacja: zgodna; dopasowane składniki 6/10; zgodne ilości 6/6.
+Bez dopasowania ze wzorca: i7: czosnek granulowany, i8: oregano, i9: sól, i10: pieprz
+Różne pola: stepCount
+Cytaty znalezione w ręcznej transkrypcji: 8/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-003: needs_clarification; czas 26332 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/7; zgodne ilości 5/7.
+Różne ilości (id wzorca → id odpowiedzi): i6 → i6, i7 → i7
+Różne pola: servings, times.preparation
+Cytaty znalezione w ręcznej transkrypcji: 7/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-004: needs_clarification; czas 13013 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/8; zgodne ilości 6/7.
+Bez dopasowania ze wzorca: i8: skyr
+Bez dopasowania z odpowiedzi: i8: skyra
+Różne ilości (id wzorca → id odpowiedzi): i5 → i5
+Cytaty znalezione w ręcznej transkrypcji: 8/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: not_recipe; czas 5897 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: needs_clarification; czas 3616 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/11; zgodne ilości 0/0.
+Bez dopasowania ze wzorca: i1: twaróg chudy, i2: jajko, i3: mąka, i4: mąka, i5: woda, i6: bułka tarta, i7: masło, i8: cukier, i9: cynamon, i10: skyr, i11: borówki
+Różne pola: title, times.cooking, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.

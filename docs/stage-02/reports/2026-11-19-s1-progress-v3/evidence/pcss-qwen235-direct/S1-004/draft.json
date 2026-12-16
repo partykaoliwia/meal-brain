@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": null,
+    "servings": null,
+    "times": {
+      "total": null,
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "kaszk\u0119 manny",
+        "amount": {
+          "kind": "exact",
+          "value": 50,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "50g kaszki manny"
+      },
+      {
+        "id": "i2",
+        "name": "mleka",
+        "amount": {
+          "kind": "exact",
+          "value": 150,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "150g mleka"
+      },
+      {
+        "id": "i3",
+        "name": "wody",
+        "amount": {
+          "kind": "exact",
+          "value": 100,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "100g wody"
+      },
+      {
+        "id": "i4",
+        "name": "skyr",
+        "amount": {
+          "kind": "exact",
+          "value": 150,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "150g skyr"
+      },
+      {
+        "id": "i5",
+        "name": "S\u0142odzid\u0142o",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "S\u0142odzid\u0142o"
+      },
+      {
+        "id": "i6",
+        "name": "Maliny",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "Maliny"
+      },
+      {
+        "id": "i7",
+        "name": "bia\u0142ej czekolady",
+        "amount": {
+          "kind": "exact",
+          "value": 20,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "20g bia\u0142ej czekolady"
+      },
+      {
+        "id": "i8",
+        "name": "skyr",
+        "amount": {
+          "kind": "exact",
+          "value": 20,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "20g skyr"
+      }
+    ],
+    "steps": [],
+    "conflicts": []
+  }
+}

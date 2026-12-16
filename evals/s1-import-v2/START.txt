@@ -1,0 +1,42 @@
+S1 — nowe testy importu (komendy uruchamiaj w głównym folderze repo)
+
+1. Jeden screen, Gemma 12B bez rozumowania (dobry punkt wyjścia po tej próbie):
+dotnet run --project src/MealBrain.ModelLab -- --import-image evals/s1-import-v2/gemma12b-direct-nothink.json "SCIEZKA_DO_SCREENA.PNG"
+
+2. Tryb przez transkrypcję (Qwen 8B w obu etapach, eksperymentalny):
+dotnet run --project src/MealBrain.ModelLab -- --import-image evals/s1-import-v2/qwen8b-ocr-same.json "SCIEZKA_DO_SCREENA.PNG"
+
+3. Wszystkie sześć screenów:
+dotnet run --project src/MealBrain.ModelLab -- --import-suite evals/s1-import-v2/gemma12b-direct-nothink.json evals/s1-images-v1/suite.json
+Warianty: qwen4b-direct, qwen8b-direct, qwen8b-ocr-same, gemma12b-direct-nothink.
+qwen8b-ocr-same używa tego samego modelu w obu etapach; to porównanie wpływu podziału pracy.
+qwen8b-ocr przekazuje transkrypcję do Qwen 3 4B (wariant integracji z S3).
+gemma12b-ocr-nothink to przygotowany wariant Gemma → Qwen 3 4B, jeszcze bez pomiaru jakości.
+Gemma: wybierz direct-nothink; domyślne rozumowanie w direct zużywało cały limit odpowiedzi.
+visionThink i textThink sterują rozumowaniem Ollamy; null/brak pola zostawia domyślne ustawienie modelu.
+Nową konfigurację najpierw zamroź: --freeze-import <config.json> evals/s1-images-v1/suite.json
+Nie zmieniaj zamrożonej konfiguracji: skopiuj ją pod nową nazwą. Poprzednie wyniki i dane v1 pozostają osobną serią.
+
+4. Wyniki znajdziesz w folderze runs wypisanym w konsoli:
+- podsumowanie.txt: krótka diagnostyka każdego screena;
+- S1-xxx/draft.json i validation.json: przepis i braki/błędy;
+- S1-xxx/transcription.json: odczytany tekst, tylko w trybie ocr;
+- S1-xxx/metrics.json: dopasowania, ilości, porcje i czasy względem wzorca;
+- source.jpg/png: dokładny obraz użyty w danej próbie.
+ready_for_review oznacza wyłącznie przejście walidacji; sprawdź zgodność ze screenem.
+Metryki dosłowne mogą nie dopasować synonimów, odmiany, tłumaczeń lub podzielonych składników.
+Nie zastępują oceny kroków, konfliktów ani pełnej oceny jakości. Import nie zatwierdza przepisu.
+Czasy zawierają ładowanie modeli; Ollama zwalnia model po każdym etapie, by ograniczyć zajęcie VRAM.
+
+5. PCSS (dopiero po aktywacji usługi):
+Portal: https://pcss.plcloud.pl/ — Student Space, usługa dostępu do modeli AI.
+Instrukcja dostawcy: https://help.pcss.plcloud.pl/portal/ai/
+Skopiuj pcss.example.json do pcss.local.json (ten plik jest ignorowany przez Git).
+Ustaw klucz jako zmienną środowiskową PCSS_API_KEY. Nie wpisuj go do JSON ani repo.
+Lista modeli dla Twojego konta:
+dotnet run --project src/MealBrain.ModelLab -- --import-models evals/s1-import-v2/pcss.local.json
+Wpisz odpowiednie identyfikatory do visionModel i textModel; pierwszy musi przyjmować obrazy.
+Nie każdy model obsługuje json_schema. Jeśli dokumentacja modelu tego nie zapewnia,
+ustaw responseFormat na json_object; to słabsze wymuszenie i osobny eksperyment.
+Nie ma automatycznej zmiany formatu po błędzie. Wynik zawsze sprawdza walidator C#.
+numCtx jest ustawieniem Ollamy; w PCSS limit kontekstu zależy od modelu/usługi.

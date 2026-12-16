@@ -1,0 +1,16 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: Ollama: odpowiedź niekompletna lub limit tokenów.; czas  ms
+
+S1-002: ollama: HTTP 500. Sprawdź uprawnienia, model i responseFormat. Format nie jest zmieniany automatycznie.; czas  ms
+
+S1-003: Ollama: odpowiedź niekompletna lub limit tokenów.; czas  ms
+
+S1-004: Ollama: odpowiedź niekompletna lub limit tokenów.; czas  ms
+
+S1-005: not_recipe; czas 19012 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: Ollama: odpowiedź niekompletna lub limit tokenów.; czas  ms

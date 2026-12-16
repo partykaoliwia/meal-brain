@@ -1,0 +1,98 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 11,
+  "actualIngredients": 9,
+  "matchedIngredients": [
+    {
+      "expectedId": "i1",
+      "actualId": "i1",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i2",
+      "actualId": "i2",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i3",
+      "actualId": "i3",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": false
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i4",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i7",
+      "actualId": "i5",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i8",
+      "actualId": "i6",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i9",
+      "actualId": "i7",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i11",
+      "actualId": "i9",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": false
+    },
+    {
+      "expectedId": "i10",
+      "actualId": "i8",
+      "nameMatches": false,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [
+    "i4: m\u0105ka",
+    "i5: woda"
+  ],
+  "unmatchedActual": [],
+  "fields": {
+    "title": false,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": false,
+    "times.resting": true,
+    "stepCount": true,
+    "conflictCount": true
+  },
+  "quotesInReference": 9,
+  "quotesChecked": 12,
+  "manualReviewRequired": true,
+  "passed": null
+}

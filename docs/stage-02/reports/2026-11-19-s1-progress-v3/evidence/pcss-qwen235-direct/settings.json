@@ -1,0 +1,15 @@
+{
+  "provider": "pcss",
+  "endpoint": "https://llm.hpc.psnc.pl/",
+  "visionModel": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "textModel": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "pipeline": "direct",
+  "options": {
+    "temperature": 0,
+    "numCtx": 16384,
+    "numPredict": 4096
+  },
+  "responseFormat": "json_schema",
+  "apiKeyEnvironmentVariable": "PCSS_API_KEY",
+  "schemaVariant": "pcss"
+}

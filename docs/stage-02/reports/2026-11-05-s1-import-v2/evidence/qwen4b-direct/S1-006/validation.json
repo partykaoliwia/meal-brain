@@ -1,0 +1,12 @@
+{
+  "status": "invalid_output",
+  "errors": [
+    "steps[s2].ingredientIds: nieistniej\u0105ce lub powt\u00F3rzone odniesienie."
+  ],
+  "missingFields": [
+    "ingredients[i2].amount.unit: podaj jednostk\u0119."
+  ],
+  "reviewIssues": [
+    "ingredients[i7].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (cynamon)."
+  ]
+}

@@ -12,6 +12,10 @@ Projekt jest rozwijany stopniowo wraz z kolejnymi etapami zajęć i realizacji.
 
 ## Dokumentacja
 
+- [S1 — porównanie schematów i modeli PCSS](docs/stage-02/reports/2026-11-19-s1-progress-v3/wyniki.txt)
+- [S1 — pełny raport z oceną odczytów (pobierz HTML i otwórz lokalnie)](docs/reports/s1-pelne-porownanie/pelne-porownanie-modeli.html)
+- [S1 — szybki start: nowe modele, transkrypcja i PCSS](evals/s1-import-v2/START.txt)
+- [S1 — krótkie wyniki nowych prób](docs/stage-02/reports/2026-11-05-s1-import-v2/wyniki.txt)
 - [Wizja projektu](project-vision.md)
 - [S1 — screeny, modele, uruchomienie i ocena importu obrazów](docs/stage-02/s1-images-how-to.md)
 - [S1 — pierwsze wyniki Instagrama: Gemma 0/6, Qwen 1/6, brak poprawnego pełnego importu](docs/stage-02/reports/2026-11-05-s1-instagram-v1/report.md)

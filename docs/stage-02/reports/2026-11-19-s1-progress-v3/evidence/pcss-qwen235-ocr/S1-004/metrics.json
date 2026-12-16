@@ -1,0 +1,83 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 8,
+  "actualIngredients": 8,
+  "matchedIngredients": [
+    {
+      "expectedId": "i1",
+      "actualId": "i1",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i2",
+      "actualId": "i2",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i3",
+      "actualId": "i3",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i5",
+      "actualId": "i5",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": false,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i6",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": false,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i7",
+      "actualId": "i7",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": false,
+      "quoteMatches": false
+    },
+    {
+      "expectedId": "i4",
+      "actualId": "i4",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [
+    "i8: skyr"
+  ],
+  "unmatchedActual": [
+    "i8: skyra"
+  ],
+  "fields": {
+    "title": true,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": true,
+    "times.resting": true,
+    "stepCount": true,
+    "conflictCount": true
+  },
+  "quotesInReference": 8,
+  "quotesChecked": 8,
+  "manualReviewRequired": true,
+  "passed": null
+}

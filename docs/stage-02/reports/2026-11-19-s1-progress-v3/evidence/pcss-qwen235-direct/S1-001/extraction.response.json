@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-b2b9d91cb6d72e35",
+  "created": 1795104315,
+  "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \u0022schemaVersion\u0022: 1,\n  \u0022inputKind\u0022: \u0022recipe\u0022,\n  \u0022rejectionReason\u0022: null,\n  \u0022recipe\u0022: {\n    \u0022title\u0022: \u0022pirirosebell the easiest homemade protein bars\u0022,\n    \u0022servings\u0022: null,\n    \u0022times\u0022: {\n      \u0022total\u0022: null,\n      \u0022preparation\u0022: null,\n      \u0022cooking\u0022: null,\n      \u0022resting\u0022: null\n    },\n    \u0022ingredients\u0022: [\n      {\n        \u0022id\u0022: \u0022i1\u0022,\n        \u0022name\u0022: \u0022almond flour\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022exact\u0022,\n          \u0022value\u0022: 1,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: \u0022cup\u0022,\n          \u0022text\u0022: null\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [],\n        \u0022sourceText\u0022: \u00221 cup almond flour\u0022\n      },\n      {\n        \u0022id\u0022: \u0022i2\u0022,\n        \u0022name\u0022: \u0022protein powder\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022exact\u0022,\n          \u0022value\u0022: 0.75,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: \u0022cup\u0022,\n          \u0022text\u0022: null\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [\n          \u0022I used @macr0mike cookie dough flav!\u0022\n        ],\n        \u0022sourceText\u0022: \u00223/4 cup protein powder (I used @macr0mike cookie dough flav!)\u0022\n      },\n      {\n        \u0022id\u0022: \u0022i3\u0022,\n        \u0022name\u0022: \u0022salt\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022text\u0022,\n          \u0022value\u0022: null,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: null,\n          \u0022text\u0022: \u0022pinch\u0022\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [],\n        \u0022sourceText\u0022: \u0022pinch of salt\u0022\n      },\n      {\n        \u0022id\u0022: \u0022i4\u0022,\n        \u0022name\u0022: \u0022smooth peanut butter\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022exact\u0022,\n          \u0022value\u0022: 0.5,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: \u0022cup\u0022,\n          \u0022text\u0022: null\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [],\n        \u0022sourceText\u0022: \u00221/2 cup smooth peanut butter\u0022\n      },\n      {\n        \u0022id\u0022: \u0022i5\u0022,\n        \u0022name\u0022: \u0022maple syrup\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022exact\u0022,\n          \u0022value\u0022: 0.25,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: \u0022cup\u0022,\n          \u0022text\u0022: null\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [],\n        \u0022sourceText\u0022: \u00221/4 cup maple syrup\u0022\n      },\n      {\n        \u0022id\u0022: \u0022i6\u0022,\n        \u0022name\u0022: \u0022melted coconut oil\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022exact\u0022,\n          \u0022value\u0022: 0.25,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: null,\n          \u0022text\u0022: null\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [],\n        \u0022sourceText\u0022: \u00221/4 melted coconut oil\u0022\n      },\n      {\n        \u0022id\u0022: \u0022i7\u0022,\n        \u0022name\u0022: \u0022vanilla essence\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022unknown\u0022,\n          \u0022value\u0022: null,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: null,\n          \u0022text\u0022: null\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [],\n        \u0022sourceText\u0022: \u0022vanilla essence\u0022\n      },\n      {\n        \u0022id\u0022: \u0022i8\u0022,\n        \u0022name\u0022: \u0022mini choc chips\u0022,\n        \u0022amount\u0022: {\n          \u0022kind\u0022: \u0022text\u0022,\n          \u0022value\u0022: null,\n          \u0022min\u0022: null,\n          \u0022max\u0022: null,\n          \u0022unit\u0022: null,\n          \u0022text\u0022: \u0022measure with heart!\u0022\n        },\n        \u0022optional\u0022: false,\n        \u0022qualifiers\u0022: [],\n        \u0022sourceText\u0022: \u0022mini choc chips (measure with heart!)\u0022\n      }\n    ],\n    \u0022steps\u0022: [],\n    \u0022conflicts\u0022: []\n  }\n}",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 877,
+    "prompt_tokens": 4411,
+    "total_tokens": 5288,
+    "prompt_tokens_details": {
+      "cached_tokens": 1392
+    }
+  }
+}

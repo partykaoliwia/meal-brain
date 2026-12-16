@@ -1,0 +1,12 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i7].amount: podaj ilo\u015B\u0107 (czosnek granulowany).",
+    "ingredients[i8].amount: podaj ilo\u015B\u0107 (oregano).",
+    "ingredients[i9].amount: podaj ilo\u015B\u0107 (s\u00F3l).",
+    "ingredients[i10].amount: podaj ilo\u015B\u0107 (pieprz)."
+  ],
+  "reviewIssues": []
+}

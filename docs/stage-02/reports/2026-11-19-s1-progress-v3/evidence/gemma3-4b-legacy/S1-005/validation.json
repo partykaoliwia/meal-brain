@@ -1,0 +1,14 @@
+{
+  "status": "invalid_output",
+  "errors": [
+    "ingredients[i5].amount: pola nie odpowiadaj\u0105 kind=unknown."
+  ],
+  "missingFields": [
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i3].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i4].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i5].amount: podaj ilo\u015B\u0107 (Oliwa z oliwek)."
+  ],
+  "reviewIssues": []
+}

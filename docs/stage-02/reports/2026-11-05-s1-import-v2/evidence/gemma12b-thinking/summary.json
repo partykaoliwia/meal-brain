@@ -1,0 +1,68 @@
+[
+  {
+    "caseId": "S1-001",
+    "validationStatus": null,
+    "elapsedMs": null,
+    "metrics": null,
+    "error": "Ollama: odpowied\u017A niekompletna lub limit token\u00F3w.",
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-002",
+    "validationStatus": null,
+    "elapsedMs": null,
+    "metrics": null,
+    "error": "ollama: HTTP 500. Sprawd\u017A uprawnienia, model i responseFormat. Format nie jest zmieniany automatycznie.",
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-003",
+    "validationStatus": null,
+    "elapsedMs": null,
+    "metrics": null,
+    "error": "Ollama: odpowied\u017A niekompletna lub limit token\u00F3w.",
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-004",
+    "validationStatus": null,
+    "elapsedMs": null,
+    "metrics": null,
+    "error": "Ollama: odpowied\u017A niekompletna lub limit token\u00F3w.",
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-005",
+    "validationStatus": "not_recipe",
+    "elapsedMs": 19012,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 0,
+      "actualIngredients": 0,
+      "matchedIngredients": [],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {},
+      "quotesInReference": 0,
+      "quotesChecked": 0,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-006",
+    "validationStatus": null,
+    "elapsedMs": null,
+    "metrics": null,
+    "error": "Ollama: odpowied\u017A niekompletna lub limit token\u00F3w.",
+    "visualReviewRequired": true,
+    "passed": null
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity."
+  ],
+  "reviewIssues": [
+    "ingredients[i1].amount.unit: jednostka cup nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i2].sourceText: cytat nie wyst\u0119puje dos\u0142ownie w wej\u015Bciu; wymaga przegl\u0105du.",
+    "ingredients[i2].amount.unit: jednostka cup nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i3].amount.unit: jednostka pinch nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i4].amount.unit: jednostka cup nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i5].amount.unit: jednostka cup nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i6].amount.unit: jednostka melted nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i7].amount.unit: jednostka vanilla essence nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i8].amount.unit: jednostka mini nie jest jeszcze obs\u0142ugiwana.",
+    "steps[s1].sourceText: cytat nie wyst\u0119puje dos\u0142ownie w wej\u015Bciu; wymaga przegl\u0105du."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 8,
+  "actualIngredients": 8,
+  "matchedIngredients": [
+    {
+      "expectedId": "i4",
+      "actualId": "i8",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": false
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i6",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i2",
+      "actualId": "i2",
+      "nameMatches": false,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i3",
+      "actualId": "i3",
+      "nameMatches": false,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i7",
+      "actualId": "i7",
+      "nameMatches": false,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [
+    "i1: kaszka manna",
+    "i5: s\u0142odzid\u0142o",
+    "i8: skyr"
+  ],
+  "unmatchedActual": [
+    "i1: ka\u015Bzki manny",
+    "i4: skyra",
+    "i5: \u015Brodzid\u0142o"
+  ],
+  "fields": {
+    "title": true,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": true,
+    "times.resting": true,
+    "stepCount": false,
+    "conflictCount": true
+  },
+  "quotesInReference": 6,
+  "quotesChecked": 9,
+  "manualReviewRequired": true,
+  "passed": null
+}

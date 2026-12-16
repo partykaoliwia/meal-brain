@@ -1,0 +1,11 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "title: podaj tytu\u0142.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i6].amount: podaj ilo\u015B\u0107 (oliwa).",
+    "ingredients[i7].amount: podaj ilo\u015B\u0107 (ulubiona posypka)."
+  ],
+  "reviewIssues": []
+}

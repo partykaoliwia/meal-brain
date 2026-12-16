@@ -1,0 +1,171 @@
+{
+  "provider": "pcss",
+  "settings": {
+    "provider": "pcss",
+    "endpoint": "https://llm.hpc.psnc.pl/",
+    "visionModel": "Qwen3-VL-235B-A22B-Instruct-FP8",
+    "textModel": "Qwen3-VL-235B-A22B-Instruct-FP8",
+    "pipeline": "direct",
+    "options": {
+      "temperature": 0,
+      "numCtx": 16384,
+      "numPredict": 4096
+    },
+    "responseFormat": "json_schema",
+    "apiKeyEnvironmentVariable": "PCSS_API_KEY",
+    "textThink": null,
+    "visionThink": null,
+    "schemaVariant": "pcss"
+  },
+  "inspection": {
+    "data": [
+      {
+        "id": "pl1585-01",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "GLM-5.3",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "MiMo-V2.6-Flash-MOPD",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "Qwen3-Embedding-0.6B",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai",
+        "mode": "embedding"
+      },
+      {
+        "id": "GLM-5.3-Flash",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "Bielik-11B-v3.0-Instruct",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "DeepSeek-V4.1-Flash",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "gpt-oss_120b",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "whisper-large-v3-turbo:0.8b",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai",
+        "mode": "audio_transcription"
+      },
+      {
+        "id": "Z-Image-Turbo",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai",
+        "mode": "image_generation"
+      },
+      {
+        "id": "gemma-4-26B-A4B-it",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "DeepSeek-V4-Flash",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai",
+        "mode": "chat",
+        "max_input_tokens": 1000000,
+        "max_output_tokens": 393216
+      },
+      {
+        "id": "Nanonets-OCR-s",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "MiniMax-M2.5",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "Qwen3-VL-235B-A22B-Instruct-FP8",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "Qwen3.5-397B-A17B",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "GLM-5.2",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "GLM-5.1",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "Qwen3.8-27B",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "DeepSeek-V3.1",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "Mistral-Small-3.2:24b",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai"
+      },
+      {
+        "id": "bge-reranker-v2-m3",
+        "object": "model",
+        "created": 1677610602,
+        "owned_by": "openai",
+        "mode": "rerank"
+      }
+    ],
+    "object": "list"
+  },
+  "started_at_utc": "2026-11-19T16:05:14.6018301+00:00",
+  "runtime": "10.0.13",
+  "implementation_module_id": "c028a5bf-6559-4595-be67-0a468872d200",
+  "visual_review_required": true,
+  "approval_granted": false,
+  "latency_includes_model_loading": true,
+  "ollama_keep_alive": "0s"
+}

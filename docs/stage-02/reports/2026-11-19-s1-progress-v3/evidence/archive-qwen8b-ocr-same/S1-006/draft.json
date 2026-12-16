@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "kluski leniwe \uD83C\uDF73",
+    "servings": 1,
+    "times": {
+      "total": null,
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "twar\u00F3g chudego",
+        "amount": {
+          "kind": "exact",
+          "value": 125,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "125 g twarogu chudego"
+      },
+      {
+        "id": "i2",
+        "name": "jajko",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "1 jajko"
+      },
+      {
+        "id": "i3",
+        "name": "m\u0105ka",
+        "amount": {
+          "kind": "exact",
+          "value": 60,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "60 g m\u0105ki"
+      },
+      {
+        "id": "i4",
+        "name": "bu\u0142ka tarta",
+        "amount": {
+          "kind": "exact",
+          "value": 8,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "8 g bu\u0142ki tartej"
+      },
+      {
+        "id": "i5",
+        "name": "mas\u0142o",
+        "amount": {
+          "kind": "exact",
+          "value": 10,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "10 g mas\u0142a"
+      },
+      {
+        "id": "i6",
+        "name": "cukier",
+        "amount": {
+          "kind": "exact",
+          "value": 5,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "5 g cukru"
+      },
+      {
+        "id": "i7",
+        "name": "cynamon",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "cynamon"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cynamon"
+      },
+      {
+        "id": "i8",
+        "name": "skry",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "\u0142y\u017Ck\u0119 skry"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "\u0142y\u017Ck\u0119 skry"
+      },
+      {
+        "id": "i9",
+        "name": "bor\u00F3wki",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "ciep\u0142e bor\u00F3wki"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "ciep\u0142e bor\u00F3wki"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "kluski wrzuci\u0107 do gotuj\u0105cej si\u0119 wody, jak wyp\u0142yn\u0105 ku g\u00F3rze to gotowa\u0107 jeszcze 1-2 minuty.",
+        "ingredientIds": [],
+        "sourceText": "kluski wrzuci\u0107 do gotuj\u0105cej si\u0119 wody, jak wyp\u0142yn\u0105 ku g\u00F3rze to gotowa\u0107 jeszcze 1-2 minuty."
+      },
+      {
+        "id": "s2",
+        "text": "nast\u0119pnie wrzuci\u0107 na patelni\u0119, doda\u0107 poni\u017Csze sk\u0142adniki i chwil\u0119 podsma\u017Cy\u0107:",
+        "ingredientIds": [],
+        "sourceText": "nast\u0119pnie wrzuci\u0107 na patelni\u0119, doda\u0107 poni\u017Csze sk\u0142adniki i chwil\u0119 podsma\u017Cy\u0107:"
+      },
+      {
+        "id": "s3",
+        "text": "doda\u0107 bu\u0142k\u0119 tartej, mas\u0142o, cukier i cynamon.",
+        "ingredientIds": [
+          "i4",
+          "i5",
+          "i6",
+          "i7"
+        ],
+        "sourceText": "doda\u0107 bu\u0142k\u0119 tartej, mas\u0142o, cukier i cynamon."
+      },
+      {
+        "id": "s4",
+        "text": "na wierzch doda\u0107 \u0142y\u017Ck\u0119 skry i ciep\u0142e bor\u00F3wki \uD83C\uDF73",
+        "ingredientIds": [
+          "i8",
+          "i9"
+        ],
+        "sourceText": "na wierzch doda\u0107 \u0142y\u017Ck\u0119 skry i ciep\u0142e bor\u00F3wki \uD83C\uDF73"
+      }
+    ],
+    "conflicts": []
+  }
+}

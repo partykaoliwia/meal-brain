@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-9bce4d514363f7d0",
+  "created": 1795104638,
+  "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \u0022schemaVersion\u0022: 1,\n  \u0022inputKind\u0022: \u0022recipe\u0022,\n  \u0022rejectionReason\u0022: null,\n  \u0022recipe\u0022: {\n    \u0022title\u0022: \u0022the easiest homemade protein bars\u0022,\n    \u0022servings\u0022: null,\n    \u0022times\u0022: {\n      \u0022total\u0022: null,\n      \u0022preparation\u0022: null,\n      \u0022cooking\u0022: null,\n      \u0022resting\u0022: null\n    },\n    \u0022ingredients\u0022: [],\n    \u0022steps\u0022: [],\n    \u0022conflicts\u0022: []\n  }\n}",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 3896,
+    "total_tokens": 3998
+  }
+}

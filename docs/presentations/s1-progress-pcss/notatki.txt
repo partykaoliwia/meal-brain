@@ -1,0 +1,61 @@
+Slajdy 1-16: prezentacja główna. Slajdy 17-20: dodatek do pytań.
+
+1. Import przepisów z obrazów
+To postępy po pierwszej prezentacji: porównanie schematów, podejścia dwuetapowego i większych modeli, w tym PCSS.
+
+2. Materiał i warunki testów
+Wszystkie warianty dostawały te same sześć obrazów. Osobno mierzymy strukturę, klasyfikację i sześć wybranych pułapek treści.
+
+3. Zmiana schematu ilości
+Stary schemat pozwalał wypełniać jednocześnie value, min, max i text. Nowy rozdziela warianty ilości i wymaga null w nieużywanych polach.
+
+4. Wpływ schematu: porównanie parami
+W bieżącym porównaniu Gemma 3 poprawiła formalny wynik z 2/6 do 6/6, a Qwen 4B z 2/6 do 5/6. Klasyfikacja pozostała taka sama.
+
+5. Poprawny JSON a zgodność ze screenem
+Gemma po zmianie schematu nadal dopisywała przepis do samego zdjęcia potrawy. Walidator przyjął jego strukturę, więc treść trzeba oceniać osobno.
+
+6. Podejście dwuetapowe
+W dwóch etapach najpierw zapisujemy tekst odczytany z obrazu, a potem budujemy przepis z tego tekstu. Dzięki temu widać miejsce utraty danych.
+
+7. Dwa etapy: wyniki lokalne
+W lokalnych próbach dwa etapy nie dały wyraźnej poprawy. Użycie tego samego Qwena 8B w obu etapach też nie rozwiązało problemów.
+
+8. Większe modele lokalne
+Gemma 12B lepiej zachowała składniki i czasy makaronu. W batonach nadal dopisała nieobecną jednostkę oleju.
+
+9. PCSS: ułamki i ograniczenia schematu
+W PCSS wykryliśmy problem z exclusiveMinimum: prośba o 0.75 kończyła się zerem. Wariant dekodowania dla PCSS pomija to ograniczenie, a dodatniość nadal sprawdza C#.
+
+10. PCSS: wyniki porównania
+Qwen 235B miał medianę około 13 sekund i poprawną klasyfikację 6/6. Gemma 26B miała medianę około 29 sekund, ale pojedyncze wywołanie trwało około 256 sekund.
+
+11. PCSS: sześć pułapek treści
+Ta tabela dotyczy tylko sześciu konkretnych pułapek. Większe modele rozwiązują część z nich, ale żaden wariant nie rozwiązał wszystkich.
+
+12. Batony: brak jednostki jest informacją
+Na obrazie nie ma jednostki oleju kokosowego. Qwen 235B w bezpośrednim odczycie zachował wartość 0.25 oraz unit=null.
+
+13. Makaron: przyprawy z kroków
+Przyprawy były obecne w transkrypcji, ale znikały przy tworzeniu listy składników. Gemma zachowała wszystkie cztery, a testowane warianty Qwena je pomijały.
+
+14. Kaszka: rozpoznanie fragmentu przepisu
+Lista kaszki jest niekompletnym przepisem i powinna zachować składniki bez kroków. Gemma 26B ją odrzuciła, a część wariantów dwuetapowych zwróciła pustą listę.
+
+15. Kluski: dodatkowa ilość mąki
+Przy mące modele pozostawiały amount=60 g. Dodatkowe 3 g czasem były w opisie lub cytacie, ale brakowało ich w liczbowej reprezentacji do sumowania.
+
+16. Wnioski i kolejne kroki
+Schemat poprawił stabilność formatu, a większe modele poprawiły część odczytów. Następne kroki to większy zbiór, strony internetowe i lepsza kontrola utraty składników.
+
+17. Dodatek: walidacja każdego obrazu
+Dodatek pokazuje formalny wynik każdego screena w kontrolowanym porównaniu. Poprawny strukturalnie not_recipe dla kaszki nadal jest błędną klasyfikacją.
+
+18. Dodatek: klasyfikacja w PCSS
+Ta tabela sprawdza jedynie rozpoznanie przepisu i braku przepisu. Nie ocenia ilości ani kompletności składników.
+
+19. Dodatek: użyte instrukcje
+Instrukcje każą zachować widoczne dane i nie zgadywać braków. Model nie dostaje wzorcowych odpowiedzi.
+
+20. Dodatek: modele i źródła wyników
+Tu są dokładne identyfikatory modeli. W paczce pozostają dane tabel, a w projekcie także surowe odpowiedzi i ich hashe.

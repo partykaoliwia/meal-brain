@@ -1,0 +1,37 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: needs_clarification; czas 244790 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/8; zgodne ilości 5/7.
+Bez dopasowania ze wzorca: i2: protein powder
+Bez dopasowania z odpowiedzi: i2: protein powder (I used @macr0mike cookie dough flav!)
+Różne ilości (id wzorca → id odpowiedzi): i3 → i3, i6 → i6
+Cytaty znalezione w ręcznej transkrypcji: 7/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-002: needs_clarification; czas 30900 ms
+Klasyfikacja: zgodna; dopasowane składniki 10/10; zgodne ilości 6/10.
+Różne ilości (id wzorca → id odpowiedzi): i7 → i7, i8 → i8, i9 → i9, i10 → i10
+Różne pola: title, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 12/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-003: needs_clarification; czas 34557 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/7; zgodne ilości 4/7.
+Różne ilości (id wzorca → id odpowiedzi): i5 → i5, i6 → i6, i7 → i7
+Różne pola: title, servings
+Cytaty znalezione w ręcznej transkrypcji: 10/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-004: not_recipe; czas 3760 ms
+Klasyfikacja: różna; dopasowane składniki 0/8; zgodne ilości 0/0.
+Bez dopasowania ze wzorca: i1: kaszka manna, i2: mleko, i3: woda, i4: skyr, i5: słodzidło, i6: maliny, i7: biała czekolada, i8: skyr
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: not_recipe; czas 6041 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: needs_clarification; czas 26249 ms
+Klasyfikacja: zgodna; dopasowane składniki 10/11; zgodne ilości 7/10.
+Bez dopasowania ze wzorca: i5: woda
+Różne ilości (id wzorca → id odpowiedzi): i2 → i2, i9 → i8, i10 → i9
+Różne pola: title, times.cooking
+Cytaty znalezione w ręcznej transkrypcji: 12/13. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.

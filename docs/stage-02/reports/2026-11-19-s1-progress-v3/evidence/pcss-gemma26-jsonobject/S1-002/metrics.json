@@ -1,0 +1,103 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 10,
+  "actualIngredients": 10,
+  "matchedIngredients": [
+    {
+      "expectedId": "i7",
+      "actualId": "i7",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i8",
+      "actualId": "i8",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i9",
+      "actualId": "i9",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i10",
+      "actualId": "i10",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i1",
+      "actualId": "i1",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i2",
+      "actualId": "i2",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i3",
+      "actualId": "i3",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i4",
+      "actualId": "i4",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i5",
+      "actualId": "i5",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i6",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [],
+  "unmatchedActual": [],
+  "fields": {
+    "title": false,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": true,
+    "times.resting": true,
+    "stepCount": false,
+    "conflictCount": true
+  },
+  "quotesInReference": 12,
+  "quotesChecked": 12,
+  "manualReviewRequired": true,
+  "passed": null
+}

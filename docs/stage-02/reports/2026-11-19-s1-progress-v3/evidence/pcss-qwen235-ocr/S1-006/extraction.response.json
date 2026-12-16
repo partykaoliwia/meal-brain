@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-8d953ad9bdf7d4ea",
+  "created": 1795104703,
+  "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \u0022schemaVersion\u0022: 1,\n  \u0022inputKind\u0022: \u0022recipe\u0022,\n  \u0022rejectionReason\u0022: null,\n  \u0022recipe\u0022: {\n    \u0022title\u0022: \u0022kingamszanik kluski leniwe \uD83E\uDED0\u0022,\n    \u0022servings\u0022: 1,\n    \u0022times\u0022: {\n      \u0022total\u0022: null,\n      \u0022preparation\u0022: null,\n      \u0022cooking\u0022: null,\n      \u0022resting\u0022: null\n    },\n    \u0022ingredients\u0022: [],\n    \u0022steps\u0022: [],\n    \u0022conflicts\u0022: []\n  }\n}",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 4002,
+    "total_tokens": 4113,
+    "prompt_tokens_details": {
+      "cached_tokens": 3808
+    }
+  }
+}

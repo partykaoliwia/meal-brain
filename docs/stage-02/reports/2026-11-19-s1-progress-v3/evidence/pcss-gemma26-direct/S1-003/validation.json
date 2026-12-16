@@ -1,0 +1,12 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "times.total: podaj czas ca\u0142kowity."
+  ],
+  "reviewIssues": [
+    "ingredients[i5].amount.unit: jednostka jajko nie jest jeszcze obs\u0142ugiwana.",
+    "ingredients[i6].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (do posmarowania papieru i delikatnego spryskania bajgli (obowi\u0105zkowo!)).",
+    "ingredients[i7].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (ulubiona posypka)."
+  ]
+}

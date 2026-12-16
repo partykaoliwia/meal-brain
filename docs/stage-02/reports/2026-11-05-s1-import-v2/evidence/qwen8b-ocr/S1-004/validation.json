@@ -1,0 +1,14 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "title: podaj tytu\u0142.",
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity."
+  ],
+  "reviewIssues": [
+    "ingredients[i5].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (S\u0142odzid\u0142o).",
+    "ingredients[i6].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (Maliny).",
+    "ingredients[i9].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (S\u0142odzid\u0142o)."
+  ]
+}

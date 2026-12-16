@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "not_recipe",
+  "rejectionReason": "Brak widocznej, czytelnej instrukcji przepisu lub sk\u0142adnik\u00F3w w formacie tekstowym. Obraz przedstawia tylko zdj\u0119cie potrawy i komentarz z list\u0105 sk\u0142adnik\u00F3w, ale nie zawiera pe\u0142nego przepisu z krokami, czasami ani porcjami.",
+  "recipe": null
+}

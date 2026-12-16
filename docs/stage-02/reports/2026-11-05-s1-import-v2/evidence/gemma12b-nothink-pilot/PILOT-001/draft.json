@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "the easiest homemade protein bars",
+    "servings": null,
+    "times": {
+      "total": null,
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "almond flour",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "1 cup almond flour"
+      },
+      {
+        "id": "i2",
+        "name": "protein powder",
+        "amount": {
+          "kind": "exact",
+          "value": 0.75,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "(I used @macr0mike cookie dough flav!)"
+        ],
+        "sourceText": "3/4 cup protein powder (I used @macr0mike cookie dough flav!)"
+      },
+      {
+        "id": "i3",
+        "name": "salt",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "pinch"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "pinch of salt"
+      },
+      {
+        "id": "i4",
+        "name": "smooth peanut butter",
+        "amount": {
+          "kind": "exact",
+          "value": 0.5,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "1/2 cup smooth peanut butter"
+      },
+      {
+        "id": "i5",
+        "name": "maple syrup",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "1/4 cup maple syrup"
+      },
+      {
+        "id": "i6",
+        "name": "melted coconut oil",
+        "amount": {
+          "kind": "exact",
+          "value": 0.25,
+          "min": null,
+          "max": null,
+          "unit": "cup",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "melted"
+        ],
+        "sourceText": "1/4 melted coconut oil"
+      },
+      {
+        "id": "i7",
+        "name": "vanilla essence",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "vanilla essence"
+      },
+      {
+        "id": "i8",
+        "name": "mini choc chips",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "(measure with heart!)"
+        ],
+        "sourceText": "mini choc chips (measure with heart!)"
+      }
+    ],
+    "steps": [],
+    "conflicts": []
+  }
+}

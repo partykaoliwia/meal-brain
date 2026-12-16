@@ -1,0 +1,31 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 8,
+  "actualIngredients": 0,
+  "matchedIngredients": [],
+  "unmatchedExpected": [
+    "i1: almond flour",
+    "i2: protein powder",
+    "i3: salt",
+    "i4: smooth peanut butter",
+    "i5: maple syrup",
+    "i6: coconut oil",
+    "i7: vanilla essence",
+    "i8: mini choc chips"
+  ],
+  "unmatchedActual": [],
+  "fields": {
+    "title": false,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": true,
+    "times.resting": true,
+    "stepCount": true,
+    "conflictCount": true
+  },
+  "quotesInReference": 0,
+  "quotesChecked": 0,
+  "manualReviewRequired": true,
+  "passed": null
+}

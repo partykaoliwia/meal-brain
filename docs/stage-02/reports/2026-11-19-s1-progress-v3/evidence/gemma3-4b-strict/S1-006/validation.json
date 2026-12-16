@@ -1,0 +1,13 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i2].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i7].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i8].amount: podaj ilo\u015B\u0107 (\u0142y\u017Cka skyru).",
+    "ingredients[i9].amount: podaj ilo\u015B\u0107 (ciep\u0142e bor\u00F3wki)."
+  ],
+  "reviewIssues": []
+}

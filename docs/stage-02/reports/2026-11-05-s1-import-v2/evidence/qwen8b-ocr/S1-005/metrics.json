@@ -1,0 +1,13 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 0,
+  "actualIngredients": 0,
+  "matchedIngredients": [],
+  "unmatchedExpected": [],
+  "unmatchedActual": [],
+  "fields": {},
+  "quotesInReference": 0,
+  "quotesChecked": 0,
+  "manualReviewRequired": true,
+  "passed": null
+}

@@ -1,0 +1,490 @@
+[
+  {
+    "caseId": "S1-001",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 10430,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 8,
+      "actualIngredients": 8,
+      "matchedIngredients": [
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": false
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i5",
+          "actualId": "i5",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i7",
+          "actualId": "i7",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i8",
+          "actualId": "i8",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i6",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {
+        "title": false,
+        "servings": true,
+        "times.total": true,
+        "times.preparation": true,
+        "times.cooking": true,
+        "times.resting": true,
+        "stepCount": true,
+        "conflictCount": true
+      },
+      "quotesInReference": 7,
+      "quotesChecked": 8,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-002",
+    "validationStatus": "ready_for_review",
+    "elapsedMs": 12568,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 10,
+      "actualIngredients": 6,
+      "matchedIngredients": [
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i5",
+          "actualId": "i5",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i6",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [
+        "i7: czosnek granulowany",
+        "i8: oregano",
+        "i9: s\u00F3l",
+        "i10: pieprz"
+      ],
+      "unmatchedActual": [],
+      "fields": {
+        "title": true,
+        "servings": true,
+        "times.total": false,
+        "times.preparation": true,
+        "times.cooking": true,
+        "times.resting": true,
+        "stepCount": false,
+        "conflictCount": true
+      },
+      "quotesInReference": 9,
+      "quotesChecked": 9,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-003",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 21148,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 7,
+      "actualIngredients": 7,
+      "matchedIngredients": [
+        {
+          "expectedId": "i5",
+          "actualId": "i5",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i6",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i7",
+          "actualId": "i7",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {
+        "title": true,
+        "servings": false,
+        "times.total": false,
+        "times.preparation": false,
+        "times.cooking": true,
+        "times.resting": false,
+        "stepCount": true,
+        "conflictCount": true
+      },
+      "quotesInReference": 11,
+      "quotesChecked": 12,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-004",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 12894,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 8,
+      "actualIngredients": 8,
+      "matchedIngredients": [
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": false
+        },
+        {
+          "expectedId": "i5",
+          "actualId": "i5",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i6",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i8",
+          "actualId": "i8",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": false
+        },
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i7",
+          "actualId": "i7",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {
+        "title": true,
+        "servings": true,
+        "times.total": true,
+        "times.preparation": true,
+        "times.cooking": true,
+        "times.resting": true,
+        "stepCount": true,
+        "conflictCount": true
+      },
+      "quotesInReference": 8,
+      "quotesChecked": 8,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-005",
+    "validationStatus": "not_recipe",
+    "elapsedMs": 5305,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 0,
+      "actualIngredients": 0,
+      "matchedIngredients": [],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {},
+      "quotesInReference": 0,
+      "quotesChecked": 0,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-006",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 14847,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 11,
+      "actualIngredients": 9,
+      "matchedIngredients": [
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": false
+        },
+        {
+          "expectedId": "i7",
+          "actualId": "i5",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i8",
+          "actualId": "i6",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i9",
+          "actualId": "i7",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i10",
+          "actualId": "i8",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": false
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i4",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i11",
+          "actualId": "i9",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [
+        "i4: m\u0105ka",
+        "i5: woda"
+      ],
+      "unmatchedActual": [],
+      "fields": {
+        "title": false,
+        "servings": false,
+        "times.total": true,
+        "times.preparation": true,
+        "times.cooking": true,
+        "times.resting": true,
+        "stepCount": true,
+        "conflictCount": true
+      },
+      "quotesInReference": 10,
+      "quotesChecked": 12,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  }
+]

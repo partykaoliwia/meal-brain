@@ -1,0 +1,3 @@
+Overleaf: New Project / Upload Project i wgraj ZIP. Plik główny: main.tex. Kompilator: pdfLaTeX.
+Wszystkie obrazy i dane tabel są w paczce. PDF ma 20 slajdów, w tym 4 slajdy dodatku.
+Pełne odpowiedzi modeli są w docs/stage-02/reports/2026-11-19-s1-progress-v3/evidence w projekcie.

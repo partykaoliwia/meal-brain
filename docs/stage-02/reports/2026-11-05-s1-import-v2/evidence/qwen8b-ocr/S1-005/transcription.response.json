@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:8b-instruct",
+  "created_at": "2026-11-05T18:46:31.3483394Z",
+  "message": {
+    "role": "assistant",
+    "content": "Zapisano\n\ndietetykpowszechny\nBrian Withycombe \u00B7 Butterf...\n\ntw\u00F3j poziom \u017Celaza,\n\n13,9 tys. 106 64 7375\n\njulasw i inni u\u017Cytkownicy lubi\u0105 to"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 18576903100,
+  "load_duration": 9465976600,
+  "prompt_eval_count": 3289,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6706464000,
+  "eval_count": 61,
+  "eval_duration": 1429899000
+}

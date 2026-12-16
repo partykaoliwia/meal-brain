@@ -4,8 +4,14 @@
 /src/MealBrain.ModelLab/Recipes/image-extraction-prompt-*.txt text eol=lf
 /docs/contracts/recipe-draft-v1.schema.json text eol=lf
 /docs/contracts/recipe-draft-v1.strict.schema.json text eol=lf
+/docs/contracts/recipe-draft-v1.pcss.schema.json text eol=lf
+/src/MealBrain.ModelLab/Recipes/image-transcription-prompt-*.txt text eol=lf
+/evals/s1-import-v2/**/*.json text eol=lf
+/evals/s1-progress-v3/**/*.json text eol=lf
 # Keep new S1 protocols portable; leave historical report files under their existing rules.
 /evals/s1-images-*/**/*.json text eol=lf
 # Preserve exact bytes of the new evidence archives and their hash manifests.
 /docs/stage-02/reports/2026-11-05-s1-instagram-v1/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
 /docs/stage-02/reports/2026-11-05-s1-instagram-v1/report.md text eol=lf
+/docs/stage-02/reports/2026-11-05-s1-import-v2/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/docs/stage-02/reports/2026-11-19-s1-progress-v3/** -text whitespace=trailing-space,space-before-tab,cr-at-eol

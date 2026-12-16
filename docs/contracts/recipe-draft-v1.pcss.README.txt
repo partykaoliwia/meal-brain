@@ -1,0 +1,9 @@
+Wariant schematu do dekodowania odpowiedzi w PCSS
+
+Kanoniczny kontrakt: recipe-draft-v1.strict.schema.json. DTO i schemaVersion pozostają w wersji 1.
+Test PCSS wykazał 0 zamiast 0.75 przy number z exclusiveMinimum=0, na Qwenie 235B i Gemmie 26B.
+Plik pcss pomija tylko trzy exclusiveMinimum: value w exact oraz min/max w range.
+Pozostałe reguły wariantów ilości i jawne null pozostają takie same.
+RecipeDraftValidator v3 nadal wymaga dodatnich ilości i poprawnych granic. Ten walidator jest wymagany.
+Dowody: docs/stage-02/reports/2026-11-19-s1-progress-v3/pcss-format-probes.json.
+Konfiguracja importera: schemaVariant=pcss, responseFormat=json_schema.

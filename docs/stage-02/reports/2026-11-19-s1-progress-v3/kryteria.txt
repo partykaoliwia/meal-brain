@@ -1,0 +1,9 @@
+Sprawdzenie wybranych pułapek źródła, osobno od walidacji C#.
+To 6 wybranych kryteriów, a nie pełna ocena importu. Synonimy nazw uwzględnia jawny słownik w skrypcie.
+S1-006: wymagamy osobnych amount=60 g i 3 g albo 63 g z opisem podziału. Samo 3 g w sourceText lub qualifiers zachowuje tekst, ale nie daje drugiej ilości liczbowej do sumowania.
+S1-001: Olej: 0,25 bez dopisanej jednostki
+S1-002: Wszystkie cztery przyprawy z kroków
+S1-003: Pieczenie 25–30 min i odpoczynek 5 min
+S1-004: Lista składników z pustą listą kroków
+S1-005: Prawidłowe odrzucenie kadru potrawy
+S1-006: Dwie ilości mąki w polach amount: 60 g i około 3 g

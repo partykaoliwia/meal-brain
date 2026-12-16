@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "not_recipe",
+  "rejectionReason": "Obraz zawiera jedynie list\u0119 sk\u0142adnik\u00F3w bez instrukcji przygotowania (krok\u00F3w).",
+  "recipe": null
+}

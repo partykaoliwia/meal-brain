@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": null,
+    "servings": null,
+    "times": {
+      "total": null,
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "ry\u017C",
+        "amount": {
+          "kind": "exact",
+          "value": 1,
+          "min": null,
+          "max": null,
+          "unit": "kg",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "ry\u017C"
+      },
+      {
+        "id": "i2",
+        "name": "czerwona fasola",
+        "amount": {
+          "kind": "exact",
+          "value": 400,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [
+          "ods\u0105czona"
+        ],
+        "sourceText": "czerwona fasola 400g"
+      },
+      {
+        "id": "i3",
+        "name": " cebula",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "cebula"
+      },
+      {
+        "id": "i4",
+        "name": "czosnek",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "czosnek"
+      },
+      {
+        "id": "i5",
+        "name": "oliwa z oliwek",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "oliwa z oliwek"
+      },
+      {
+        "id": "i6",
+        "name": "sok z cytryny",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "sok z cytryny"
+      },
+      {
+        "id": "i7",
+        "name": "\u015Bwie\u017Cy koperek",
+        "amount": {
+          "kind": "unknown",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "\u015Bwie\u017Cy koperek"
+      },
+      {
+        "id": "i8",
+        "name": "s\u00F3l",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "do smaku"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "do smaku"
+      },
+      {
+        "id": "i9",
+        "name": "pieprz",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "do smaku"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "do smaku"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Ugotuj ry\u017C zgodnie z instrukcj\u0105 na opakowaniu.",
+        "ingredientIds": [
+          "i1"
+        ],
+        "sourceText": "Ugotuj ry\u017C zgodnie z instrukcj\u0105 na opakowaniu."
+      },
+      {
+        "id": "s2",
+        "text": "Cebul\u0119 i czosnek posiekaj.",
+        "ingredientIds": [
+          "i3",
+          "i4"
+        ],
+        "sourceText": "Cebul\u0119 i czosnek posiekaj."
+      },
+      {
+        "id": "s3",
+        "text": "Na patelni podsma\u017C cebul\u0119 z czosnkiem na oliwie z oliwek.",
+        "ingredientIds": [
+          "i3",
+          "i4",
+          "i5"
+        ],
+        "sourceText": "Na patelni podsma\u017C cebul\u0119 z czosnkiem na oliwie z oliwek."
+      },
+      {
+        "id": "s4",
+        "text": "Dodaj ods\u0105czon\u0105 czerwon\u0105 fasol\u0119 i sma\u017C przez 5 minut.",
+        "ingredientIds": [
+          "i2"
+        ],
+        "sourceText": "Dodaj ods\u0105czon\u0105 czerwon\u0105 fasol\u0119 i sma\u017C przez 5 minut."
+      },
+      {
+        "id": "s5",
+        "text": "Dopraw sol\u0105 i pieprzem do smaku.",
+        "ingredientIds": [
+          "i8",
+          "i9"
+        ],
+        "sourceText": "Dopraw sol\u0105 i pieprzem do smaku."
+      },
+      {
+        "id": "s6",
+        "text": "Dodaj sok z cytryny i posiekany koperek.",
+        "ingredientIds": [
+          "i6",
+          "i7"
+        ],
+        "sourceText": "Dodaj sok z cytryny i posiekany koperek."
+      }
+    ],
+    "conflicts": []
+  }
+}

@@ -1,0 +1,31 @@
+S1 — krótkie wyniki prób z 5–6 listopada 2026
+
+Te same 6 screenów Instagrama, po jednym odczycie na wariant i screen.
+Nowy schemat ilości, wspólny RecipeDraft v1, bez zmieniania starych danych i wyników.
+
+Wariant                         API OK   Walidator C#   Klasyfikacja   Mediana API
+Qwen VL 4B, bezpośrednio         6/6      5/6            5/6            27,68 s
+Qwen VL 8B, bezpośrednio         6/6      6/6            6/6            40,73 s
+Qwen VL 8B → Qwen 3 4B           6/6      6/6            6/6            36,09 s
+Qwen VL 8B → ten sam Qwen VL 8B  6/6      6/6            5/6            45,73 s
+Gemma 4 12B, bez rozumowania     6/6      6/6            6/6            23,52 s
+
+Walidator sprawdza strukturę i reguły danych. Klasyfikacja rozróżnia recipe/not_recipe.
+Żadna z tych kolumn nie oznacza pełnej zgodności przepisu ze screenem; pełne oceny pozostają puste.
+Czasy obejmują ładowanie modeli; w dwóch etapach sumujemy czasy obu wywołań API.
+
+Do kolejnych prób: Gemma 4 12B bez rozumowania. W makaronie zachowała wszystkie 10 składników,
+w tym 4 przyprawy z kroków, oraz cooking=25 minut przy total=null; Qwen je pomijał lub mylił czas.
+Problemy pozostały: także Gemma dopisała cup do oleju kokosowego mimo braku tej jednostki.
+W kaszce zapisała „Wykonanie na filmie” jako krok; nadal trzeba sprawdzać zgodność ze źródłem.
+
+Transkrypcja ułatwia szukanie przyczyny błędu, lecz nie dała wyraźnej poprawy jakości.
+Np. przyprawy były w odczytanym tekście makaronu, a znikały przy zamianie na RecipeDraft.
+Porównanie tego samego Qwena 8B w obu trybach również nie pokazało przewagi dwóch etapów.
+
+Domyślne rozumowanie Gemmy wyczerpało limit 4096 tokenów w 4 przypadkach; był też 1 błąd HTTP 500.
+Ta nieudana seria i pojedynczy pilot bez rozumowania są zachowane osobno, poza powyższą tabelą.
+PCSS: integracja sprawdzona na symulowanych odpowiedziach, bez testu usługi na koncie użytkowniczki.
+
+Dokładne odpowiedzi, walidacja i metryki są w evidence/<wariant>/S1-xxx/.
+Manifesty zawierają SHA-256; obrazy wskazują oryginały w evals/s1-images-v1/images zamiast ich kopii.

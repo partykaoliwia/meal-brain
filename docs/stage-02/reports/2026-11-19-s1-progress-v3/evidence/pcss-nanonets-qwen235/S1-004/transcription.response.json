@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-bf0d62abeeaa1c3f",
+  "created": 1795104751,
+  "model": "Nanonets-OCR-s",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "50g kaszki manny\n150g mleka\n100g wody\n150g skyra\nS\u0142odzid\u0142o\nMaliny\n20g bia\u0142ej czekolady \u002B 20g skyra\nWykonanie na filmie \u2764\uFE0F\nSmacznego \uD83D\uDE0B",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "refusal": null,
+          "reasoning": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 4151,
+    "total_tokens": 4226,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    }
+  }
+}

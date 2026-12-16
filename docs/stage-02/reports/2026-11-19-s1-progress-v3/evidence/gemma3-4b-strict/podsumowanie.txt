@@ -1,0 +1,44 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: needs_clarification; czas 18774 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/8; zgodne ilości 5/7.
+Bez dopasowania ze wzorca: i6: coconut oil
+Bez dopasowania z odpowiedzi: i6: melted coconut oil
+Różne ilości (id wzorca → id odpowiedzi): i3 → i3, i7 → i7
+Różne pola: stepCount
+Cytaty znalezione w ręcznej transkrypcji: 6/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-002: needs_clarification; czas 17958 ms
+Klasyfikacja: zgodna; dopasowane składniki 6/10; zgodne ilości 6/6.
+Bez dopasowania ze wzorca: i7: czosnek granulowany, i8: oregano, i9: sól, i10: pieprz
+Cytaty znalezione w ręcznej transkrypcji: 9/11. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-003: needs_clarification; czas 25251 ms
+Klasyfikacja: zgodna; dopasowane składniki 5/7; zgodne ilości 2/5.
+Bez dopasowania ze wzorca: i2: mąka orkiszowa, i7: ulubiona posypka
+Bez dopasowania z odpowiedzi: i2: mąki orkiszowej, i7: sezam, i8: suszona cebulka
+Różne ilości (id wzorca → id odpowiedzi): i4 → i4, i5 → i5, i6 → i6
+Różne pola: title, times.preparation, times.resting
+Cytaty znalezione w ręcznej transkrypcji: 6/13. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-004: needs_clarification; czas 16442 ms
+Klasyfikacja: zgodna; dopasowane składniki 5/8; zgodne ilości 1/5.
+Bez dopasowania ze wzorca: i1: kaszka manna, i5: słodzidło, i8: skyr
+Bez dopasowania z odpowiedzi: i1: kaśzki manny, i4: skyra, i5: środzidło
+Różne ilości (id wzorca → id odpowiedzi): i4 → i8, i2 → i2, i3 → i3, i7 → i7
+Różne pola: stepCount
+Cytaty znalezione w ręcznej transkrypcji: 6/9. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: needs_clarification; czas 22840 ms
+Klasyfikacja: różna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Bez dopasowania z odpowiedzi: i1: ryż, i2: czerwona fasola, i3:  cebula, i4: czosnek, i5: oliwa z oliwek, i6: sok z cytryny, i7: świeży koperek, i8: sól, i9: pieprz
+Cytaty znalezione w ręcznej transkrypcji: 0/15. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: needs_clarification; czas 19446 ms
+Klasyfikacja: zgodna; dopasowane składniki 8/11; zgodne ilości 6/8.
+Bez dopasowania ze wzorca: i4: mąka, i5: woda, i10: skyr
+Bez dopasowania z odpowiedzi: i8: łyżka skyru
+Różne ilości (id wzorca → id odpowiedzi): i2 → i2, i9 → i7
+Różne pola: title, servings, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 8/11. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.

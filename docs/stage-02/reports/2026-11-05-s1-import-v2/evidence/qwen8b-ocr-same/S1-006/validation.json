@@ -1,0 +1,14 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i2].amount.unit: podaj jednostk\u0119."
+  ],
+  "reviewIssues": [
+    "ingredients[i7].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (cynamon).",
+    "ingredients[i8].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (\u0142y\u017Ck\u0119 skry).",
+    "ingredients[i9].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (ciep\u0142e bor\u00F3wki).",
+    "steps[s3].sourceText: cytat nie wyst\u0119puje dos\u0142ownie w wej\u015Bciu; wymaga przegl\u0105du."
+  ]
+}

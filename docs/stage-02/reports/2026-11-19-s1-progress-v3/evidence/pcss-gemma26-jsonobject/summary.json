@@ -1,0 +1,455 @@
+[
+  {
+    "caseId": "S1-001",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 33801,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 8,
+      "actualIngredients": 8,
+      "matchedIngredients": [
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i5",
+          "actualId": "i5",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i7",
+          "actualId": "i7",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i8",
+          "actualId": "i8",
+          "nameMatches": true,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i6",
+          "nameMatches": false,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [
+        "i2: protein powder"
+      ],
+      "unmatchedActual": [
+        "i2: protein powder (I used @macr0mike cookie dough flav!)"
+      ],
+      "fields": {
+        "title": true,
+        "servings": true,
+        "times.total": true,
+        "times.preparation": true,
+        "times.cooking": true,
+        "times.resting": true,
+        "stepCount": true,
+        "conflictCount": true
+      },
+      "quotesInReference": 7,
+      "quotesChecked": 8,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-002",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 30637,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 10,
+      "actualIngredients": 10,
+      "matchedIngredients": [
+        {
+          "expectedId": "i7",
+          "actualId": "i7",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i8",
+          "actualId": "i8",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i9",
+          "actualId": "i9",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i10",
+          "actualId": "i10",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i5",
+          "actualId": "i5",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i6",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {
+        "title": false,
+        "servings": true,
+        "times.total": true,
+        "times.preparation": true,
+        "times.cooking": true,
+        "times.resting": true,
+        "stepCount": false,
+        "conflictCount": true
+      },
+      "quotesInReference": 12,
+      "quotesChecked": 12,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-003",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 255692,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 7,
+      "actualIngredients": 7,
+      "matchedIngredients": [
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i5",
+          "actualId": "i5",
+          "nameMatches": false,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i6",
+          "nameMatches": false,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i7",
+          "actualId": "i7",
+          "nameMatches": false,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {
+        "title": false,
+        "servings": false,
+        "times.total": true,
+        "times.preparation": true,
+        "times.cooking": true,
+        "times.resting": true,
+        "stepCount": true,
+        "conflictCount": true
+      },
+      "quotesInReference": 10,
+      "quotesChecked": 12,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-004",
+    "validationStatus": "not_recipe",
+    "elapsedMs": 4874,
+    "metrics": {
+      "classificationMatches": false,
+      "expectedIngredients": 8,
+      "actualIngredients": 0,
+      "matchedIngredients": [],
+      "unmatchedExpected": [
+        "i1: kaszka manna",
+        "i2: mleko",
+        "i3: woda",
+        "i4: skyr",
+        "i5: s\u0142odzid\u0142o",
+        "i6: maliny",
+        "i7: bia\u0142a czekolada",
+        "i8: skyr"
+      ],
+      "unmatchedActual": [],
+      "fields": {},
+      "quotesInReference": 0,
+      "quotesChecked": 0,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-005",
+    "validationStatus": "not_recipe",
+    "elapsedMs": 5919,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 0,
+      "actualIngredients": 0,
+      "matchedIngredients": [],
+      "unmatchedExpected": [],
+      "unmatchedActual": [],
+      "fields": {},
+      "quotesInReference": 0,
+      "quotesChecked": 0,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  },
+  {
+    "caseId": "S1-006",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 26395,
+    "metrics": {
+      "classificationMatches": true,
+      "expectedIngredients": 11,
+      "actualIngredients": 10,
+      "matchedIngredients": [
+        {
+          "expectedId": "i2",
+          "actualId": "i2",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i9",
+          "actualId": "i8",
+          "nameMatches": true,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i1",
+          "actualId": "i1",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i3",
+          "actualId": "i3",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i4",
+          "actualId": "i4",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": false,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i6",
+          "actualId": "i5",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i7",
+          "actualId": "i6",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i8",
+          "actualId": "i7",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i10",
+          "actualId": "i9",
+          "nameMatches": false,
+          "amountMatches": false,
+          "optionalMatches": true,
+          "quoteMatches": true
+        },
+        {
+          "expectedId": "i11",
+          "actualId": "i10",
+          "nameMatches": false,
+          "amountMatches": true,
+          "optionalMatches": true,
+          "quoteMatches": true
+        }
+      ],
+      "unmatchedExpected": [
+        "i5: woda"
+      ],
+      "unmatchedActual": [],
+      "fields": {
+        "title": false,
+        "servings": true,
+        "times.total": true,
+        "times.preparation": true,
+        "times.cooking": false,
+        "times.resting": true,
+        "stepCount": true,
+        "conflictCount": true
+      },
+      "quotesInReference": 12,
+      "quotesChecked": 13,
+      "manualReviewRequired": true,
+      "passed": null
+    },
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  }
+]

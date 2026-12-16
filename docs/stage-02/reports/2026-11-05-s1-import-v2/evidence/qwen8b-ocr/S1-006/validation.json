@@ -1,0 +1,9 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [],
+  "reviewIssues": [
+    "ingredients[i4].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (ok. 3 g do obsypania).",
+    "ingredients[i7].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (cynamon)."
+  ]
+}

@@ -1,0 +1,18 @@
+S1 — kontrolowane porównanie schematów i testy PCSS
+
+Każda konfiguracja ma ten sam zamrożony zbiór sześciu obrazów Instagrama.
+local legacy/strict: różni się schemat, pozostałe ustawienia pozostają takie same.
+PCSS: wariant pcss zachowuje reguły ilości; dodatniość sprawdza C#, aby ominąć błąd dekodowania ułamków w API.
+Warianty jsonobject są oddzielnymi eksperymentami. Nie ma automatycznego przełączania formatu.
+
+Przykład ponownego uruchomienia z głównego folderu repo:
+dotnet run --project src/MealBrain.ModelLab -- --import-suite evals/s1-progress-v3/pcss-qwen235-direct.json evals/s1-images-v1/suite.json
+Klucz PCSS_API_KEY musi być dostępny w środowisku tej konsoli. Nie zapisuj go w konfiguracji.
+
+Nową konfigurację skopiuj pod nową nazwą, a następnie zamroź:
+dotnet run --project src/MealBrain.ModelLab -- --freeze-import <nowa-konfiguracja.json> evals/s1-images-v1/suite.json
+Nie nadpisuj istniejących plików lock ani surowych odpowiedzi.
+
+Wyniki: docs/stage-02/reports/2026-11-19-s1-progress-v3/wyniki.txt i cases.csv.
+Prezentacja: docs/presentations/s1-progress-pcss/main.tex oraz paczka Overleaf.
+Sześć sprawdzeń źródła jest diagnostyką wybranych pól, a nie pełną oceną zgodności przepisu.

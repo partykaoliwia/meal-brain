@@ -1,0 +1,485 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+% Overleaf: compiler pdfLaTeX. All image paths are relative to main.tex.
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \setsansfont{lmsans10-regular.otf}[
+    BoldFont=lmsans10-bold.otf,
+    ItalicFont=lmsans10-oblique.otf,
+    BoldItalicFont=lmsans10-boldoblique.otf]
+  \setmainfont{lmroman10-regular.otf}[
+    BoldFont=lmroman10-bold.otf,
+    ItalicFont=lmroman10-italic.otf,
+    BoldItalicFont=lmroman10-bolditalic.otf]
+  \setmonofont{lmmono10-regular.otf}
+\fi
+\usepackage[polish]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{ragged2e}
+
+\definecolor{Forest}{HTML}{245647}
+\definecolor{Ink}{HTML}{202B28}
+\definecolor{Muted}{HTML}{66716B}
+\definecolor{Accent}{HTML}{A54832}
+\definecolor{Paper}{HTML}{F7F8F4}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{structure}{fg=Forest}
+\setbeamercolor{frametitle}{fg=Forest,bg=white}
+\setbeamercolor{title}{fg=Forest}
+\setbeamercolor{alerted text}{fg=Accent}
+\setbeamercolor{block title}{fg=Forest,bg=Paper}
+\setbeamercolor{block body}{fg=Ink,bg=Paper}
+\setbeamerfont{normal text}{size=\normalsize}
+\setbeamerfont{title}{size=\fontsize{28}{32}\selectfont,series=\bfseries}
+\setbeamerfont{frametitle}{size=\fontsize{21}{25}\selectfont,series=\bfseries}
+\setbeamerfont{block title}{series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\color{Forest}\small\textbullet}
+\setbeamertemplate{itemize subitem}{\color{Forest}\small\textbullet}
+\setbeamertemplate{frametitle}{\vspace{0.25cm}\insertframetitle\par\vspace{0.12cm}}
+\setbeamersize{text margin left=0.65cm,text margin right=0.65cm}
+\setbeamertemplate{footline}{%
+  \hfill\textcolor{Muted}{\scriptsize\insertframenumber/\inserttotalframenumber}%
+  \hspace{0.65cm}\vspace{0.25cm}}
+\setlength{\parskip}{0.15cm}
+\graphicspath{{images/}}
+\hypersetup{colorlinks=true,urlcolor=Forest,linkcolor=Forest}
+\newcommand{\src}[1]{\par\vspace{0.12cm}{\fontsize{7}{9}\selectfont\color{Muted}#1\par}}
+\newcommand{\shot}[3]{%
+  \centering\includegraphics[width=\linewidth,height=4.55cm,keepaspectratio]{#1}\par
+  \vspace{0.12cm}{\small\bfseries #2}\par{\scriptsize\color{Muted}#3}\par}
+\newcommand{\modelgemma}{Gemma 3 4B}
+\newcommand{\modelqwen}{Qwen3-VL 4B Instruct}
+
+
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.18}
+\setbeameroption{hide notes}
+
+\begin{document}
+
+\begin{frame}[plain]{}
+\relax
+\vspace{0.5cm}
+{\large\color{Muted}MealBrAIn\par}
+\vspace{0.35cm}
+{\usebeamerfont{title}\color{Forest}Import przepisów\\z obrazów\par}
+\vspace{0.35cm}
+{\large Schemat JSON, dwa etapy odczytu i większe modele\par}
+\vfill
+{\small\color{Muted}Porównanie lokalnej Ollamy i usługi PCSS\par}
+\note{Prezentacja dotyczy postępów po pierwszej serii S1. Wyniki PCSS i kontrolowany retest schematu pochodzą z 19 listopada; wcześniejsze testy większych modeli lokalnych pochodzą z 5-6 listopada.}
+\end{frame}
+
+\begin{frame}{Materiał i warunki testów}
+\relax
+{\small
+\begin{tabular}{@{}lp{8.5cm}@{}}
+\toprule
+\textbf{Obraz} & \textbf{Co sprawdza} \\
+\midrule
+Batony (EN) & Ułamki i brak jednostki oleju \\
+Makaron & Przyprawy wymienione w krokach \\
+Bajgle & Pieczenie i odpoczynek \\
+Kaszka & Składniki bez sposobu wykonania \\
+Kadr potrawy & Powstrzymanie się od zgadywania \\
+Kluski & 60 g mąki i dodatkowe około 3 g \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.15cm}
+\textbf{6 screenów Instagrama:} pięć fragmentów przepisów i jeden kadr bez przepisu.
+\par{\small Temperatura 0, limit 4096 tokenów, jeden przebieg na konfigurację. Model nie otrzymuje wzorcowych odpowiedzi.}
+{\small\textbf{Miary:} C\# sprawdza strukturę. Klasyfikacja rozróżnia przepis i brak przepisu. Kryteria dotyczą sześciu wybranych pułapek treści.}
+\note{Źródła: zamrożony evals/s1-images-v1/suite.json i jego lock. Zbiór zawiera jeden obraz angielski i pięć polskich. Każdy import ma oddzielną historię. 10 bieżących konfiguracji daje 60 importów, ale to nadal tylko 6 różnych obrazów.}
+\end{frame}
+
+\begin{frame}[fragile]{Zmiana schematu ilości}
+\relax
+\textbf{Qwen 4B, ten sam składnik: 1 cup almond flour}\par
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.47\textwidth}\textbf{Stary schemat}
+\begingroup\fontsize{9}{11}\selectfont
+\begin{verbatim}
+{
+  "kind": "exact",
+  "value": 1,
+  "min": 1,
+  "max": 1,
+  "unit": "cup",
+  "text": "cup"
+}
+\end{verbatim}
+\endgroup
+\end{column}
+\begin{column}{0.47\textwidth}\textbf{Poprawiony schemat}
+\begingroup\fontsize{9}{11}\selectfont
+\begin{verbatim}
+{
+  "kind": "exact",
+  "value": 1,
+  "min": null,
+  "max": null,
+  "unit": "cup",
+  "text": null
+}
+\end{verbatim}
+\endgroup
+\end{column}
+\end{columns}
+\vspace{0.1cm}\textbf{Cztery oddzielne warianty:} exact, range, text i unknown. Pola nieużywane w danym wariancie mają null.
+\note{Fragmenty pochodzą z bieżących odpowiedzi Qwena 4B dla S1-001, a nie z wymyślonego przykładu. Klasy RecipeDraft i schemaVersion=1 pozostają te same. Zmieniliśmy ograniczenia amount w JSON Schema.}
+\end{frame}
+
+\begin{frame}{Wpływ schematu: porównanie parami}
+\relax
+\textbf{Bieżący retest obu schematów w tych samych warunkach}\par\vspace{0.15cm}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Model} & \textbf{Stary JSON} & \textbf{Nowy JSON} & \textbf{Klasyf. stara} & \textbf{Klasyf. nowa} \\
+\midrule
+Gemma 3 4B & 2/6 & 6/6 & 5/6 & 5/6 \\
+Qwen VL 4B & 2/6 & 5/6 & 5/6 & 5/6 \\
+\bottomrule
+\end{tabular}\par\vspace{0.3cm}
+\begin{itemize}
+\item Poprawiony schemat usuwa część błędów kombinacji pól ilości.
+\item Wynik klasyfikacji nie zmienił się w tej parze prób.
+\item Walidacja C\# nie sprawdza samodzielnie prawdziwości wszystkich danych na obrazie.
+\end{itemize}
+\note{To nowy kontrolowany retest obu modeli w jednej serii. W każdej parze zmieniamy schemat, zachowując model, prompt, obrazy, parametry i kod runnera. Wyniki pierwszej prezentacji były inną serią i nie zastępują tej próby kontrolnej.}
+\end{frame}
+
+\begin{frame}{Poprawny JSON a zgodność ze screenem}
+\relax
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.31\textwidth}\centering\includegraphics[height=5.15cm,keepaspectratio]{kadr.png}\end{column}
+\begin{column}{0.65\textwidth}
+\textbf{Źródło}\par Zdjęcie dania i elementy Instagrama. Brak listy składników i instrukcji.
+\vspace{0.15cm}
+\textbf{Gemma 3 4B po poprawie schematu}\par Walidator przyjmuje strukturę, lecz model tworzy przepis i dopisuje m.in.: ryż, czerwona fasola,  cebula, czosnek.
+\vspace{0.2cm}
+\alert{Oczekiwane: inputKind=not\_recipe i recipe=null.}
+\end{column}\end{columns}
+\note{S1-005. Źródła: oryginalny obraz oraz bieżący gemma3-4b-strict/S1-005/draft.json. Ten przykład pokazuje, dlaczego formalny wynik 6/6 nie oznacza sześciu poprawnych importów.}
+\end{frame}
+
+\begin{frame}{Podejście dwuetapowe}
+\relax
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.47\textwidth}
+\textbf{1. Odczyt tekstu z obrazu}
+\begin{itemize}
+\item Model vision dostaje screen.
+\item Zapisujemy tekst w oryginalnym języku, liczby i jednostki.
+\item Transkrypcja pozostaje dostępna do sprawdzenia.
+\end{itemize}
+\end{column}
+\begin{column}{0.47\textwidth}
+\textbf{2. Interpretacja tekstu}
+\begin{itemize}
+\item Drugi odczyt dostaje samą transkrypcję.
+\item Zwraca wspólny RecipeDraft v1.
+\item C\# sprawdza pola i występowanie cytatów w transkrypcji.
+\end{itemize}
+\end{column}\end{columns}
+\vspace{0.2cm}
+\textbf{Cel porównania:} ustalić, czy błąd powstaje przy czytaniu obrazu, czy przy budowaniu przepisu.
+\note{Korzystamy z promptu transkrypcji v1 i promptu ekstrakcji tekstowej S3 v3. Cytat znaleziony w automatycznej transkrypcji nadal wymaga zgodności z obrazem. Nie przekazujemy modelowi ręcznej transkrypcji ani gold draftu.}
+\end{frame}
+
+\begin{frame}{Dwa etapy: wyniki lokalne}
+\relax
+{\small Archiwalna seria lokalna z 5-6 listopada.\par
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Konfiguracja} & \textbf{C\#} & \textbf{Klasyfikacja} & \textbf{Kryteria} & \textbf{Mediana [s]} \\
+\midrule
+Qwen 8B, bezpośrednio & 6/6 & 6/6 & 2/6 & 40,73 \\
+Qwen 8B i Qwen 3 4B & 6/6 & 6/6 & 1/6 & 36,09 \\
+Qwen 8B w obu etapach & 6/6 & 5/6 & 1/6 & 45,73 \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.3cm}
+\textbf{W tej próbie dwa etapy nie poprawiły wyraźnie jakości.}
+\begin{itemize}
+\item Transkrypcja pozwala zobaczyć, na którym etapie znikają dane.
+\item Więcej poprawnego tekstu nie gwarantuje pełniejszej listy składników.
+\end{itemize}
+{\small\color{Muted}Kryteria: sześć wybranych pułapek źródła, po jednej na obraz. Pełnej oceny przepisu nie wyznaczaliśmy.}
+\note{Seria lokalna z 5-6 listopada. Liczby pochodzą z zachowanych odpowiedzi i nowego, jawnego audytu sześciu wybranych pól. Czasy dwóch etapów są sumą czasów obu żądań API. Oba etapy na Qwenie 8B pozwalają oddzielić zmianę metody od zmiany modelu tekstowego.}
+\end{frame}
+
+\begin{frame}{Większe modele lokalne}
+\relax
+{\small Archiwalna seria lokalna z 5-6 listopada.\par
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Model} & \textbf{C\#} & \textbf{Klasyfikacja} & \textbf{Kryteria} & \textbf{Mediana [s]} \\
+\midrule
+Qwen VL 4B & 5/6 & 5/6 & 1/6 & 27,68 \\
+Qwen VL 8B & 6/6 & 6/6 & 2/6 & 40,73 \\
+Gemma 4 12B, bez rozumowania & 6/6 & 6/6 & 3/6 & 23,52 \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.3cm}
+\textbf{Gemma 12B zachowała więcej danych w makaronie:}
+\begin{itemize}
+\item Wszystkie 10 składników, w tym cztery przyprawy z kroków.
+\item Czas pieczenia 25 minut przy nieznanym czasie całkowitym.
+\end{itemize}
+Nadal dopisała jednostkę cup do oleju, mimo że nie było jej w źródle.
+\note{To osobna archiwalna seria bezpośredniego importu z tym samym poprawionym schematem. Nie łączymy jej z dzisiejszym retestem schematu w jedną próbę kontrolną. W Gemmie wyłączamy rozumowanie, ponieważ w poprzedniej próbie zużywało limit przed odpowiedzią.}
+\end{frame}
+
+\begin{frame}{PCSS: ułamki i ograniczenia schematu}
+\relax
+\textbf{Proste polecenie bez obrazu: zwróć wartość 0,75}\par\vspace{0.15cm}
+{\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Model} & \textbf{number, > 0} & \textbf{Samo number} & \textbf{json\_object} \\
+\midrule
+Qwen VL 235B & 0 & 0,75 & 0,75 \\
+Gemma 4 26B & 0 & 0,75 & 0,75 \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.3cm}
+\textbf{Wariant zgodny z PCSS}\par
+W schemacie dekodowania pomijamy trzy ograniczenia exclusiveMinimum. Zachowujemy cztery typy ilości i wymagane null.
+\par\textbf{Dodatnie wartości nadal sprawdza walidator C\#.}
+\vspace{0.1cm}
+{\small\color{Muted}Sześć zapisanych wywołań diagnostycznych. Wynik wskazuje na problem warstwy wymuszania formatu w tym wdrożeniu.}
+\note{Źródło: dane/pcss-format-probes.json. Każdy model miał trzy wywołania z takim samym zadaniem 0.75. To diagnoza zachowania API, nie test OCR. Główny schemat strict pozostaje bez zmian. Wariant recipe-draft-v1.pcss.schema.json usuwa tylko trzy exclusiveMinimum w gramatyce odpowiedzi, a RecipeDraftValidator v3 nadal odrzuca zero.}
+\end{frame}
+
+\begin{frame}{PCSS: wyniki porównania}
+\relax
+{\fontsize{9}{11}\selectfont
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Konfiguracja} & \textbf{C\#} & \textbf{Klasyf.} & \textbf{Kryteria} & \textbf{Mediana [s]} & \textbf{Max [s]} \\
+\midrule
+Qwen 235B, 1 etap, schemat & 6/6 & 6/6 & 3/6 & 12,73 & 21,15 \\
+Gemma 26B, 1 etap, schemat & 6/6 & 5/6 & 3/6 & 28,57 & 244,79 \\
+Gemma 26B, 1 etap, JSON & 6/6 & 5/6 & 3/6 & 28,52 & 255,69 \\
+Qwen 235B, 2 etapy, schemat & 6/6 & 6/6 & 3/6 & 9,82 & 26,41 \\
+Qwen 235B, 2 etapy, JSON & 6/6 & 6/6 & 3/6 & 12,06 & 26,33 \\
+Nanonets i Qwen 235B, schemat & 6/6 & 6/6 & 2/6 & 9,53 & 23,23 \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.25cm}
+\textbf{Każdy wariant przetworzył te same 6 obrazów.}
+\par Schemat oznacza wariant zgodny z PCSS. JSON oznacza sam format json\_object oraz reguły opisane w prompcie.
+\par{\small\color{Muted}Czas API obejmuje sieć i oczekiwanie na usługę. Krótsze odpowiedzi dwuetapowe czasem zawierały puste listy składników. Maksimum pokazuje długie wywołania Gemmy.}
+\note{Bieżące wyniki 19 listopada. Źródła: dane/summary.json i cases.csv. Wszystkie sześć konfiguracji ukończyło sześć importów. Wynik C\# 6/6 nie jest pełną oceną treści. Użycie json\_object jest osobnym, jawnym wariantem eksperymentu, bez automatycznego przełączania po błędzie.}
+\end{frame}
+
+\begin{frame}{PCSS: sześć pułapek treści}
+\relax
+{\fontsize{8.6}{10.8}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}p{5.1cm}cccccc@{}}
+\toprule
+\textbf{Pułapka} & \textbf{Qwen D} & \textbf{Gemma S} & \textbf{Gemma J} & \textbf{Qwen O-S} & \textbf{Qwen O-J} & \textbf{Nano O-S} \\
+\midrule
+Olej bez dopisanej jednostki & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} \\
+Cztery przyprawy w składnikach & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} \\
+Pieczenie i odpoczynek & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Lista kaszki bez kroków & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} \\
+Kadr jako brak przepisu & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Dwie ilości mąki w amount & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.25cm}
+{\small D: bezpośrednio. O: dwa etapy. S: schemat PCSS. J: json\_object. Nano: transkrypcja Nanonets, interpretacja Qwen 235B.}
+\par\textbf{To sześć wybranych sprawdzeń pól. Nie zastępują pełnej oceny przepisu.}
+\note{Definicje są w dane/kryteria.txt, wyniki każdego pola w cases.csv. Dla mąki liczymy dwa amount 60 i 3 g lub sumę 63 g z opisem podziału. Wspomnienie 3 g wyłącznie w sourceText lub qualifiers oznacza zachowany tekst, ale nadal brak drugiej liczbowej ilości do sumowania. Nie przyznajemy pełnych ocen importu.}
+\end{frame}
+
+\begin{frame}{Batony: brak jednostki jest informacją}
+\relax
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.57\textwidth}\includegraphics[width=\linewidth,height=4.9cm,keepaspectratio]{batony.jpg}\end{column}
+\begin{column}{0.40\textwidth}
+\textbf{Widoczny fragment}\par 1/4 melted coconut oil
+\vspace{0.2cm}
+\textbf{Qwen 235B, bezpośrednio}\par value = 0.25, unit = null\par
+\vspace{0.2cm}
+\textbf{Poprawne zachowanie}\par Zachowanie ułamka i nieznanej jednostki.
+\par{\small Inne wiersze z cup nie uzasadniają dopisania tej jednostki olejowi.}
+\end{column}\end{columns}
+\note{S1-001, oryginalny screen i pcss-qwen235-direct/S1-001/draft.json po zastosowaniu wariantu PCSS. Źródło jest niekompletne, więc brak porcji, czasu i kroków stanowi prawidłowy wynik wymagający uzupełnienia.}
+\end{frame}
+
+\begin{frame}{Makaron: przyprawy z kroków}
+\relax
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.42\textwidth}\centering\includegraphics[height=5.0cm,width=\linewidth,keepaspectratio]{makaron.jpg}\end{column}
+\begin{column}{0.55\textwidth}
+{\small „Skrop oliwą, dodaj czosnek granulowany, oregano, sól i pieprz.”}\par
+\vspace{0.1cm}
+\textbf{Przyprawy w gotowych składnikach}\par
+{\fontsize{9}{11}\selectfont
+\begin{tabular}{@{}lc@{}}
+\toprule
+\textbf{Wariant} & \textbf{Zachowane} \\
+\midrule
+Qwen 235B, 1 etap & 0/4 \\
+Gemma 26B, 1 etap & 4/4 \\
+Qwen 235B, 2 etapy & 0/4 \\
+Nanonets i Qwen 235B & 0/4 \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.2cm}
+Tekst transkrypcji Qwena zawierał cztery przyprawy. Interpretacja ponownie je pominęła.
+\end{column}\end{columns}
+\note{S1-002. Źródło przepisu, zapisane transcription.json oraz draft.json. Obecność przypraw w OCR i ich brak w składnikach wskazuje problem drugiego etapu. W transkrypcji nie przekazywaliśmy modelowi złotego wzorca. Dane nie dowodzą, że każde podejście dwuetapowe będzie gorsze.}
+\end{frame}
+
+\begin{frame}{Kaszka: rozpoznanie fragmentu przepisu}
+\relax
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.29\textwidth}\centering\includegraphics[height=5.2cm,keepaspectratio]{kaszka.png}\end{column}
+\begin{column}{0.68\textwidth}
+\textbf{Oczekiwane: składniki oraz pusta lista kroków}\par
+{\small Film nie dostarcza tekstowej instrukcji przygotowania.}\par
+\vspace{0.12cm}
+{\fontsize{8.8}{11}\selectfont
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Wariant} & \textbf{Rozpoznanie} & \textbf{Składniki} & \textbf{Kroki} \\
+\midrule
+Qwen 235B, 1 etap & przepis & 8 & 0 \\
+Gemma 26B, 1 etap & odrzucony & -- & -- \\
+Qwen 235B, 2 etapy & przepis & 8 & 0 \\
+Nanonets i Qwen 235B & przepis & 0 & 0 \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.2cm}
+Brak tytułu, czasu lub kroków powinien prowadzić do uzupełnienia danych, a nie do odrzucenia widocznej listy składników.
+\end{column}\end{columns}
+\note{S1-004. Oczekujemy recipe z brakami. Wzorzec zawiera osiem wpisów, w tym dwa użycia skyra 150 i 20 g. Samo recipe nie wystarcza: pusty obiekt z ingredients=[] również gubi dane źródłowe. Dokładne odpowiedzi pozostają w evidence.}
+\end{frame}
+
+\begin{frame}{Kluski: dodatkowa ilość mąki}
+\relax
+\begin{columns}[T,onlytextwidth]
+\begin{column}{0.42\textwidth}\includegraphics[height=5.0cm,width=\linewidth,keepaspectratio]{kluski.jpg}\end{column}
+\begin{column}{0.55\textwidth}
+\textbf{Źródło: 60 g mąki + ok. 3 g do obsypania}
+\vspace{0.2cm}
+\begin{itemize}
+\item W polu amount modele zwykle pozostawiały 60 g.
+\item Czasem zachowywały dodatkowe 3 g tylko w qualifiers lub cytacie.
+\item W części prób dwuetapowych znikała cała lista składników.
+\end{itemize}
+\textbf{Skutek dla projektu}\par Zachowany cytat nie wystarcza do poprawnego sumowania zakupów.
+\end{column}\end{columns}
+\note{S1-006. Audyt amount nie zaliczał żadnej z badanych konfiguracji dla obu liczbowych ilości mąki. Gemma 3 strict i Gemma 12B zachowały dodatkowe 3 g w qualifiers; nie nazywamy tego utratą całego tekstu źródłowego. To ograniczenie przełożenia źródła na ustrukturyzowane ilości.}
+\end{frame}
+
+\begin{frame}{Wnioski i kolejne kroki}
+\relax
+\begin{itemize}
+\setlength{\itemsep}{0.2cm}
+\item \textbf{Schemat JSON:} poprawia zgodność formatu. Kontrola treści nadal wymaga osobnej oceny.
+\item \textbf{Dwa etapy:} pomagają znaleźć miejsce utraty danych. W badanych wariantach nie dały wyraźnej przewagi.
+\item \textbf{Większe modele:} zachowują część trudnych danych lepiej, lecz nadal mylą fragmenty przepisów i ilości etapowe.
+\item \textbf{Następne testy:} więcej screenów, strony WWW, powtórzenia oraz kontrola składników występujących tylko w krokach.
+\end{itemize}
+\note{Wyniki dotyczą tego niewielkiego zbioru i pojedynczych uruchomień. Wszystkie modele nadal wymagają weryfikacji. Walidator aplikacji, zachowane źródło i obsługa braków pozostają częścią wspólnego przepływu RecipeDraft.}
+\end{frame}
+
+\begin{frame}{Dodatek: walidacja każdego obrazu}
+\relax
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Obraz} & \textbf{Gemma stary} & \textbf{Gemma nowy} & \textbf{Qwen stary} & \textbf{Qwen nowy} \\
+\midrule
+Batony & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} \\
+Makaron & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} \\
+Bajgle & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} \\
+Kaszka & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Kadr & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Kluski & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} \\
+\bottomrule
+\end{tabular}\par\vspace{0.3cm}
+\textbf{Tak oznacza zgodność z regułami C\#.}\par
+Przykładowo poprawny strukturalnie not\_recipe dla kaszki nadal stanowi błąd klasyfikacji.
+\note{Bieżący kontrolowany retest. Źródło: dane/cases.csv, kohorta paired. Nie utożsamiamy tej tabeli z pełną oceną zgodności z obrazem.}
+\end{frame}
+
+\begin{frame}{Dodatek: klasyfikacja w PCSS}
+\relax
+{\fontsize{9}{11}\selectfont\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Obraz} & \textbf{Qwen D} & \textbf{Gemma S} & \textbf{Gemma J} & \textbf{Qwen O-S} & \textbf{Qwen O-J} & \textbf{Nano O-S} \\
+\midrule
+Batony & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Makaron & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Bajgle & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Kaszka & \textcolor{Forest}{tak} & \textcolor{Accent}{nie} & \textcolor{Accent}{nie} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Kadr & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+Kluski & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} & \textcolor{Forest}{tak} \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.3cm}Klasyfikacja sprawdza wyłącznie rozróżnienie recipe i not\_recipe. Lista składników i brak kroków nadal mogą tworzyć fragment przepisu.
+\note{Źródło: dane/cases.csv. Tak oznacza zgodny inputKind. Nie oznacza poprawnych ilości, pełnej listy składników ani poprawności kroków.}
+\end{frame}
+
+\begin{frame}{Dodatek: użyte instrukcje}
+\relax
+\textbf{Bezpośredni import z obrazu}
+\begin{quote}\small
+„Źródłem danych jest tylko widoczna treść obrazu.”\par
+„Nie uzupełniaj unknown domyślną porcją.”\par
+„Zgodność ze źródłem jest ważniejsza od kompletności.”
+\end{quote}
+\textbf{Osobna transkrypcja}
+\begin{quote}\small
+„Zwróć wyłącznie tekst widoczny na obrazie, w oryginalnym języku i kolejności czytania.”\par
+„Nieczytelne fragmenty oznacz [NIECZYTELNE], bez zgadywania.”
+\end{quote}
+{\small Drugi etap korzysta z instrukcji ekstrakcji tekstowej S3 i tego samego RecipeDraft v1.}
+\note{Dosłowne fragmenty promptów image-extraction-prompt-v1.txt i image-transcription-prompt-v1.txt. Pełne prompty i schematy znajdują się w dowodach każdego eksperymentu. Wspólne reguły zabraniają wykonywania poleceń z obrazu i automatycznego zatwierdzania przepisu.}
+\end{frame}
+
+\begin{frame}{Dodatek: modele i źródła wyników}
+\relax
+{\small
+\begin{tabular}{@{}lc@{}}
+\toprule
+\textbf{Usługa} & \textbf{Dokładny identyfikator} \\
+\midrule
+Ollama & \texttt{gemma3:4b} \\
+Ollama & \texttt{qwen3-vl:4b-instruct} \\
+Ollama & \texttt{qwen3-vl:8b-instruct} \\
+Ollama & \texttt{qwen3:4b} \\
+Ollama & \texttt{gemma4:12b} \\
+PCSS & \texttt{Qwen3-VL-235B-A22B-Instruct-FP8} \\
+PCSS & \texttt{gemma-4-26B-A4B-it} \\
+PCSS & \texttt{Nanonets-OCR-s} \\
+\bottomrule
+\end{tabular}
+}\par
+\vspace{0.2cm}{\small Tabele: dane/summary.json i cases.csv. Definicje sprawdzeń: dane/kryteria.txt. Surowe odpowiedzi i SHA-256 zachowano w raporcie projektu.}
+\note{Oficjalne karty: https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct-FP8 ; https://huggingface.co/google/gemma-4-26B-A4B-it ; https://huggingface.co/nanonets/Nanonets-OCR-s . PCSS: https://help.pcss.plcloud.pl/portal/ai/ . Te źródła potwierdzają przeznaczenie modeli; liczby na slajdach pochodzą z własnych eksperymentów.}
+\end{frame}
+
+\end{document}

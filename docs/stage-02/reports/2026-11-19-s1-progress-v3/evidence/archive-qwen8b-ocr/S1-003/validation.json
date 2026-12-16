@@ -1,0 +1,19 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "title: podaj tytu\u0142.",
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i1].name: podaj nazw\u0119 sk\u0142adnika.",
+    "ingredients[i2].name: podaj nazw\u0119 sk\u0142adnika.",
+    "ingredients[i3].name: podaj nazw\u0119 sk\u0142adnika.",
+    "ingredients[i4].name: podaj nazw\u0119 sk\u0142adnika.",
+    "ingredients[i5].name: podaj nazw\u0119 sk\u0142adnika.",
+    "ingredients[i6].name: podaj nazw\u0119 sk\u0142adnika.",
+    "ingredients[i7].name: podaj nazw\u0119 sk\u0142adnika."
+  ],
+  "reviewIssues": [
+    "ingredients[i5].amount.unit: jednostka jajko nie jest jeszcze obs\u0142ugiwana."
+  ]
+}

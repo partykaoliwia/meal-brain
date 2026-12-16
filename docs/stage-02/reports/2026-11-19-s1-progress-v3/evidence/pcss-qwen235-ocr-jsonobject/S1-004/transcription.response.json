@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-87fbb9bf749ef978",
+  "created": 1795105315,
+  "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Zapisano\n\nm.magdalenakowal i inni u\u017Cytkownicy lubi\u0105 to\nnatalia_lichwala Sk\u0142adniki \uD83D\uDC47\n50g kaszki manny\n150g mleka\n100g wody\n150g skyra\nS\u0142odzid\u0142o\nMaliny\n20g bia\u0142ej czekolady \u002B 20g skyra\nWykonanie na filmie \u2764\uFE0F\nSmacznego\uD83E\uDD70",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 3289,
+    "total_tokens": 3397,
+    "prompt_tokens_details": {
+      "cached_tokens": 3280
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 7,
+  "actualIngredients": 7,
+  "matchedIngredients": [
+    {
+      "expectedId": "i5",
+      "actualId": "i5",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i6",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i7",
+      "actualId": "i7",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i1",
+      "actualId": "i1",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i2",
+      "actualId": "i2",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i3",
+      "actualId": "i3",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i4",
+      "actualId": "i4",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [],
+  "unmatchedActual": [],
+  "fields": {
+    "title": true,
+    "servings": false,
+    "times.total": true,
+    "times.preparation": false,
+    "times.cooking": true,
+    "times.resting": true,
+    "stepCount": true,
+    "conflictCount": true
+  },
+  "quotesInReference": 7,
+  "quotesChecked": 12,
+  "manualReviewRequired": true,
+  "passed": null
+}

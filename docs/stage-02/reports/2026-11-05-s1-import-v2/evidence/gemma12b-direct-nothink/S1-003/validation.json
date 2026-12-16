@@ -1,0 +1,14 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "title: podaj tytu\u0142.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i5].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i6].amount: podaj ilo\u015B\u0107 (oliwa do posmarowania papieru i delikatnego spryskania bajgli).",
+    "ingredients[i7].amount: podaj ilo\u015B\u0107 (ulubiona posypka)."
+  ],
+  "reviewIssues": [
+    "ingredients[i3].amount.unit: jednostka \u0142y\u017Ceczk\u0119 nie jest jeszcze obs\u0142ugiwana."
+  ]
+}

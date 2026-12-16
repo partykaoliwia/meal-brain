@@ -1,0 +1,1 @@
+ollama: HTTP 500. Sprawdź uprawnienia, model i responseFormat. Format nie jest zmieniany automatycznie.

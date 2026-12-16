@@ -1,0 +1,13 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "times.total: podaj czas ca\u0142kowity."
+  ],
+  "reviewIssues": [
+    "ingredients[i7].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (czosnek granulowany).",
+    "ingredients[i8].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (oregano).",
+    "ingredients[i9].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (s\u00F3l).",
+    "ingredients[i10].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (pieprz)."
+  ]
+}

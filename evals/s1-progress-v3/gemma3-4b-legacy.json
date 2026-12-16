@@ -1,0 +1,14 @@
+{
+  "provider": "ollama",
+  "endpoint": "http://localhost:11434/",
+  "visionModel": "gemma3:4b",
+  "textModel": "gemma3:4b",
+  "pipeline": "direct",
+  "options": {
+    "temperature": 0,
+    "numCtx": 16384,
+    "numPredict": 4096
+  },
+  "responseFormat": "json_schema",
+  "schemaVariant": "legacy"
+}

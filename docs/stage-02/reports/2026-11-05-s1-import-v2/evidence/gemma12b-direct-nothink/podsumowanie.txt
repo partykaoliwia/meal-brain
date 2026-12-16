@@ -1,0 +1,38 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: needs_clarification; czas 20203 ms
+Klasyfikacja: zgodna; dopasowane składniki 8/8; zgodne ilości 6/8.
+Różne ilości (id wzorca → id odpowiedzi): i8 → i8, i6 → i6
+Cytaty znalezione w ręcznej transkrypcji: 7/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-002: needs_clarification; czas 27633 ms
+Klasyfikacja: zgodna; dopasowane składniki 10/10; zgodne ilości 10/10.
+Cytaty znalezione w ręcznej transkrypcji: 15/15. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-003: needs_clarification; czas 31102 ms
+Klasyfikacja: zgodna; dopasowane składniki 6/7; zgodne ilości 5/6.
+Bez dopasowania ze wzorca: i3: proszek do pieczenia
+Bez dopasowania z odpowiedzi: i3: proszku do pieczenia
+Różne ilości (id wzorca → id odpowiedzi): i5 → i5
+Różne pola: servings
+Cytaty znalezione w ręcznej transkrypcji: 6/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-004: needs_clarification; czas 21990 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/8; zgodne ilości 7/7.
+Bez dopasowania ze wzorca: i8: skyr
+Bez dopasowania z odpowiedzi: i8: skyra
+Różne pola: stepCount
+Cytaty znalezione w ręcznej transkrypcji: 9/9. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: not_recipe; czas 12124 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: needs_clarification; czas 25046 ms
+Klasyfikacja: zgodna; dopasowane składniki 8/11; zgodne ilości 6/8.
+Bez dopasowania ze wzorca: i3: mąka, i4: mąka, i5: woda
+Bez dopasowania z odpowiedzi: i3: mąki
+Różne ilości (id wzorca → id odpowiedzi): i2 → i2, i10 → i8
+Różne pola: times.cooking
+Cytaty znalezione w ręcznej transkrypcji: 11/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.

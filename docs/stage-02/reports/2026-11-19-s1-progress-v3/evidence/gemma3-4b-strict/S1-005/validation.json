@@ -1,0 +1,15 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "title: podaj tytu\u0142.",
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i3].amount: podaj ilo\u015B\u0107 ( cebula).",
+    "ingredients[i4].amount: podaj ilo\u015B\u0107 (czosnek).",
+    "ingredients[i5].amount: podaj ilo\u015B\u0107 (oliwa z oliwek).",
+    "ingredients[i6].amount: podaj ilo\u015B\u0107 (sok z cytryny).",
+    "ingredients[i7].amount: podaj ilo\u015B\u0107 (\u015Bwie\u017Cy koperek)."
+  ],
+  "reviewIssues": []
+}

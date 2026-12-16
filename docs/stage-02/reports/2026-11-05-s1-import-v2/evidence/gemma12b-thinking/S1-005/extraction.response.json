@@ -1,0 +1,18 @@
+{
+  "model": "gemma4:12b",
+  "created_at": "2026-11-06T21:01:08.2457114Z",
+  "message": {
+    "role": "assistant",
+    "content": "{\n  \u0022schemaVersion\u0022: 1,\n  \u0022inputKind\u0022: \u0022not_recipe\u0022,\n  \u0022rejectionReason\u0022: \u0022Obraz zawiera jedynie zdj\u0119cie dania bez listy sk\u0142adnik\u00F3w i instrukcji przygotowania.\u0022,\n  \u0022recipe\u0022: null\n}",
+    "thinking": "The user wants me to extract a recipe from the provided image and format it as a JSON object following a specific schema (\u0060RecipeDraft v1\u0060).\n\n1.  **Analyze the image:**\n    *   The image is a screenshot of a social media post (likely Instagram or TikTok).\n    *   It shows a dish: a bowl containing what looks like sweet potatoes, quinoa, and kidney beans.\n    *   There is text on the image: \u0022tw\u00F3j poziom \u017Celaza,\u0022 (your iron level).\n    *   There is a username: \u0022dietetykpowszechny\u0022.\n    *   There are no ingredients listed in text.\n    *   There are no preparation steps listed in text.\n    *   There is no title for a recipe, just a caption/overlay.\n    *   There are no quantities or instructions.\n\n2.  **Evaluate against instructions:**\n    *   \u0022Je\u017Celi obraz nie zawiera przepisu, np. zdj\u0119cie dania, reklama lub zapowied\u017A bez sk\u0142adnik\u00F3w i instrukcji: inputKind=not_recipe, recipe=null, rejectionReason z kr\u00F3tkim powodem po polsku.\u0022\n    *   The image is just a photo of a dish with a text overlay. It does not contain a recipe (no ingredients, no steps).\n\n3.  **Formulate the JSON:**\n    *   \u0060schemaVersion\u0060: 1\n    *   \u0060inputKind\u0060: \u0022not_recipe\u0022\n    *   \u0060rejectionReason\u0060: \u0022Obraz zawiera jedynie zdj\u0119cie dania bez listy sk\u0142adnik\u00F3w i instrukcji przygotowania.\u0022\n    *   \u0060recipe\u0060: null\n\n4.  **Final check:**\n    *   Does it follow the schema? Yes.\n    *   Is it compact JSON? Yes.\n    *   No Markdown, questions, comments? Yes.\n    *   Is the reason in Polish? Yes.\n    *   Is \u0060recipe\u0060 null? Yes."
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 19009118100,
+  "load_duration": 9137275100,
+  "prompt_eval_count": 4778,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 3437919000,
+  "eval_count": 469,
+  "eval_duration": 5855025000
+}

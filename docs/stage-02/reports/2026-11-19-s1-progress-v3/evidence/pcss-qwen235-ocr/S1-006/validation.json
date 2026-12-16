@@ -1,0 +1,10 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients: brak sk\u0142adnik\u00F3w.",
+    "steps: brak krok\u00F3w przygotowania."
+  ],
+  "reviewIssues": []
+}

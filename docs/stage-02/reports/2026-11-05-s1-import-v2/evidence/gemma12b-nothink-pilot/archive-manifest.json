@@ -1,0 +1,64 @@
+{
+  "sourceRun": "20261106-211002-s1-v2-084896c7d3a840e2b2473fe49da1219d",
+  "sourceImagesInRepository": [
+    {
+      "path": "PILOT-001/source.jpg",
+      "repositoryPath": "evals/s1-images-v1/images/IMG_5280.JPEG",
+      "sha256": "AA76113E6B9171FB1487E4827EC2BC4EAEEDDA0AFB4C41E859E1DDB832CD7453"
+    }
+  ],
+  "files": [
+    {
+      "path": "direct-prompt.txt",
+      "sha256": "BB05676B8F76B5D2D9AEE6B336BFA53B6711AFA9CEEBA24C2E703B9D6E3FF639"
+    },
+    {
+      "path": "extraction-prompt.txt",
+      "sha256": "892E81DA9DBA96977D2A8EC7D960ADAEAA35FC1F74AA1C6EA0E709616464089C"
+    },
+    {
+      "path": "metadata.json",
+      "sha256": "2093604271D73BED95DDF6A08093E7E9735DDCA6DD465B4BF2EF7150417C2DD6"
+    },
+    {
+      "path": "PILOT-001/draft.json",
+      "sha256": "6E17C777E18A8B8D20B7B71EA19BC443362AFED32BA37EF4E45256097BA7A014"
+    },
+    {
+      "path": "PILOT-001/extraction.request.json",
+      "sha256": "6470AB0E2C5E3472710B4D32EAC015F9E4CFC23F8BA169B07563CD92197FA26A"
+    },
+    {
+      "path": "PILOT-001/extraction.response.json",
+      "sha256": "E7ED20D0BFDB3616E519E0BFF3D3683F5DE391BFC034EB7B1BFB9558A39EF4D2"
+    },
+    {
+      "path": "PILOT-001/source.json",
+      "sha256": "A64F6E5AB0968BC614121CAB20C480B254A38480709745B7378CE925E8ECF963"
+    },
+    {
+      "path": "PILOT-001/validation.json",
+      "sha256": "ED0C31CB735F041622DCCE77CB59BEE876B4FA9D9915E1140E29A2ECDFCAA0FD"
+    },
+    {
+      "path": "podsumowanie.txt",
+      "sha256": "36AC32436E2F2748C5B5A1D007275A701A9F436F0DC87D544216F90FF23DF9A5"
+    },
+    {
+      "path": "schema.json",
+      "sha256": "65D07AF24D47AC4A9905D24E206DBAC219E74E7F9FE1A17DA28675B2B7C80A30"
+    },
+    {
+      "path": "settings.json",
+      "sha256": "2CA5F5EC98F5695852F446A6F23500EC5B1113A5A0CA84E6D7E4881E02E31638"
+    },
+    {
+      "path": "summary.json",
+      "sha256": "E6F56097584A02EF8DD283011A0633735A54E8F4A6B62FD77A1D74130BAE0195"
+    },
+    {
+      "path": "transcription-prompt.txt",
+      "sha256": "7110F9646E165C57C3F0242F61BAE6503C5D274DD0C6E717D512B5E2241C2FC1"
+    }
+  ]
+}

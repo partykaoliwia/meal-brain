@@ -1,0 +1,236 @@
+[
+  {
+    "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+    "variant": "schema_exclusive_minimum",
+    "http": 200,
+    "elapsedMs": 428,
+    "prompt": "Return a JSON object with a single key value and numeric value 0.75. Expected answer: {\"value\":0.75}",
+    "response": {
+      "id": "chatcmpl-ab36035022347f54",
+      "created": 1795104104,
+      "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+      "object": "chat.completion",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "{\"value\":0}",
+            "role": "assistant",
+            "provider_specific_fields": {
+              "reasoning": null,
+              "refusal": null
+            }
+          },
+          "provider_specific_fields": {
+            "token_ids": null,
+            "stop_reason": null
+          }
+        }
+      ],
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 53,
+        "total_tokens": 59
+      }
+    }
+  },
+  {
+    "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+    "variant": "schema_number",
+    "http": 200,
+    "elapsedMs": 189,
+    "prompt": "Return a JSON object with a single key value and numeric value 0.75. Expected answer: {\"value\":0.75}",
+    "response": {
+      "id": "chatcmpl-a29d130f49971411",
+      "created": 1795104104,
+      "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+      "object": "chat.completion",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "{\"value\":0.75}",
+            "role": "assistant",
+            "provider_specific_fields": {
+              "reasoning": null,
+              "refusal": null
+            }
+          },
+          "provider_specific_fields": {
+            "token_ids": null,
+            "stop_reason": null
+          }
+        }
+      ],
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 53,
+        "total_tokens": 62,
+        "prompt_tokens_details": {
+          "cached_tokens": 48
+        }
+      }
+    }
+  },
+  {
+    "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+    "variant": "json_object",
+    "http": 200,
+    "elapsedMs": 207,
+    "prompt": "Return a JSON object with a single key value and numeric value 0.75. Expected answer: {\"value\":0.75}",
+    "response": {
+      "id": "chatcmpl-b179aeedbc87389e",
+      "created": 1795104104,
+      "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+      "object": "chat.completion",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "{\"value\":0.75}",
+            "role": "assistant",
+            "provider_specific_fields": {
+              "reasoning": null,
+              "refusal": null
+            }
+          },
+          "provider_specific_fields": {
+            "token_ids": null,
+            "stop_reason": null
+          }
+        }
+      ],
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 53,
+        "total_tokens": 62,
+        "prompt_tokens_details": {
+          "cached_tokens": 48
+        }
+      }
+    }
+  },
+  {
+    "model": "gemma-4-26B-A4B-it",
+    "variant": "schema_exclusive_minimum",
+    "http": 200,
+    "elapsedMs": 288,
+    "prompt": "Return a JSON object with a single key value and numeric value 0.75. Expected answer: {\"value\":0.75}",
+    "response": {
+      "id": "chatcmpl-b0355da027f6bfad",
+      "created": 1795104105,
+      "model": "gemma-4-26B-A4B-it",
+      "object": "chat.completion",
+      "system_fingerprint": "vllm-0.23.0-c2a9b5bd",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "{\"value\":0}",
+            "role": "assistant",
+            "provider_specific_fields": {
+              "reasoning": null,
+              "refusal": null
+            }
+          },
+          "provider_specific_fields": {
+            "token_ids": null,
+            "routed_experts": null,
+            "stop_reason": null
+          }
+        }
+      ],
+      "usage": {
+        "completion_tokens": 6,
+        "prompt_tokens": 59,
+        "total_tokens": 65
+      }
+    }
+  },
+  {
+    "model": "gemma-4-26B-A4B-it",
+    "variant": "schema_number",
+    "http": 200,
+    "elapsedMs": 338,
+    "prompt": "Return a JSON object with a single key value and numeric value 0.75. Expected answer: {\"value\":0.75}",
+    "response": {
+      "id": "chatcmpl-a6f277022ffabb1e",
+      "created": 1795104105,
+      "model": "gemma-4-26B-A4B-it",
+      "object": "chat.completion",
+      "system_fingerprint": "vllm-0.23.0-c2a9b5bd",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "{\"value\":0.75}",
+            "role": "assistant",
+            "provider_specific_fields": {
+              "reasoning": null,
+              "refusal": null
+            }
+          },
+          "provider_specific_fields": {
+            "token_ids": null,
+            "routed_experts": null,
+            "stop_reason": null
+          }
+        }
+      ],
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 59,
+        "total_tokens": 68,
+        "prompt_tokens_details": {
+          "cached_tokens": 32
+        }
+      }
+    }
+  },
+  {
+    "model": "gemma-4-26B-A4B-it",
+    "variant": "json_object",
+    "http": 200,
+    "elapsedMs": 341,
+    "prompt": "Return a JSON object with a single key value and numeric value 0.75. Expected answer: {\"value\":0.75}",
+    "response": {
+      "id": "chatcmpl-806695e143d00b4b",
+      "created": 1795104105,
+      "model": "gemma-4-26B-A4B-it",
+      "object": "chat.completion",
+      "system_fingerprint": "vllm-0.23.0-c2a9b5bd",
+      "choices": [
+        {
+          "finish_reason": "stop",
+          "index": 0,
+          "message": {
+            "content": "{\"value\":0.75}",
+            "role": "assistant",
+            "provider_specific_fields": {
+              "reasoning": null,
+              "refusal": null
+            }
+          },
+          "provider_specific_fields": {
+            "token_ids": null,
+            "routed_experts": null,
+            "stop_reason": null
+          }
+        }
+      ],
+      "usage": {
+        "completion_tokens": 9,
+        "prompt_tokens": 59,
+        "total_tokens": 68,
+        "prompt_tokens_details": {
+          "cached_tokens": 32
+        }
+      }
+    }
+  }
+]

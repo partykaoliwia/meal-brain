@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-874ea5b6f507c342",
+  "created": 1795104711,
+  "model": "Nanonets-OCR-s",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Makaron z pieczonym \u0142ososiem i serem feta \uD83D\uDD25\n\nSk\u0142adniki (2 porcje):\n- \u2714\uFE0F 200 g \u015Bwie\u017Cego \u0142ososia\n- \u2714\uFE0F 75 g sera feta\n- \u2714\uFE0F 200 g pomidork\u00F3w koktajlowych\n- \u2714\uFE0F 10 g oliwy z oliwek\n- \u2714\uFE0F 100 g szpinaku\n- \u2714\uFE0F 100 g makaronu pe\u0142noziarnistego\n\nDo naczynia \u017Caroodpornego prze\u0142\u00F3\u017C ryb\u0119, ser i pomidorki. Skrop oliw\u0105, dodaj czosnek granulowany, oregano, s\u00F3l i pieprz. Piecz w 200 stopniach przez ok. 25 minut. Zgnie\u015B\u0107 wszystkie sk\u0142adniki widelcem i wymieszaj. Dodaj szpinak, makaron i ponownie wymieszaj.\n\n1 porcja:\n560 kcal / 34,4g B / 28,7g T / 43,2g W",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 250,
+    "prompt_tokens": 1883,
+    "total_tokens": 2133,
+    "prompt_tokens_details": {
+      "cached_tokens": 320
+    }
+  }
+}

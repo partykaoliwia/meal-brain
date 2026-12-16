@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-86471b7afc6718b7",
+  "created": 1795105331,
+  "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \u0022schemaVersion\u0022: 1,\n  \u0022inputKind\u0022: \u0022not_recipe\u0022,\n  \u0022rejectionReason\u0022: \u0022Brak przepisu \u2013 tre\u015B\u0107 dotyczy obserwacji u\u017Cytkownika i interakcji spo\u0142eczno\u015Bciowych, nie zawiera sk\u0142adnik\u00F3w, krok\u00F3w ani czas\u00F3w przygotowania.\u0022,\n  \u0022recipe\u0022: null\n}",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "refusal": null,
+          "reasoning": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 3890,
+    "total_tokens": 3967,
+    "prompt_tokens_details": {
+      "cached_tokens": 3888
+    }
+  }
+}

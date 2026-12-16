@@ -1,0 +1,34 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: needs_clarification; czas 10430 ms
+Klasyfikacja: zgodna; dopasowane składniki 8/8; zgodne ilości 8/8.
+Różne pola: title
+Cytaty znalezione w ręcznej transkrypcji: 7/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-002: ready_for_review; czas 12568 ms
+Klasyfikacja: zgodna; dopasowane składniki 6/10; zgodne ilości 6/6.
+Bez dopasowania ze wzorca: i7: czosnek granulowany, i8: oregano, i9: sól, i10: pieprz
+Różne pola: times.total, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 9/9. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-003: needs_clarification; czas 21148 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/7; zgodne ilości 6/7.
+Różne ilości (id wzorca → id odpowiedzi): i5 → i5
+Różne pola: servings, times.total, times.preparation, times.resting
+Cytaty znalezione w ręcznej transkrypcji: 11/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-004: needs_clarification; czas 12894 ms
+Klasyfikacja: zgodna; dopasowane składniki 8/8; zgodne ilości 8/8.
+Cytaty znalezione w ręcznej transkrypcji: 8/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: not_recipe; czas 5305 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: needs_clarification; czas 14847 ms
+Klasyfikacja: zgodna; dopasowane składniki 9/11; zgodne ilości 6/9.
+Bez dopasowania ze wzorca: i4: mąka, i5: woda
+Różne ilości (id wzorca → id odpowiedzi): i2 → i2, i9 → i7, i10 → i8
+Różne pola: title, servings
+Cytaty znalezione w ręcznej transkrypcji: 10/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.

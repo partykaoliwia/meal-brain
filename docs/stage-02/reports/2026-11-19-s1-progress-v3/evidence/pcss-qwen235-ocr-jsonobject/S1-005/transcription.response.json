@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-bd7e9e4620e41ccd",
+  "created": 1795105330,
+  "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "16:39\nZapisano\ndietetykpowszechny\nBrian Withycombe \u00B7 Butterfiel...\nObserwuje\ntw\u00F3j poziom \u017Celaza,\n13,9 tys.  106  64  7375\njulasw i inni u\u017Cytkownicy lubi\u0105 to",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 3289,
+    "total_tokens": 3365,
+    "prompt_tokens_details": {
+      "cached_tokens": 3280
+    }
+  }
+}

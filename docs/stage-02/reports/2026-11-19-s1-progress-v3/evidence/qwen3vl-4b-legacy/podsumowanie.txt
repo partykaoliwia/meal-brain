@@ -1,0 +1,19 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: invalid_output; czas 16680 ms
+
+S1-002: invalid_output; czas 16642 ms
+
+S1-003: invalid_output; czas 27771 ms
+
+S1-004: not_recipe; czas 7622 ms
+Klasyfikacja: różna; dopasowane składniki 0/8; zgodne ilości 0/0.
+Bez dopasowania ze wzorca: i1: kaszka manna, i2: mleko, i3: woda, i4: skyr, i5: słodzidło, i6: maliny, i7: biała czekolada, i8: skyr
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: not_recipe; czas 8104 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: invalid_output; czas 18048 ms

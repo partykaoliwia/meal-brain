@@ -1,0 +1,34 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 11,
+  "actualIngredients": 0,
+  "matchedIngredients": [],
+  "unmatchedExpected": [
+    "i1: twar\u00F3g chudy",
+    "i2: jajko",
+    "i3: m\u0105ka",
+    "i4: m\u0105ka",
+    "i5: woda",
+    "i6: bu\u0142ka tarta",
+    "i7: mas\u0142o",
+    "i8: cukier",
+    "i9: cynamon",
+    "i10: skyr",
+    "i11: bor\u00F3wki"
+  ],
+  "unmatchedActual": [],
+  "fields": {
+    "title": false,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": false,
+    "times.resting": true,
+    "stepCount": false,
+    "conflictCount": true
+  },
+  "quotesInReference": 0,
+  "quotesChecked": 0,
+  "manualReviewRequired": true,
+  "passed": null
+}

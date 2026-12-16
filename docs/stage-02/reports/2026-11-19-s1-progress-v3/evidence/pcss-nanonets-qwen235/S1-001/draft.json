@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": "pirirosebell the easiest homemade protein bars \uD83C\uDF6A \uD83D\uDE0B",
+    "servings": null,
+    "times": {
+      "total": null,
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [],
+    "steps": [],
+    "conflicts": []
+  }
+}

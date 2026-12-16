@@ -1,0 +1,12 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "title: podaj tytu\u0142.",
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i5].amount: podaj ilo\u015B\u0107 (S\u0142odzid\u0142o).",
+    "ingredients[i6].amount: podaj ilo\u015B\u0107 (Maliny)."
+  ],
+  "reviewIssues": []
+}

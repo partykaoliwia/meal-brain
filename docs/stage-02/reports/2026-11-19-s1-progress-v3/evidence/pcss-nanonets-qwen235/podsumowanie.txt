@@ -1,0 +1,35 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: needs_clarification; czas 5625 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/8; zgodne ilości 0/0.
+Bez dopasowania ze wzorca: i1: almond flour, i2: protein powder, i3: salt, i4: smooth peanut butter, i5: maple syrup, i6: coconut oil, i7: vanilla essence, i8: mini choc chips
+Różne pola: title
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-002: ready_for_review; czas 13433 ms
+Klasyfikacja: zgodna; dopasowane składniki 6/10; zgodne ilości 6/6.
+Bez dopasowania ze wzorca: i7: czosnek granulowany, i8: oregano, i9: sól, i10: pieprz
+Różne pola: times.total, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 7/8. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-003: needs_clarification; czas 23231 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/7; zgodne ilości 7/7.
+Różne pola: servings, times.preparation
+Cytaty znalezione w ręcznej transkrypcji: 7/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-004: needs_clarification; czas 4636 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/8; zgodne ilości 0/0.
+Bez dopasowania ze wzorca: i1: kaszka manna, i2: mleko, i3: woda, i4: skyr, i5: słodzidło, i6: maliny, i7: biała czekolada, i8: skyr
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: not_recipe; czas 4861 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: needs_clarification; czas 16180 ms
+Klasyfikacja: zgodna; dopasowane składniki 9/11; zgodne ilości 6/9.
+Bez dopasowania ze wzorca: i4: mąka, i5: woda
+Różne ilości (id wzorca → id odpowiedzi): i9 → i7, i11 → i9, i10 → i8
+Różne pola: title, times.cooking
+Cytaty znalezione w ręcznej transkrypcji: 9/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.

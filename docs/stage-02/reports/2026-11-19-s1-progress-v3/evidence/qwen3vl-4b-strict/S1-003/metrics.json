@@ -1,0 +1,69 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 7,
+  "actualIngredients": 7,
+  "matchedIngredients": [
+    {
+      "expectedId": "i7",
+      "actualId": "i7",
+      "nameMatches": true,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i1",
+      "actualId": "i1",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i2",
+      "actualId": "i2",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i5",
+      "actualId": "i5",
+      "nameMatches": false,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i6",
+      "nameMatches": false,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [
+    "i3: proszek do pieczenia",
+    "i4: s\u00F3l"
+  ],
+  "unmatchedActual": [
+    "i3: proszku do pieczenia",
+    "i4: soli"
+  ],
+  "fields": {
+    "title": true,
+    "servings": false,
+    "times.total": false,
+    "times.preparation": true,
+    "times.cooking": true,
+    "times.resting": false,
+    "stepCount": true,
+    "conflictCount": true
+  },
+  "quotesInReference": 7,
+  "quotesChecked": 12,
+  "manualReviewRequired": true,
+  "passed": null
+}

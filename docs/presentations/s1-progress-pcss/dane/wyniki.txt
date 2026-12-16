@@ -1,0 +1,24 @@
+S1 — wyniki postępów i PCSS
+6 tych samych screenów, jeden przebieg na konfigurację.
+Walidator C# i wybrane pułapki źródła są osobnymi miarami. Pełna ocena przepisu pozostaje pusta.
+
+gemma3-4b-legacy: API 6/6; C# 2/6; klasyfikacja 5/6; pułapki 0/6; mediana 18.07 s; maksimum 24.61 s.
+gemma3-4b-strict: API 6/6; C# 6/6; klasyfikacja 5/6; pułapki 0/6; mediana 19.11 s; maksimum 25.25 s.
+qwen3vl-4b-legacy: API 6/6; C# 2/6; klasyfikacja 5/6; pułapki 1/6; mediana 16.66 s; maksimum 27.77 s.
+qwen3vl-4b-strict: API 6/6; C# 5/6; klasyfikacja 5/6; pułapki 1/6; mediana 15.43 s; maksimum 25.61 s.
+pcss-qwen235-direct: API 6/6; C# 6/6; klasyfikacja 6/6; pułapki 3/6; mediana 12.73 s; maksimum 21.15 s.
+pcss-gemma26-direct: API 6/6; C# 6/6; klasyfikacja 5/6; pułapki 3/6; mediana 28.57 s; maksimum 244.79 s.
+pcss-gemma26-jsonobject: API 6/6; C# 6/6; klasyfikacja 5/6; pułapki 3/6; mediana 28.52 s; maksimum 255.69 s.
+pcss-qwen235-ocr-jsonobject: API 6/6; C# 6/6; klasyfikacja 6/6; pułapki 3/6; mediana 12.06 s; maksimum 26.33 s.
+pcss-qwen235-ocr: API 6/6; C# 6/6; klasyfikacja 6/6; pułapki 3/6; mediana 9.82 s; maksimum 26.41 s.
+pcss-nanonets-qwen235: API 6/6; C# 6/6; klasyfikacja 6/6; pułapki 2/6; mediana 9.53 s; maksimum 23.23 s.
+archive-qwen4b-direct: API 6/6; C# 5/6; klasyfikacja 5/6; pułapki 1/6; mediana 27.68 s; maksimum 44.89 s.
+archive-qwen8b-direct: API 6/6; C# 6/6; klasyfikacja 6/6; pułapki 2/6; mediana 40.73 s; maksimum 65.76 s.
+archive-gemma12b-direct-nothink: API 6/6; C# 6/6; klasyfikacja 6/6; pułapki 3/6; mediana 23.52 s; maksimum 31.10 s.
+archive-qwen8b-ocr: API 6/6; C# 6/6; klasyfikacja 6/6; pułapki 1/6; mediana 36.09 s; maksimum 69.44 s.
+archive-qwen8b-ocr-same: API 6/6; C# 6/6; klasyfikacja 5/6; pułapki 1/6; mediana 45.73 s; maksimum 72.27 s.
+
+PCSS: exclusiveMinimum=0 powodowało wynik 0 zamiast 0.75 w obu prostych próbach modeli.
+Wariant pcss pomija tylko trzy ograniczenia exclusiveMinimum w schemacie dekodowania. Dodatniość nadal sprawdza C#.
+Seria paired porównuje oba schematy na tym samym modelu w aktualnym uruchomieniu. Seria archive pochodzi z 5–6 listopada.
+Czas API obejmuje kolejkę i sieć PCSS lub ładowanie modeli Ollamy. Nie jest czystym czasem obliczeń.

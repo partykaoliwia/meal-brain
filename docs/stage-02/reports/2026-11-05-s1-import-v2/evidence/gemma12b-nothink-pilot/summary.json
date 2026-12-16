@@ -1,0 +1,11 @@
+[
+  {
+    "caseId": "PILOT-001",
+    "validationStatus": "needs_clarification",
+    "elapsedMs": 28859,
+    "metrics": null,
+    "error": null,
+    "visualReviewRequired": true,
+    "passed": null
+  }
+]

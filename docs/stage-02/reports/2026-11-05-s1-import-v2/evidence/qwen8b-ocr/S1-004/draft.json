@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "recipe",
+  "rejectionReason": null,
+  "recipe": {
+    "title": null,
+    "servings": null,
+    "times": {
+      "total": null,
+      "preparation": null,
+      "cooking": null,
+      "resting": null
+    },
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "kaszki mamy",
+        "amount": {
+          "kind": "exact",
+          "value": 50,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "50g kaszki mamy"
+      },
+      {
+        "id": "i2",
+        "name": "mleko",
+        "amount": {
+          "kind": "exact",
+          "value": 150,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "150g mleka"
+      },
+      {
+        "id": "i3",
+        "name": "woda",
+        "amount": {
+          "kind": "exact",
+          "value": 100,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "100g wody"
+      },
+      {
+        "id": "i4",
+        "name": "skyra",
+        "amount": {
+          "kind": "exact",
+          "value": 150,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "150g skyra"
+      },
+      {
+        "id": "i5",
+        "name": "S\u0142odzid\u0142o",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "S\u0142odzid\u0142o"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "S\u0142odzid\u0142o"
+      },
+      {
+        "id": "i6",
+        "name": "maliny",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "Maliny"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "Maliny"
+      },
+      {
+        "id": "i7",
+        "name": "bia\u0142a czekolada",
+        "amount": {
+          "kind": "exact",
+          "value": 20,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "20g bia\u0142ej czekolady"
+      },
+      {
+        "id": "i8",
+        "name": "skyra",
+        "amount": {
+          "kind": "exact",
+          "value": 20,
+          "min": null,
+          "max": null,
+          "unit": "g",
+          "text": null
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "20g skyra"
+      },
+      {
+        "id": "i9",
+        "name": "S\u0142odzid\u0142o",
+        "amount": {
+          "kind": "text",
+          "value": null,
+          "min": null,
+          "max": null,
+          "unit": null,
+          "text": "S\u0142odzid\u0142o"
+        },
+        "optional": false,
+        "qualifiers": [],
+        "sourceText": "S\u0142odzid\u0142o"
+      }
+    ],
+    "steps": [
+      {
+        "id": "s1",
+        "text": "Wykonanie na filmie \u2764\uFE0F",
+        "ingredientIds": [],
+        "sourceText": "Wykonanie na filmie \u2764\uFE0F"
+      }
+    ],
+    "conflicts": []
+  }
+}

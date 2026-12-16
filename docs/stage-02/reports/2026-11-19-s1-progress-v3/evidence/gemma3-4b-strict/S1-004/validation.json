@@ -1,0 +1,18 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "title: podaj tytu\u0142.",
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i1].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i2].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i3].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i4].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i5].amount: podaj ilo\u015B\u0107 (\u015Brodzid\u0142o).",
+    "ingredients[i6].amount: podaj ilo\u015B\u0107 (maliny).",
+    "ingredients[i7].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i8].amount.unit: podaj jednostk\u0119."
+  ],
+  "reviewIssues": []
+}

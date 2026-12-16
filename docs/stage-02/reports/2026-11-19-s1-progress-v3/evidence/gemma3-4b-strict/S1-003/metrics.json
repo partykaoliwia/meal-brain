@@ -1,0 +1,70 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 7,
+  "actualIngredients": 8,
+  "matchedIngredients": [
+    {
+      "expectedId": "i4",
+      "actualId": "i4",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": false
+    },
+    {
+      "expectedId": "i5",
+      "actualId": "i5",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i6",
+      "actualId": "i6",
+      "nameMatches": true,
+      "amountMatches": false,
+      "optionalMatches": true,
+      "quoteMatches": false
+    },
+    {
+      "expectedId": "i1",
+      "actualId": "i1",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    },
+    {
+      "expectedId": "i3",
+      "actualId": "i3",
+      "nameMatches": false,
+      "amountMatches": true,
+      "optionalMatches": true,
+      "quoteMatches": true
+    }
+  ],
+  "unmatchedExpected": [
+    "i2: m\u0105ka orkiszowa",
+    "i7: ulubiona posypka"
+  ],
+  "unmatchedActual": [
+    "i2: m\u0105ki orkiszowej",
+    "i7: sezam",
+    "i8: suszona cebulka"
+  ],
+  "fields": {
+    "title": false,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": false,
+    "times.cooking": true,
+    "times.resting": false,
+    "stepCount": true,
+    "conflictCount": true
+  },
+  "quotesInReference": 6,
+  "quotesChecked": 13,
+  "manualReviewRequired": true,
+  "passed": null
+}

@@ -1,0 +1,16 @@
+{
+  "status": "invalid_output",
+  "errors": [
+    "ingredients[i4].amount: pola nie odpowiadaj\u0105 kind=exact.",
+    "ingredients[i5].amount: pola nie odpowiadaj\u0105 kind=unknown.",
+    "ingredients[i6].amount: pola nie odpowiadaj\u0105 kind=unknown."
+  ],
+  "missingFields": [
+    "servings: podaj liczb\u0119 porcji.",
+    "times.total: podaj czas ca\u0142kowity.",
+    "ingredients[i4].amount.unit: podaj jednostk\u0119.",
+    "ingredients[i5].amount: podaj ilo\u015B\u0107 (oliwa).",
+    "ingredients[i6].amount: podaj ilo\u015B\u0107 (posypka)."
+  ],
+  "reviewIssues": []
+}

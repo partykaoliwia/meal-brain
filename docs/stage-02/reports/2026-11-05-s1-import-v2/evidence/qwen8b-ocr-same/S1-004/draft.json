@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "inputKind": "not_recipe",
+  "rejectionReason": "Brak jasnego tytu\u0142u dania i brak danych czasowych lub ilo\u015Bciowych w formacie przepisu.",
+  "recipe": null
+}

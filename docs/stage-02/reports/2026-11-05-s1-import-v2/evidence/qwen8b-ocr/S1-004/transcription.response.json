@@ -1,0 +1,17 @@
+{
+  "model": "qwen3-vl:8b-instruct",
+  "created_at": "2026-11-05T18:45:52.1492567Z",
+  "message": {
+    "role": "assistant",
+    "content": "Zapisano\n\nm.magdalenakowal i inni u\u017Cytkownicy lubi\u0105 to\nnatalia_lichwala Sk\u0142adniki \uD83D\uDC47\n50g kaszki mamy\n150g mleka\n100g wody\n150g skyra\nS\u0142odzid\u0142o\nMaliny\n20g bia\u0142ej czekolady \u002B 20g skyra\nWykonanie na filmie \u2764\uFE0F\nSmacznego\uD83D\uDE18"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 18542741700,
+  "load_duration": 8557649800,
+  "prompt_eval_count": 3289,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6871880000,
+  "eval_count": 108,
+  "eval_duration": 2540085000
+}

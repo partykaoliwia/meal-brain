@@ -1,0 +1,32 @@
+{
+  "id": "chatcmpl-8f19332c27471f35",
+  "created": 1795104757,
+  "model": "Qwen3-VL-235B-A22B-Instruct-FP8",
+  "object": "chat.completion",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \u0022schemaVersion\u0022: 1,\n  \u0022inputKind\u0022: \u0022not_recipe\u0022,\n  \u0022rejectionReason\u0022: \u0022Nie jest to przepis kuchenny.\u0022,\n  \u0022recipe\u0022: null\n}",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "stop_reason": null,
+        "token_ids": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 3824,
+    "total_tokens": 3867,
+    "prompt_tokens_details": {
+      "cached_tokens": 3808
+    }
+  }
+}

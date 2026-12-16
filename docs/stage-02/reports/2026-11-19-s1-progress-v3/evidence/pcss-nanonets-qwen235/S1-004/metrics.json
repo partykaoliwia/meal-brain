@@ -1,0 +1,31 @@
+{
+  "classificationMatches": true,
+  "expectedIngredients": 8,
+  "actualIngredients": 0,
+  "matchedIngredients": [],
+  "unmatchedExpected": [
+    "i1: kaszka manna",
+    "i2: mleko",
+    "i3: woda",
+    "i4: skyr",
+    "i5: s\u0142odzid\u0142o",
+    "i6: maliny",
+    "i7: bia\u0142a czekolada",
+    "i8: skyr"
+  ],
+  "unmatchedActual": [],
+  "fields": {
+    "title": true,
+    "servings": true,
+    "times.total": true,
+    "times.preparation": true,
+    "times.cooking": true,
+    "times.resting": true,
+    "stepCount": true,
+    "conflictCount": true
+  },
+  "quotesInReference": 0,
+  "quotesChecked": 0,
+  "manualReviewRequired": true,
+  "passed": null
+}

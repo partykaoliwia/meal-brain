@@ -1,0 +1,14 @@
+{
+  "provider": "ollama",
+  "endpoint": "http://localhost:11434/",
+  "visionModel": "qwen3-vl:4b-instruct",
+  "textModel": "qwen3-vl:4b-instruct",
+  "pipeline": "direct",
+  "options": {
+    "temperature": 0,
+    "numCtx": 16384,
+    "numPredict": 4096
+  },
+  "responseFormat": "json_schema",
+  "schemaVariant": "strict"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "chatcmpl-9cb452b152ac54b2",
+  "created": 1795105231,
+  "model": "gemma-4-26B-A4B-it",
+  "object": "chat.completion",
+  "system_fingerprint": "vllm-0.23.0-c2a9b5bd",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "{\n  \u0022schemaVersion\u0022: 1,\n  \u0022inputKind\u0022: \u0022not_recipe\u0022,\n  \u0022rejectionReason\u0022: \u0022Obraz zawiera jedynie zdj\u0119cie gotowego dania z napisem, brak sk\u0142adnik\u00F3w i instrukcji przygotowania.\u0022,\n  \u0022recipe\u0022: null\n}",
+        "role": "assistant",
+        "provider_specific_fields": {
+          "reasoning": null,
+          "refusal": null
+        }
+      },
+      "provider_specific_fields": {
+        "token_ids": null,
+        "stop_reason": null,
+        "routed_experts": null
+      }
+    }
+  ],
+  "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 4085,
+    "total_tokens": 4146,
+    "prompt_tokens_details": {
+      "cached_tokens": 3808
+    }
+  }
+}

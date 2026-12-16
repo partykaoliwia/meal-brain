@@ -1,0 +1,12 @@
+{
+  "status": "needs_clarification",
+  "errors": [],
+  "missingFields": [
+    "times.total: podaj czas ca\u0142kowity."
+  ],
+  "reviewIssues": [
+    "ingredients[i8].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (1 \u0142y\u017Cka).",
+    "ingredients[i9].amount.text: ilo\u015B\u0107 opisowa wymaga przegl\u0105du (ciep\u0142e).",
+    "steps[s2].sourceText: cytat nie wyst\u0119puje dos\u0142ownie w wej\u015Bciu; wymaga przegl\u0105du."
+  ]
+}

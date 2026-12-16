@@ -1,0 +1,39 @@
+Diagnostyka pól — wymaga przeglądu screena. Zgodność JSON nie oznacza poprawnego przepisu.
+Dopasowanie używa nazwy lub cytatu, bez rozpoznawania synonimów, odmiany i tłumaczeń. Brak dopasowania wymaga sprawdzenia.
+
+S1-001: needs_clarification; czas 33195 ms
+Klasyfikacja: zgodna; dopasowane składniki 8/8; zgodne ilości 4/8.
+Różne ilości (id wzorca → id odpowiedzi): i3 → i3, i6 → i6, i7 → i7, i8 → i8
+Różne pola: title, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 7/9. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-002: ready_for_review; czas 37324 ms
+Klasyfikacja: zgodna; dopasowane składniki 6/10; zgodne ilości 6/6.
+Bez dopasowania ze wzorca: i7: czosnek granulowany, i8: oregano, i9: sól, i10: pieprz
+Różne pola: title, times.total, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 7/7. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-003: needs_clarification; czas 69445 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/7; zgodne ilości 4/7.
+Różne ilości (id wzorca → id odpowiedzi): i5 → i5, i6 → i6, i7 → i7
+Różne pola: times.cooking, times.resting
+Cytaty znalezione w ręcznej transkrypcji: 7/12. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-004: needs_clarification; czas 39172 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/8; zgodne ilości 5/7.
+Bez dopasowania ze wzorca: i1: kaszka manna
+Bez dopasowania z odpowiedzi: i1: kaszki mamy, i9: Słodzidło
+Różne ilości (id wzorca → id odpowiedzi): i5 → i5, i6 → i6
+Różne pola: stepCount
+Cytaty znalezione w ręcznej transkrypcji: 9/10. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-005: not_recipe; czas 25436 ms
+Klasyfikacja: zgodna; dopasowane składniki 0/0; zgodne ilości 0/0.
+Cytaty znalezione w ręcznej transkrypcji: 0/0. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
+
+S1-006: needs_clarification; czas 34866 ms
+Klasyfikacja: zgodna; dopasowane składniki 7/11; zgodne ilości 5/7.
+Bez dopasowania ze wzorca: i4: mąka, i5: woda, i10: skyr, i11: borówki
+Różne ilości (id wzorca → id odpowiedzi): i9 → i7, i6 → i4
+Różne pola: title, times.total, times.preparation, times.cooking, times.resting, stepCount
+Cytaty znalezione w ręcznej transkrypcji: 7/9. Zgodność znaczenia kroków i konfliktów wymaga ręcznej oceny.
